@@ -1,0 +1,2 @@
+API_URL = "https://army-forge.onepagerules.com/api/army-books"
+SEARCH_QUERY = "?filters=official&gameSystemSlug=grimdark-future&searchText=&page=1&unitCount=0&balanceValid=false&customRules=true&fans=false&sortBy=null"

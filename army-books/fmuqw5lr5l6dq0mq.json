@@ -1,0 +1,3993 @@
+{
+    "uid": "fmuqw5lr5l6dq0mq",
+    "enabledGameSystems": [
+        2,
+        3,
+        9,
+        10
+    ],
+    "name": "Wormhole Daemons of Plague",
+    "hint": null,
+    "background": "The Wormhole Daemons are monstrous servants of the Havoc Gods who emerge from a different dimension throughout the galaxy. Their forms vary greatly, depending on which god they serve.\n\nWormhole Daemons are cast offs of dying gods who desperately hope to buy more time for themselves. These Daemons emerge suddenly from wormholes throughout the galaxy, to serve the eldritch will of their gods, only to disappear just as quickly once they have achieved their ends. Their gods are ready to leave nothing but havoc in their wake, just in hopes of extending their own lives for a little longer.",
+    "backgroundFull": "For aeons, powerful beings resided in a place beyond space, between the wormholes. Pure psychic entities, they lacked physical form and lived without fear of pain or death. Little can be said for certain about these beings or their origins, as their existence predates the records of even the oldest known civilizations in the galaxy. They observed passively, watching the galaxy progress, but rarely interacted with the species that lived within.\n\nThis changed suddenly, when one of their species died. Many have speculated about the cause of this death, but so far the matter remains a mystery. This was the first time one of their kind had experienced death, and others reacted first with curiosity, followed by horror. The horror only grew worse as death began to spread. The deaths started to mount and the rest began to recognize the signs of entropy and decay in themselves.\n\nEach entity would react in their own way, but most would eventually succumb with few exceptions. The being now known as Lust sought to cut away at itself, slicing any signs of imperfection and weakness. Another known as Change, sought to accumulate knowledge more quickly than it could decay. Plague found salvation in physical form, using its power to spread itself and re-assimilate any that it infected. Finally, War learned to draw strength from those it slew.\n\nSoon, these beings turned their attention outwards, hoping that the material world might allow them to stall their demise for a time longer. Anguished to survive, they sought out followers from the lost and desperate and offered them power in exchange for their service and worship. Those who rejected these gods came to know them as Havoc Gods due to the zealotry of their followers and the unrest that they caused.\n\nThese Gods are able to manifest their will in the physical world through aspects, fragments of their power and minds, which most refer to as their Daemons. Once manifested, these aspects are mortal, and vulnerable to death and harm, needing food to survive, and which can even adapt and change with experience. Gods must sacrifice a portion of their power to create Daemons, with greater Daemons requiring more of their essence to be contributed. As such, each Havoc God can only manifest so many Daemons at once, and must lose a portion of their power to do so, claiming it back when a Daemon dies.\n\nWhen they are not carrying out the will of their gods, the Daemons often dwell within a strange space between Wormholes. Their control over these wormholes allows them to appear and disappear within physical space rapidly, allowing them to carry out their God\u2019s will without fear of reprisal.\n\nHow will you serve the will of your god?",
+    "units": [
+        {
+            "id": "P_WQRMzfm",
+            "cost": 855,
+            "name": "Avatar of Plague",
+            "size": 1,
+            "sync": {
+                "unitId": "d4ZOjeR",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "120x92",
+                "square": "150x100"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "47CAqf7ySlfc",
+                    "name": "Caster",
+                    "rating": 4,
+                    "label": "Caster(4)"
+                },
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 3,
+                    "label": "Fear(3)"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 18,
+                    "label": "Tough(18)"
+                }
+            ],
+            "valid": true,
+            "defense": 2,
+            "quality": 2,
+            "weapons": [
+                {
+                    "id": "NaoXAqrH",
+                    "name": "Exalted Plague Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 2,
+                    "attacks": 3,
+                    "weaponId": "I5Bcfu3i",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "2x Exalted Plague Hammer (A3, Blast(3), Poison)",
+                    "originalCount": 2
+                },
+                {
+                    "id": "b6Z_gZCN",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 6,
+                    "weaponId": "BvXlHjOH",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A6, AP(2))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "A1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "L-UTn5kSl",
+            "cost": 475,
+            "name": "Ascended Harbinger of Plague",
+            "size": 1,
+            "sync": {
+                "unitId": "Jb5ELJu",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "120x92",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 2,
+                    "label": "Fear(2)"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 12,
+                    "additional": false,
+                    "label": "Tough(12)"
+                }
+            ],
+            "valid": true,
+            "defense": 2,
+            "quality": 2,
+            "weapons": [
+                {
+                    "id": "D4ZDuV6Y",
+                    "name": "Great Plague Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 2,
+                    "attacks": 2,
+                    "weaponId": "yALajUkw",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "2x Great Plague Hammer (A2, Blast(3), Poison)",
+                    "originalCount": 2
+                },
+                {
+                    "id": "sLX1B8WR",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 4,
+                    "weaponId": "l9ncuAr5",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A4, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "B1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "lSeIem7k3",
+            "cost": 160,
+            "name": "Harbinger of Plague",
+            "size": 1,
+            "sync": {
+                "unitId": "vB9x-hR",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "90x52",
+                "square": "75x50"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 1,
+                    "additional": false,
+                    "label": "Fear(1)"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "additional": false,
+                    "label": "Tough(6)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "zsXPFW_r",
+                    "name": "Plague Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 2,
+                    "attacks": 1,
+                    "weaponId": "QfG9sehC",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "2x Plague Hammer (A1, Blast(3), Poison)",
+                    "originalCount": 2
+                },
+                {
+                    "id": "BsqHZ6FD",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "hyB0WaAL",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A2, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "VWRrd"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "OH_Og3K-F",
+            "cost": 55,
+            "name": "Champion of Plague",
+            "size": 1,
+            "sync": {
+                "unitId": "7NfheZg",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "zsXPFW_r",
+                    "name": "Plague Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "attacks": 1,
+                    "weaponId": "QfG9sehC",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Plague Hammer (A1, Blast(3), Poison)",
+                    "originalCount": 1
+                },
+                {
+                    "id": "dcgz1",
+                    "name": "Sword",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "eUnQjGsa",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Sword (A1, Poison)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "78g-I"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "Gyc8X7kHv",
+            "cost": 45,
+            "name": "Fury Champion of Plague",
+            "size": 1,
+            "sync": {
+                "unitId": "WUYnx9b",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "_qIgN",
+                    "name": "Plague Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "attacks": 1,
+                    "weaponId": "QfG9sehC",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Plague Hammer (A1, Blast(3), Poison)",
+                    "originalCount": 1
+                },
+                {
+                    "id": "Bs7sQYrE",
+                    "name": "Sword",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "eUnQjGsa",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Sword (A1, Poison)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "QBjx3"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "OIUBTkh5N",
+            "cost": 100,
+            "name": "Plague Harvester",
+            "size": 1,
+            "sync": {
+                "unitId": "rb_k13c",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "47CAqf7ySlfc",
+                    "name": "Caster",
+                    "rating": 1,
+                    "label": "Caster(1)"
+                },
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "PCZBbjukLr7S",
+                    "name": "Power Shrooms",
+                    "label": "Power Shrooms"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "zsXPFW_r",
+                    "name": "Plague Scythe",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "YHLI81Fl",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "_mrPya5SXSqW",
+                            "name": "Deadly",
+                            "rating": 3,
+                            "label": "Deadly(3)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Plague Scythe (A1, AP(2), Deadly(3), Poison)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "lUNJcJdiv",
+            "cost": 90,
+            "name": "Plague Furies",
+            "size": 5,
+            "sync": {
+                "unitId": "1d1ydfq",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "Bs7sQYrE",
+                    "name": "Armblades",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "zY40GLL5",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Armblades (A2, AP(1), Poison)",
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "FZSgS"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "_OxfOEtOE",
+            "cost": 75,
+            "name": "Plague Warriors",
+            "size": 5,
+            "sync": {
+                "unitId": "atz33g2",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "rOZPAMuF",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "rOZPAMuF",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Hand Weapon (A1, Poison)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "D1",
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "KLmnqaY2M",
+            "cost": 90,
+            "name": "Sling-Furies",
+            "size": 5,
+            "sync": {
+                "unitId": "RdhS3yC",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "Bs7sQYrE",
+                    "name": "Plague Sling",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 12,
+                    "attacks": 2,
+                    "weaponId": "etqDbOGR",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Plague Sling (12\", A2, Poison)",
+                    "originalCount": 5
+                },
+                {
+                    "id": "WiJsj",
+                    "name": "Claws",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "S652usl0",
+                    "specialRules": [],
+                    "attacksMultiplier": null,
+                    "label": "Claws (A1)",
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "ofbYq2SXy",
+            "cost": 120,
+            "name": "Plague Slingers",
+            "size": 5,
+            "sync": {
+                "unitId": "Lpp68fd",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "rOZPAMuF",
+                    "name": "Plague Sling",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 12,
+                    "attacks": 2,
+                    "weaponId": "etqDbOGR",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Plague Sling (12\", A2, Poison)",
+                    "originalCount": 5
+                },
+                {
+                    "id": "aE-Qj",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "attacksMultiplier": null,
+                    "label": "Hand Weapon (A1)",
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "D1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "Vl6-oaKYS",
+            "cost": 70,
+            "name": "Plague Swarms",
+            "size": 3,
+            "sync": {
+                "unitId": "beTfybt",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "40",
+                "square": "40"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "JSKVyurtWIyW",
+                    "name": "Strider",
+                    "additional": false,
+                    "label": "Strider"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 6,
+            "weapons": [
+                {
+                    "id": "8SnISZwL",
+                    "name": "Swarm Attacks",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "47t3-yyc",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Swarm Attacks (A3, Poison)",
+                    "count": 3,
+                    "originalCount": 3
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "XKdzOLrZN",
+            "key": "new-unit",
+            "cost": 185,
+            "name": "Plague Daemon Spawn",
+            "size": 3,
+            "sync": {
+                "unitId": "rLSYPnF",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "40",
+                "square": "40"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "JSKVyurtWIyW",
+                    "name": "Strider",
+                    "label": "Strider"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "xfJNBN0Q",
+                    "name": "Mutated Claws",
+                    "type": "ArmyBookWeapon",
+                    "count": 3,
+                    "attacks": 4,
+                    "weaponId": "xfJNBN0Q",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Mutated Claws (A4, Poison)",
+                    "originalCount": 3
+                }
+            ],
+            "upgrades": [
+                "Z3PEk"
+            ],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "IPbePewVl",
+            "cost": 205,
+            "name": "Plague Fly Riders",
+            "size": 3,
+            "sync": {
+                "unitId": "3d71gbH",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "60",
+                "square": "50"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "JSKVyurtWIyW",
+                    "name": "Strider",
+                    "label": "Strider"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "rOZPAMuF",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "rOZPAMuF",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Hand Weapon (A1, Poison)",
+                    "count": 3,
+                    "originalCount": 3
+                },
+                {
+                    "id": "EwHDXpxL",
+                    "name": "Stinger",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 3,
+                    "weaponId": "EwHDXpxL",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Stinger (A3, AP(1))",
+                    "count": 3,
+                    "originalCount": 3
+                }
+            ],
+            "upgrades": [
+                "D1",
+                "F1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "xr2EPk3Mt",
+            "cost": 180,
+            "name": "Plague Beast",
+            "size": 1,
+            "sync": {
+                "unitId": "_9aQ0Iy",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "105x70",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 1,
+                    "label": "Fear(1)"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "YtqYweXv3Sx1",
+                    "name": "Slime Trap",
+                    "label": "Slime Trap"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "label": "Tough(6)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "0wdPz",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "hyB0WaAL",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A2, AP(1))",
+                    "originalCount": 1
+                },
+                {
+                    "id": "Li7k3zrX",
+                    "name": "Toxic Maw",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 6,
+                    "weaponId": "ooQ0reLR",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Toxic Maw (A6, AP(1), Poison)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "I3r_Sv3C6",
+            "cost": 180,
+            "name": "Giant Slug",
+            "size": 1,
+            "sync": {
+                "unitId": "kwUiwg3",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "105x70",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 1,
+                    "label": "Fear(1)"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 9,
+                    "label": "Tough(9)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "0wdPz",
+                    "name": "Claws",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "oiynjN5T",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Claws (A3, Poison)",
+                    "originalCount": 1
+                },
+                {
+                    "id": "Li7k3zrX",
+                    "name": "Crew Attacks",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 6,
+                    "weaponId": "dsx3skT2",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Crew Attacks (A6, Poison)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "QZjOFh3xk",
+            "cost": 775,
+            "name": "Soul Daemon of Plague",
+            "size": 1,
+            "sync": {
+                "unitId": "mi47wHO",
+                "syncAutomatic": true,
+                "parentArmyBookId": "vJuokTQpJWj3_MrJ"
+            },
+            "bases": {
+                "round": "120x92",
+                "square": "150x100"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 3,
+                    "label": "Fear(3)"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 18,
+                    "label": "Tough(18)"
+                }
+            ],
+            "valid": true,
+            "defense": 2,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "NtgJH7Lt",
+                    "name": "Plague Cannon",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 24,
+                    "attacks": 9,
+                    "weaponId": "vlxmpPPo",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Plague Cannon (24\", A9, Poison)",
+                    "originalCount": 1
+                },
+                {
+                    "id": "vlxmpPPo",
+                    "name": "Plague Sword",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "attacks": 18,
+                    "weaponId": "NtgJH7Lt",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Plague Sword (A18, Poison)",
+                    "originalCount": 1
+                },
+                {
+                    "id": "b6Z_gZCN",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 6,
+                    "weaponId": "BvXlHjOH",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A6, AP(2))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "G1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "-zONuh8",
+            "cost": 200,
+            "name": "Poisonzeal",
+            "size": 1,
+            "type": 1,
+            "bases": {
+                "round": "105x70",
+                "square": "100x50"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "bLM55UxJGDy5",
+                    "name": "Healing Miasma",
+                    "label": "Healing Miasma"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "ArjSyO5IUH9s",
+                    "name": "Putrid",
+                    "label": "Putrid"
+                },
+                {
+                    "id": "Ldhtmr4H8b6G",
+                    "name": "Slow",
+                    "label": "Slow"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 9,
+                    "label": "Tough(9)"
+                },
+                {
+                    "id": "rqBYj1yANC3J",
+                    "name": "Unique",
+                    "label": "Unique"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "0B5xZ",
+                    "name": "Sever & Cleaver",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "1WNU10gi",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "_mrPya5SXSqW",
+                            "name": "Deadly",
+                            "rating": 3,
+                            "label": "Deadly(3)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Sever & Cleaver (A1, AP(1), Deadly(3), Poison)",
+                    "originalCount": 1
+                },
+                {
+                    "id": "TTIcI",
+                    "name": "Toxic Maw",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 6,
+                    "weaponId": "ooQ0reLR",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Toxic Maw (A6, AP(1), Poison)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        }
+    ],
+    "upgradePackages": [
+        {
+            "uid": "A1",
+            "hint": "Avatar",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "uhpnczU",
+                    "uid": "TH4I5Iv",
+                    "label": "Replace any Exalted Plague Hammer",
+                    "options": [
+                        {
+                            "uid": "scA_fan",
+                            "cost": -10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "P_WQRMzfm"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "B-9JArS7",
+                                    "name": "Exalted Plague Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 3,
+                                    "weaponId": "B-9JArS7",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Exalted Plague Spear (A3, AP(1), Deadly(3), Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Exalted Plague Spear (A3, AP(1), Deadly(3), Poison)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "TH4I5Iv",
+                            "parentSectionId": "TH4I5Iv",
+                            "id": "scA_fan"
+                        },
+                        {
+                            "uid": "JPm-HhH",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "P_WQRMzfm"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "I5Bcfu3i",
+                                    "name": "Exalted Plague Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 9,
+                                    "weaponId": "NaoXAqrH",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison"
+                                        },
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Exalted Plague Sword (A9, Poison, Rending)"
+                                }
+                            ],
+                            "label": "Exalted Plague Sword (A9, Poison, Rending)",
+                            "parentSectionId": "TH4I5Iv",
+                            "id": "JPm-HhH"
+                        },
+                        {
+                            "uid": "jfiui",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 50,
+                                    "unitId": "P_WQRMzfm"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "5Bc7TnnS",
+                                    "name": "Exalted Plague Sling",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 12,
+                                    "attacks": 12,
+                                    "weaponId": "5Bc7TnnS",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Exalted Plague Sling (12\", A12, Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Exalted Plague Sling (12\", A12, Poison)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "TH4I5Iv",
+                            "parentSectionId": "TH4I5Iv",
+                            "id": "jfiui"
+                        },
+                        {
+                            "uid": "gc6Y7BW",
+                            "cost": 65,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 120,
+                                    "unitId": "P_WQRMzfm"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "AldEnm-h",
+                                    "name": "Exalted Plague Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 9,
+                                    "weaponId": "AldEnm-h",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Exalted Plague Gauntlet (A9, AP(3), Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Exalted Plague Gauntlet (A9, AP(3), Poison)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "TH4I5Iv",
+                            "parentSectionId": "TH4I5Iv",
+                            "id": "gc6Y7BW"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Exalted Plague Hammer"
+                    ]
+                },
+                {
+                    "id": "BIyBjul",
+                    "uid": "SWyAHbI",
+                    "label": "Upgrade with",
+                    "options": [
+                        {
+                            "uid": "2KtOpUT",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "P_WQRMzfm"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ByZPEb5StaKh",
+                                    "name": "Symbol of Plague",
+                                    "type": "ArmyBookRule",
+                                    "rating": 4,
+                                    "label": "Symbol of Plague(4)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Plague(4)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "SWyAHbI",
+                            "parentSectionId": "SWyAHbI",
+                            "id": "2KtOpUT"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade"
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "B1",
+            "hint": "Ascended",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "iZrU3er",
+                    "uid": "fDjCbyq",
+                    "label": "Replace any Great Plague Hammer",
+                    "options": [
+                        {
+                            "uid": "d4Gcx20",
+                            "cost": -5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "L-UTn5kSl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "9bUsePsx",
+                                    "name": "Great Plague Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 2,
+                                    "weaponId": "9bUsePsx",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Great Plague Spear (A2, AP(1), Deadly(3), Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Plague Spear (A2, AP(1), Deadly(3), Poison)",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "fDjCbyq",
+                            "parentSectionId": "fDjCbyq",
+                            "id": "d4Gcx20"
+                        },
+                        {
+                            "uid": "MlgVBHq",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "L-UTn5kSl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "yALajUkw",
+                                    "name": "Great Plague Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 6,
+                                    "weaponId": "D4ZDuV6Y",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison"
+                                        },
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Great Plague Sword (A6, Poison, Rending)"
+                                }
+                            ],
+                            "label": "Great Plague Sword (A6, Poison, Rending)",
+                            "parentSectionId": "fDjCbyq",
+                            "id": "MlgVBHq"
+                        },
+                        {
+                            "uid": "-RO0F",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "L-UTn5kSl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "8g2TilZs",
+                                    "name": "Great Plague Sling",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 12,
+                                    "attacks": 8,
+                                    "weaponId": "8g2TilZs",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Great Plague Sling (12\", A8, Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Plague Sling (12\", A8, Poison)",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "fDjCbyq",
+                            "parentSectionId": "fDjCbyq",
+                            "id": "-RO0F"
+                        },
+                        {
+                            "uid": "3ZoINf-",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 80,
+                                    "unitId": "L-UTn5kSl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "zMWv451B",
+                                    "name": "Great Plague Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 6,
+                                    "weaponId": "zMWv451B",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Great Plague Gauntlet (A6, AP(3), Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Plague Gauntlet (A6, AP(3), Poison)",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "fDjCbyq",
+                            "parentSectionId": "fDjCbyq",
+                            "id": "3ZoINf-"
+                        }
+                    ],
+                    "parentPackageUid": "B1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Great Plague Hammer"
+                    ]
+                },
+                {
+                    "id": "ciGZX75",
+                    "uid": "PY3cCN2",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "QaIYIhk",
+                            "cost": 25,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "L-UTn5kSl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ByZPEb5StaKh",
+                                    "name": "Symbol of Plague",
+                                    "type": "ArmyBookRule",
+                                    "rating": 3,
+                                    "label": "Symbol of Plague(3)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Plague(3)",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "PY3cCN2",
+                            "parentSectionId": "PY3cCN2",
+                            "id": "QaIYIhk"
+                        },
+                        {
+                            "uid": "Z4uM-A2",
+                            "cost": 60,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 65,
+                                    "unitId": "L-UTn5kSl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "47CAqf7ySlfc",
+                                    "name": "Caster",
+                                    "type": "ArmyBookRule",
+                                    "rating": 3,
+                                    "label": "Caster(3)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Caster(3)",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "PY3cCN2",
+                            "parentSectionId": "PY3cCN2",
+                            "id": "Z4uM-A2"
+                        }
+                    ],
+                    "parentPackageUid": "B1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "VWRrd",
+            "hint": "Harbinger",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "6QRAqN1",
+                    "uid": "YXfsx",
+                    "label": "Replace any Plague Hammer",
+                    "options": [
+                        {
+                            "uid": "ES-5c",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "lSeIem7k3"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Heavy Plague Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "ZfTuqwZd",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Plague Sword (A3, Poison, Rending)"
+                                }
+                            ],
+                            "label": "Heavy Plague Sword (A3, Poison, Rending)",
+                            "parentSectionId": "YXfsx",
+                            "id": "ES-5c"
+                        },
+                        {
+                            "uid": "AzxWr",
+                            "cost": 0,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "lSeIem7k3"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Plague Sling",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 12,
+                                    "attacks": 4,
+                                    "weaponId": "dR7aPSjZ",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Sling (12\", A4, Poison)"
+                                }
+                            ],
+                            "label": "Plague Sling (12\", A4, Poison)",
+                            "parentPackageUid": "VWRrd",
+                            "parentSectionUid": "YXfsx",
+                            "parentSectionId": "YXfsx",
+                            "id": "AzxWr"
+                        },
+                        {
+                            "uid": "hnhLQ",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "lSeIem7k3"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Plague Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 1,
+                                    "weaponId": "-L0mo2Fo",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Spear (A1, AP(2), Deadly(3), Poison)"
+                                }
+                            ],
+                            "label": "Plague Spear (A1, AP(2), Deadly(3), Poison)",
+                            "parentPackageUid": "VWRrd",
+                            "parentSectionUid": "YXfsx",
+                            "parentSectionId": "YXfsx",
+                            "id": "hnhLQ"
+                        },
+                        {
+                            "uid": "1z3rE",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "lSeIem7k3"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Heavy Plague Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "lAF8Q7sY",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Plague Gauntlet (A3, AP(3), Poison)"
+                                }
+                            ],
+                            "label": "Heavy Plague Gauntlet (A3, AP(3), Poison)",
+                            "parentPackageUid": "VWRrd",
+                            "parentSectionUid": "YXfsx",
+                            "parentSectionId": "YXfsx",
+                            "id": "1z3rE"
+                        }
+                    ],
+                    "parentPackageUid": "VWRrd",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Plague Hammer"
+                    ]
+                },
+                {
+                    "id": "uIYApuC",
+                    "uid": "A8Q5M",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "cIGLG",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "lSeIem7k3"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Wings",
+                                    "type": "ArmyBookItem",
+                                    "label": "Wings (Flying)",
+                                    "content": [
+                                        {
+                                            "id": "-QJdqJEKjIpE",
+                                            "name": "Flying",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Wings (Flying)",
+                            "parentPackageUid": "VWRrd",
+                            "parentSectionUid": "A8Q5M",
+                            "parentSectionId": "A8Q5M",
+                            "id": "cIGLG"
+                        },
+                        {
+                            "uid": "zLFAD",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 20,
+                                    "unitId": "lSeIem7k3"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ByZPEb5StaKh",
+                                    "name": "Symbol of Plague",
+                                    "type": "ArmyBookRule",
+                                    "rating": 2,
+                                    "label": "Symbol of Plague(2)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Plague(2)",
+                            "parentPackageUid": "VWRrd",
+                            "parentSectionUid": "A8Q5M",
+                            "parentSectionId": "A8Q5M",
+                            "id": "zLFAD"
+                        },
+                        {
+                            "uid": "dGC4X",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "lSeIem7k3"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "47CAqf7ySlfc",
+                                    "name": "Caster",
+                                    "type": "ArmyBookRule",
+                                    "rating": 2,
+                                    "label": "Caster(2)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Caster(2)",
+                            "parentPackageUid": "VWRrd",
+                            "parentSectionUid": "A8Q5M",
+                            "parentSectionId": "A8Q5M",
+                            "id": "dGC4X"
+                        }
+                    ],
+                    "parentPackageUid": "VWRrd",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "78g-I",
+            "hint": "Champion",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "xt8Yjpv",
+                    "uid": "9txt0",
+                    "label": "Replace Plague Hammer and Sword",
+                    "options": [
+                        {
+                            "uid": "fNoGq",
+                            "cost": 0,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Plague Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 1,
+                                    "weaponId": "-L0mo2Fo",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Spear (A1, AP(2), Deadly(3), Poison)"
+                                },
+                                {
+                                    "name": "Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "eUnQjGsa",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Sword (A1, Poison)"
+                                }
+                            ],
+                            "label": "Sword (A1, Poison), Plague Spear (A1, AP(2), Deadly(3), Poison)",
+                            "parentPackageUid": "78g-I",
+                            "parentSectionUid": "9txt0",
+                            "parentSectionId": "9txt0",
+                            "id": "fNoGq"
+                        },
+                        {
+                            "uid": "Gu-dr",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Plague Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 2,
+                                    "attacks": 2,
+                                    "weaponId": "zsXPFW_r",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison"
+                                        },
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "2x Plague Sword (A2, Poison, Rending)"
+                                }
+                            ],
+                            "label": "2x Plague Sword (A2, Poison, Rending)",
+                            "parentSectionId": "9txt0",
+                            "id": "Gu-dr"
+                        },
+                        {
+                            "uid": "vR02H",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 20,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Plague Sling",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 12,
+                                    "attacks": 4,
+                                    "weaponId": "dR7aPSjZ",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Sling (12\", A4, Poison)"
+                                },
+                                {
+                                    "id": null,
+                                    "name": "Plague Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "FGnWPA6s",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Sword (A3, Poison)"
+                                }
+                            ],
+                            "label": "Plague Sling (12\", A4, Poison), Plague Sword (A3, Poison)",
+                            "parentSectionId": "9txt0",
+                            "id": "vR02H"
+                        }
+                    ],
+                    "parentPackageUid": "78g-I",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Plague Hammer",
+                        "Sword"
+                    ]
+                },
+                {
+                    "id": "DeHIDrO",
+                    "uid": "9eW-I",
+                    "label": "Replace any Plague Sword",
+                    "options": [
+                        {
+                            "uid": "Rspuh",
+                            "cost": 0,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 0,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Plague Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 2,
+                                    "weaponId": "IjejVbbB",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Gauntlet (A2, AP(1), Poison)"
+                                }
+                            ],
+                            "label": "Plague Gauntlet (A2, AP(1), Poison)",
+                            "parentPackageUid": "78g-I",
+                            "parentSectionUid": "9eW-I",
+                            "parentSectionId": "9eW-I",
+                            "id": "Rspuh"
+                        }
+                    ],
+                    "parentPackageUid": "78g-I",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Plague Sword"
+                    ]
+                },
+                {
+                    "id": "MqecNke",
+                    "uid": "IyIcs",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "llcva",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ByZPEb5StaKh",
+                                    "name": "Symbol of Plague",
+                                    "type": "ArmyBookRule",
+                                    "rating": 1,
+                                    "label": "Symbol of Plague(1)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Plague(1)",
+                            "parentPackageUid": "78g-I",
+                            "parentSectionUid": "IyIcs",
+                            "parentSectionId": "IyIcs",
+                            "id": "llcva"
+                        },
+                        {
+                            "uid": "ExsrZ",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "PQQpM60yMEQI",
+                                    "name": "Blessing of Plague",
+                                    "type": "ArmyBookRule",
+                                    "label": "Blessing of Plague",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Blessing of Plague",
+                            "parentPackageUid": "78g-I",
+                            "parentSectionUid": "IyIcs",
+                            "parentSectionId": "IyIcs",
+                            "id": "ExsrZ"
+                        },
+                        {
+                            "uid": "LgSwD",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Army Standard Bearer",
+                                    "type": "ArmyBookItem",
+                                    "bases": null,
+                                    "label": "Army Standard Bearer (Fear(3))",
+                                    "content": [
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Army Standard Bearer (Fear(3))",
+                            "parentPackageUid": "78g-I",
+                            "parentSectionUid": "IyIcs",
+                            "parentSectionId": "IyIcs",
+                            "id": "LgSwD"
+                        },
+                        {
+                            "uid": "1WjaB",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "47CAqf7ySlfc",
+                                    "name": "Caster",
+                                    "type": "ArmyBookRule",
+                                    "modify": true,
+                                    "rating": 2,
+                                    "label": "Caster(2)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Caster(2)",
+                            "parentSectionId": "IyIcs",
+                            "id": "1WjaB"
+                        }
+                    ],
+                    "parentPackageUid": "78g-I",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                },
+                {
+                    "id": "xYJDl_o",
+                    "uid": "H5nRE",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "gXvfp",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 55,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Throne of Plague",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "105x70",
+                                        "square": "100x50"
+                                    },
+                                    "label": "Throne of Plague (Claws (A3, Poison), Tough(3))",
+                                    "content": [
+                                        {
+                                            "name": "Claws",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 3,
+                                            "weaponId": "oiynjN5T",
+                                            "specialRules": [
+                                                {
+                                                    "id": "Naqc5mga9Uha",
+                                                    "name": "Poison",
+                                                    "type": "ArmyBookRule"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Throne of Plague (Claws (A3, Poison), Tough(3))",
+                            "parentSectionId": "H5nRE",
+                            "id": "gXvfp"
+                        },
+                        {
+                            "uid": "2y4Kn",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 135,
+                                    "unitId": "OH_Og3K-F"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Giant Snail",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "105x70",
+                                        "square": "100x50"
+                                    },
+                                    "label": "Giant Snail (Toxic Maw (A6, AP(1), Poison), Slime Trap, Slow, Tough(6))",
+                                    "content": [
+                                        {
+                                            "name": "Toxic Maw",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 6,
+                                            "weaponId": "ooQ0reLR",
+                                            "specialRules": [
+                                                {
+                                                    "id": "17crjK7P6_w6",
+                                                    "name": "AP",
+                                                    "type": "ArmyBookRule",
+                                                    "rating": 1
+                                                },
+                                                {
+                                                    "id": "Naqc5mga9Uha",
+                                                    "name": "Poison",
+                                                    "type": "ArmyBookRule"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 6
+                                        },
+                                        {
+                                            "id": "YtqYweXv3Sx1",
+                                            "name": "Slime Trap",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "Ldhtmr4H8b6G",
+                                            "name": "Slow",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Giant Snail (Toxic Maw (A6, AP(1), Poison), Slime Trap, Slow, Tough(6))",
+                            "parentSectionId": "H5nRE",
+                            "id": "2y4Kn"
+                        }
+                    ],
+                    "parentPackageUid": "78g-I",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "FZSgS",
+            "hint": "Furies",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "QC-dsek",
+                    "uid": "fpyuQ",
+                    "label": "Replace all Armblades",
+                    "options": [
+                        {
+                            "uid": "vKFQcI-",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "lUNJcJdiv"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "zY40GLL5",
+                                    "name": "Rending Claws",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 2,
+                                    "weaponId": "Bs7sQYrE",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison"
+                                        },
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Rending Claws (A2, Poison, Rending)"
+                                }
+                            ],
+                            "label": "Rending Claws (A2, Poison, Rending)",
+                            "parentSectionId": "fpyuQ",
+                            "id": "vKFQcI-"
+                        }
+                    ],
+                    "parentPackageUid": "FZSgS",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Armblades"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "D1",
+            "hint": "Command Group",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "ULanIAs",
+                    "uid": "6VwJPph",
+                    "label": "Upgrade up to three models with one",
+                    "options": [
+                        {
+                            "uid": "rg4oiEw",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "_OxfOEtOE"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "ofbYq2SXy"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "IPbePewVl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "qrG_DXJez5Dg",
+                                    "name": "Musician",
+                                    "type": "ArmyBookRule",
+                                    "label": "Musician",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Musician",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "6VwJPph",
+                            "parentSectionId": "6VwJPph",
+                            "id": "rg4oiEw"
+                        },
+                        {
+                            "uid": "KF2CMTD",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "_OxfOEtOE"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "ofbYq2SXy"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "IPbePewVl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "8HWdOwMYcI0p",
+                                    "name": "Sergeant",
+                                    "type": "ArmyBookRule",
+                                    "label": "Sergeant",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Sergeant",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "6VwJPph",
+                            "parentSectionId": "6VwJPph",
+                            "id": "KF2CMTD"
+                        },
+                        {
+                            "uid": "F5EVMBY",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "_OxfOEtOE"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "ofbYq2SXy"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "IPbePewVl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ywXKQKPOLjTF",
+                                    "name": "Banner",
+                                    "type": "ArmyBookRule",
+                                    "label": "Banner",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Banner",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "6VwJPph",
+                            "parentSectionId": "6VwJPph",
+                            "id": "F5EVMBY"
+                        }
+                    ],
+                    "parentPackageUid": "D1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "up to",
+                        "value": 3
+                    },
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "E1",
+            "hint": "Plague Warriors",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "VTn1sw4",
+                    "uid": "97DeS-1",
+                    "label": "Replace all Hand Weapons",
+                    "options": [
+                        {
+                            "uid": "cFcMLkc",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "_OxfOEtOE"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ltqkmldU",
+                                    "name": "Halberd",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 1,
+                                    "weaponId": "ltqkmldU",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Halberd (A1, Poison, Rending)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Halberd (A1, Poison, Rending)",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "97DeS-1",
+                            "parentSectionId": "97DeS-1",
+                            "id": "cFcMLkc"
+                        },
+                        {
+                            "uid": "1i_Y1yi",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 20,
+                                    "unitId": "_OxfOEtOE"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "WNbhGxVY",
+                                    "name": "Great Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 1,
+                                    "weaponId": "WNbhGxVY",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Great Weapon (A1, AP(2), Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Weapon (A1, AP(2), Poison)",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "97DeS-1",
+                            "parentSectionId": "97DeS-1",
+                            "id": "1i_Y1yi"
+                        },
+                        {
+                            "uid": "cYLog-U",
+                            "cost": 25,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "_OxfOEtOE"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "plH615b8",
+                                    "name": "Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 1,
+                                    "weaponId": "plH615b8",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "c45Fw0D2oGOk",
+                                            "name": "Counter",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Spear (A1, Counter, Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spear (A1, Counter, Poison)",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "97DeS-1",
+                            "parentSectionId": "97DeS-1",
+                            "id": "cYLog-U"
+                        },
+                        {
+                            "uid": "iE4pWv4",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "_OxfOEtOE"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "Qzt9xVWg",
+                                    "name": "Dual Hand Weapons",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 2,
+                                    "weaponId": "Qzt9xVWg",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Dual Hand Weapons (A2, Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Dual Hand Weapons (A2, Poison)",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "97DeS-1",
+                            "parentSectionId": "97DeS-1",
+                            "id": "iE4pWv4"
+                        }
+                    ],
+                    "parentPackageUid": "E1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Hand Weapons"
+                    ]
+                },
+                {
+                    "id": "4hJkveU",
+                    "uid": "HT8ocIZ",
+                    "label": "Upgrade one model with",
+                    "options": [
+                        {
+                            "uid": "FozRy03",
+                            "cost": 35,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 50,
+                                    "unitId": "_OxfOEtOE"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "fkBhKhTy7Ntf",
+                                    "name": "Banner of Plague",
+                                    "type": "ArmyBookRule",
+                                    "label": "Banner of Plague",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Banner of Plague",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "HT8ocIZ",
+                            "parentSectionId": "HT8ocIZ",
+                            "id": "FozRy03"
+                        }
+                    ],
+                    "parentPackageUid": "E1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "F1",
+            "hint": "Plague Fly Riders",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "rz7bhvN",
+                    "uid": "dEZjAIW",
+                    "label": "Upgrade all models with",
+                    "options": [
+                        {
+                            "uid": "2lZZcrQ",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 50,
+                                    "unitId": "IPbePewVl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "taCrkAcs",
+                                    "name": "Poisoned Spit",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 12,
+                                    "attacks": 3,
+                                    "weaponId": "taCrkAcs",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Poisoned Spit (12\", A3, Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Poisoned Spit (12\", A3, Poison)",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "dEZjAIW",
+                            "parentSectionId": "dEZjAIW",
+                            "id": "2lZZcrQ"
+                        }
+                    ],
+                    "parentPackageUid": "F1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "all"
+                    }
+                },
+                {
+                    "id": "sQwEIno",
+                    "uid": "QJ9Phbz",
+                    "label": "Replace all Stingers",
+                    "options": [
+                        {
+                            "uid": "2pIo6DL",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "IPbePewVl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "WjqEn5Yp",
+                                    "name": "Poisoned Stinger",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 3,
+                                    "weaponId": "WjqEn5Yp",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Poisoned Stinger (A3, AP(1), Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Poisoned Stinger (A3, AP(1), Poison)",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "QJ9Phbz",
+                            "parentSectionId": "QJ9Phbz",
+                            "id": "2pIo6DL"
+                        }
+                    ],
+                    "parentPackageUid": "F1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Stingers"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "G1",
+            "hint": "Soul Daemon",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "S5Uj3bU",
+                    "uid": "kgeRgpX",
+                    "label": "Replace Plague Sword",
+                    "options": [
+                        {
+                            "uid": "xL2zb",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 20,
+                                    "unitId": "QZjOFh3xk"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "5U6-mub_",
+                                    "name": "Heavy Plague Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 12,
+                                    "weaponId": "5U6-mub_",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Plague Gauntlet (A12, AP(2), Poison)"
+                                }
+                            ],
+                            "label": "Heavy Plague Gauntlet (A12, AP(2), Poison)",
+                            "parentSectionId": "kgeRgpX",
+                            "id": "xL2zb"
+                        }
+                    ],
+                    "parentPackageUid": "G1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Plague Sword"
+                    ]
+                },
+                {
+                    "id": "evWXOd5",
+                    "uid": "DsmRkh0",
+                    "label": "Replace Plague Cannon",
+                    "options": [
+                        {
+                            "uid": "OwGAJvd",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 20,
+                                    "unitId": "QZjOFh3xk"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "G6U45io1",
+                                    "name": "Heavy Plague Cannon",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 24,
+                                    "attacks": 6,
+                                    "weaponId": "G6U45io1",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Plague Cannon (24\", A6, AP(2), Poison)"
+                                }
+                            ],
+                            "label": "Heavy Plague Cannon (24\", A6, AP(2), Poison)",
+                            "parentSectionId": "DsmRkh0",
+                            "id": "OwGAJvd"
+                        }
+                    ],
+                    "parentPackageUid": "G1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Plague Cannon"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "Z3PEk",
+            "hint": "Plague Soul Spawns",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "mnVY6io",
+                    "uid": "RDNe3",
+                    "label": "Replace all Mutated Claws",
+                    "options": [
+                        {
+                            "uid": "PtbJd",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "XKdzOLrZN"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Heavy Plague Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "ZfTuqwZd",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Plague Sword (A3, Poison, Rending)"
+                                }
+                            ],
+                            "label": "Heavy Plague Sword (A3, Poison, Rending)",
+                            "parentPackageUid": "Z3PEk",
+                            "parentSectionUid": "RDNe3",
+                            "parentSectionId": "RDNe3",
+                            "id": "PtbJd"
+                        }
+                    ],
+                    "parentPackageUid": "Z3PEk",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Mutated Claws"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "QBjx3",
+            "hint": "Fury Champion",
+            "sync": "vJuokTQpJWj3_MrJ",
+            "sections": [
+                {
+                    "id": "8QOKfNR",
+                    "uid": "rhph_",
+                    "label": "Replace Plague Hammer and Sword",
+                    "options": [
+                        {
+                            "uid": "_fXYt",
+                            "cost": 0,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "Gyc8X7kHv"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Plague Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 1,
+                                    "weaponId": "-L0mo2Fo",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Spear (A1, AP(2), Deadly(3), Poison)"
+                                },
+                                {
+                                    "name": "Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "eUnQjGsa",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Sword (A1, Poison)"
+                                }
+                            ],
+                            "label": "Sword (A1, Poison), Plague Spear (A1, AP(2), Deadly(3), Poison)",
+                            "parentPackageUid": "QBjx3",
+                            "parentSectionUid": "rhph_",
+                            "parentSectionId": "rhph_",
+                            "id": "_fXYt"
+                        },
+                        {
+                            "uid": "tF661",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "Gyc8X7kHv"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Plague Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 2,
+                                    "attacks": 2,
+                                    "weaponId": "zsXPFW_r",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison"
+                                        },
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "2x Plague Sword (A2, Poison, Rending)"
+                                }
+                            ],
+                            "label": "2x Plague Sword (A2, Poison, Rending)",
+                            "parentPackageUid": "QBjx3",
+                            "parentSectionUid": "rhph_",
+                            "parentSectionId": "rhph_",
+                            "id": "tF661"
+                        },
+                        {
+                            "uid": "1aLnZ",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "Gyc8X7kHv"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Plague Sling",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 12,
+                                    "attacks": 4,
+                                    "weaponId": "dR7aPSjZ",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Sling (12\", A4, Poison)"
+                                },
+                                {
+                                    "id": null,
+                                    "name": "Plague Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "FGnWPA6s",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Sword (A3, Poison)"
+                                }
+                            ],
+                            "label": "Plague Sling (12\", A4, Poison), Plague Sword (A3, Poison)",
+                            "parentPackageUid": "QBjx3",
+                            "parentSectionUid": "rhph_",
+                            "parentSectionId": "rhph_",
+                            "id": "1aLnZ"
+                        }
+                    ],
+                    "parentPackageUid": "QBjx3",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Plague Hammer",
+                        "Sword"
+                    ]
+                },
+                {
+                    "id": "GyBkW8L",
+                    "uid": "vZMlo",
+                    "label": "Replace any Plague Sword",
+                    "options": [
+                        {
+                            "uid": "ZwK7t",
+                            "cost": 0,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 0,
+                                    "unitId": "Gyc8X7kHv"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Plague Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 2,
+                                    "weaponId": "IjejVbbB",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Plague Gauntlet (A2, AP(1), Poison)"
+                                }
+                            ],
+                            "label": "Plague Gauntlet (A2, AP(1), Poison)",
+                            "parentPackageUid": "QBjx3",
+                            "parentSectionUid": "vZMlo",
+                            "parentSectionId": "vZMlo",
+                            "id": "ZwK7t"
+                        }
+                    ],
+                    "parentPackageUid": "QBjx3",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Plague Sword"
+                    ]
+                },
+                {
+                    "id": "CrKhDEy",
+                    "uid": "oyu7f",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "s6nt-",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "Gyc8X7kHv"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ByZPEb5StaKh",
+                                    "name": "Symbol of Plague",
+                                    "type": "ArmyBookRule",
+                                    "rating": 1,
+                                    "label": "Symbol of Plague(1)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Plague(1)",
+                            "parentPackageUid": "QBjx3",
+                            "parentSectionUid": "oyu7f",
+                            "parentSectionId": "oyu7f",
+                            "id": "s6nt-"
+                        },
+                        {
+                            "uid": "PY00R",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "Gyc8X7kHv"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "PQQpM60yMEQI",
+                                    "name": "Blessing of Plague",
+                                    "type": "ArmyBookRule",
+                                    "label": "Blessing of Plague",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Blessing of Plague",
+                            "parentPackageUid": "QBjx3",
+                            "parentSectionUid": "oyu7f",
+                            "parentSectionId": "oyu7f",
+                            "id": "PY00R"
+                        }
+                    ],
+                    "parentPackageUid": "QBjx3",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                }
+            ],
+            "calcErrors": false
+        }
+    ],
+    "customRules": [],
+    "customWeapons": [
+        {
+            "id": "1WNU10gi",
+            "name": "Sever & Cleaver",
+            "label": "Sever & Cleaver (A1, AP(1), Deadly(3), Poison)",
+            "range": 0,
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "name": "AP",
+                    "type": "ArmyBookRule",
+                    "rating": 1
+                },
+                {
+                    "id": "_mrPya5SXSqW",
+                    "name": "Deadly",
+                    "type": "ArmyBookRule",
+                    "rating": 3
+                },
+                {
+                    "id": "Naqc5mga9Uha",
+                    "name": "Poison",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        }
+    ],
+    "spells": [
+        {
+            "id": "J49Dl",
+            "name": "Blessed Virus",
+            "type": 1,
+            "effect": "Target 2 friendly units within 12\" get Stealth next time they are shot at.",
+            "threshold": 1,
+            "spellbookId": "Dy8JS",
+            "effectSkirmish": "Target 4 friendly units within 12\" get Stealth next time they are shot at."
+        },
+        {
+            "id": "NLQai",
+            "name": "Muscular Atrophy",
+            "type": 0,
+            "effect": "Target enemy unit within 18\u201d takes 1 hit with Blast(3).",
+            "threshold": 1,
+            "spellbookId": "_fl49",
+            "effectSkirmish": "Target enemy unit within 9\u201d takes 1 hit with Blast(3)."
+        },
+        {
+            "id": "QTyGH",
+            "name": "Putrefaction",
+            "type": 1,
+            "effect": "Target 2 friendly units within 12\" get AP(+1) next time they fight in melee.",
+            "threshold": 2,
+            "spellbookId": "gd3uG",
+            "effectSkirmish": "Target 4 friendly units within 12\" get AP(+1) next time they fight in melee."
+        },
+        {
+            "id": "wOq34",
+            "name": "Plague Curse",
+            "type": 0,
+            "effect": "Target enemy unit within 12\" takes 1 hit with AP(4) and Deadly(3).",
+            "threshold": 2,
+            "spellbookId": "tNVWP",
+            "effectSkirmish": "Target enemy unit within 12\" takes 1 hit with AP(2) and Deadly(3)."
+        },
+        {
+            "id": "RoTN4",
+            "name": "Pestilence",
+            "type": 2,
+            "effect": "Target 2 enemy units within 18\" move -3\" next time they Advance, or -6\" next time they Charge/Rush.",
+            "threshold": 3,
+            "spellbookId": "tnhFl",
+            "effectSkirmish": "Target 4 enemy units within 18\" move -3\" next time they Advance, or -6\" next time they Charge/Rush."
+        },
+        {
+            "id": "tB0nB",
+            "name": "Rot Wave",
+            "type": 0,
+            "effect": "Target enemy unit within 12\" takes 6 hits with AP(2).",
+            "threshold": 3,
+            "spellbookId": "cJZ_-",
+            "effectSkirmish": "Target enemy unit within 12\" takes 3 hits with AP(2)."
+        }
+    ],
+    "modifiedAt": "2025-06-30T15:29:51.375Z",
+    "editedAt": "2025-06-30T15:23:49.007Z",
+    "official": true,
+    "versionString": "3.4.4",
+    "coverImagePath": "https://i.imgur.com/9PyieI9.png",
+    "coverImageCredit": null,
+    "bannerImagePath": "https://i.imgur.com/jZAjYti.png",
+    "visibility": 1,
+    "factionId": "vJuokTQpJWj3_MrJ",
+    "factionName": "Wormhole Daemons",
+    "factionRelation": "Aspect",
+    "popularity": 0,
+    "downvotes": 0,
+    "partnerSettings": {
+        "images": [
+            "https://cdn2.myminifactory.com/assets/object-assets/6339ccd189b5f/images/720X720-dmp-army-1b.jpg",
+            "https://cdn2.myminifactory.com/assets/object-assets/6388d1152e21d/images/720X720-dmp-avatar-render-ads-12-1.jpg",
+            "https://cdn2.myminifactory.com/assets/object-assets/638a900dae35f/images/720X720-dmp-epic-avatar-render-ads-10.jpg"
+        ],
+        "storeLinks": [
+            "https://www.myminifactory.com/users/onepagerules",
+            "https://www.etsy.com/shop/onepagerules"
+        ]
+    },
+    "balanceValid": true,
+    "balanceValidReason": 0,
+    "loreUrl": null,
+    "username": "onepagerules",
+    "voted": null,
+    "armyForgeUrl": "https://army-forge.onepagerules.com/listConfiguration?armyId=fmuqw5lr5l6dq0mq&faction=Wormhole Daemons",
+    "specialRules": [
+        {
+            "id": "QMJRgueQoFoF",
+            "name": "Daemon",
+            "aliasedRuleId": null,
+            "description": "This model may be deployed as if it had Ambush or Scout, but only up to half of the units with this rule in the army may deploy using one or the other (rounding up).",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "YtqYweXv3Sx1",
+            "name": "Slime Trap",
+            "aliasedRuleId": null,
+            "description": "Once per this unit's activation, before attacking, pick one enemy unit within 6\". Next time it moves, it moves -2\u201d when using Advance, and -4\u201d when using Rush/Charge.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "ByZPEb5StaKh",
+            "name": "Symbol of Plague",
+            "aliasedRuleId": null,
+            "description": "Once per game, when this model activates, before attacking, roll X dice. For each 2+ one enemy unit within 12\" takes 3 hits with Poison.",
+            "hasRating": true,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "rqBYj1yANC3J",
+            "name": "Unique",
+            "aliasedRuleId": null,
+            "description": "This unit may only be taken once per army.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "fkBhKhTy7Ntf",
+            "name": "Banner of Plague",
+            "aliasedRuleId": "-05w6vRgH2k9",
+            "description": "This model and its unit get Rending in melee.",
+            "hasRating": false,
+            "coreType": 2,
+            "targetType": 1
+        },
+        {
+            "id": "PCZBbjukLr7S",
+            "name": "Power Shrooms",
+            "aliasedRuleId": null,
+            "description": "Once per this unit's activation, pick one friendly unit within 12\", which gets +1 to hit next time it fights in melee.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "ArjSyO5IUH9s",
+            "name": "Putrid",
+            "aliasedRuleId": "AlIZbh-afBYi",
+            "description": "When taking a wound, roll one die. On a 6+ it is ignored.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "PQQpM60yMEQI",
+            "name": "Blessing of Plague",
+            "aliasedRuleId": "V3YzPPkZm8at",
+            "description": "This model and its unit get Regeneration.",
+            "hasRating": false,
+            "coreType": 2,
+            "targetType": 1
+        },
+        {
+            "id": "bLM55UxJGDy5",
+            "name": "Healing Miasma",
+            "aliasedRuleId": "44WsNmMNPKXH",
+            "description": "Once per this unit's activation, pick one friendly unit within 12\", which gets Regeneration next time it takes wounds.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "FAMbscK5vhSu",
+            "name": "Scout",
+            "aliasedRuleId": null,
+            "description": "May be set aside before deployment. After all other units are deployed, must be deployed and may then be placed anywhere within 12\u201d of their position. Players alternate in placing Scout units, starting with the player that activates next.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "6mJw5IdqSqNC",
+            "name": "Ambush",
+            "aliasedRuleId": null,
+            "description": "May be set aside before deployment. At the start of any round after the first, may be deployed anywhere over 9\u201d away from enemy units. Players alternate in placing Ambush units, starting with the player that activates next. Units that deploy via Ambush can\u2019t seize or contest objectives on the round they deploy.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "Naqc5mga9Uha",
+            "name": "Poison",
+            "aliasedRuleId": null,
+            "description": "Ignores Regeneration, and the target must re-roll unmodified Defense rolls of 6 when blocking hits.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "9jyvRoBODD-O",
+            "name": "Stealth",
+            "aliasedRuleId": null,
+            "description": "Enemies get -1 to hit rolls when shooting at units where all models have this rule from over 9\" away.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "w_vX0mi58KKt",
+            "name": "Blast",
+            "aliasedRuleId": null,
+            "description": "Ignores cover, and after resolving other special rules, each hit is multiplied by X, where X is up to as many hits as models in the target unit.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "17crjK7P6_w6",
+            "name": "AP",
+            "aliasedRuleId": null,
+            "description": "Targets get -X to Defense rolls when blocking hits.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "_mrPya5SXSqW",
+            "name": "Deadly",
+            "aliasedRuleId": null,
+            "description": "Assign each wound to one model, and multiply it by X. Hits from Deadly must be resolved first, and these wounds don\u2019t carry over to other models if the original target is killed.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        }
+    ],
+    "creator": false,
+    "isCreator": false,
+    "gameSystemId": 2,
+    "gameSystemSlug": "grimdark-future",
+    "aberration": "GF",
+    "gameSystemKey": "GF",
+    "flavouredUid": "fmuqw5lr5l6dq0mq~2"
+}
