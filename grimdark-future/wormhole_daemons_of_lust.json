@@ -1,0 +1,3760 @@
+{
+    "uid": "9qvy1oufoangt2gl",
+    "enabledGameSystems": [
+        2,
+        3,
+        9,
+        10
+    ],
+    "name": "Wormhole Daemons of Lust",
+    "hint": null,
+    "background": "The Wormhole Daemons are monstrous servants of the Havoc Gods who emerge from a different dimension throughout the galaxy. Their forms vary greatly, depending on which god they serve.\n\nWormhole Daemons are cast offs of dying gods who desperately hope to buy more time for themselves. These Daemons emerge suddenly from wormholes throughout the galaxy, to serve the eldritch will of their gods, only to disappear just as quickly once they have achieved their ends. Their gods are ready to leave nothing but havoc in their wake, just in hopes of extending their own lives for a little longer.",
+    "backgroundFull": "For aeons, powerful beings resided in a place beyond space, between the wormholes. Pure psychic entities, they lacked physical form and lived without fear of pain or death. Little can be said for certain about these beings or their origins, as their existence predates the records of even the oldest known civilizations in the galaxy. They observed passively, watching the galaxy progress, but rarely interacted with the species that lived within.\n\nThis changed suddenly, when one of their species died. Many have speculated about the cause of this death, but so far the matter remains a mystery. This was the first time one of their kind had experienced death, and others reacted first with curiosity, followed by horror. The horror only grew worse as death began to spread. The deaths started to mount and the rest began to recognize the signs of entropy and decay in themselves.\n\nEach entity would react in their own way, but most would eventually succumb with few exceptions. The being now known as Lust sought to cut away at itself, slicing any signs of imperfection and weakness. Another known as Change, sought to accumulate knowledge more quickly than it could decay. Plague found salvation in physical form, using its power to spread itself and re-assimilate any that it infected. Finally, War learned to draw strength from those it slew.\n\nSoon, these beings turned their attention outwards, hoping that the material world might allow them to stall their demise for a time longer. Anguished to survive, they sought out followers from the lost and desperate and offered them power in exchange for their service and worship. Those who rejected these gods came to know them as Havoc Gods due to the zealotry of their followers and the unrest that they caused.\n\nThese Gods are able to manifest their will in the physical world through aspects, fragments of their power and minds, which most refer to as their Daemons. Once manifested, these aspects are mortal, and vulnerable to death and harm, needing food to survive, and which can even adapt and change with experience. Gods must sacrifice a portion of their power to create Daemons, with greater Daemons requiring more of their essence to be contributed. As such, each Havoc God can only manifest so many Daemons at once, and must lose a portion of their power to do so, claiming it back when a Daemon dies.\n\nWhen they are not carrying out the will of their gods, the Daemons often dwell within a strange space between Wormholes. Their control over these wormholes allows them to appear and disappear within physical space rapidly, allowing them to carry out their God\u2019s will without fear of reprisal.\n\nHow will you serve the will of your god?",
+    "units": [
+        {
+            "id": "LReGGIdjk",
+            "cost": 895,
+            "name": "Avatar of Lust",
+            "size": 1,
+            "sync": {
+                "unitId": "7PyQwyu",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "120x92",
+                "square": "150x100"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "47CAqf7ySlfc",
+                    "name": "Caster",
+                    "rating": 4,
+                    "label": "Caster(4)"
+                },
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 3,
+                    "label": "Fear(3)"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 18,
+                    "label": "Tough(18)"
+                }
+            ],
+            "valid": true,
+            "defense": 2,
+            "quality": 2,
+            "weapons": [
+                {
+                    "id": "nnasmgbi",
+                    "name": "Exalted Ritual Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 2,
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "Xh10S7Td",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        }
+                    ],
+                    "label": "2x Exalted Ritual Hammer (A3, Blast(3))",
+                    "originalCount": 2
+                },
+                {
+                    "id": "7lB69q36",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 6,
+                    "weaponId": "BvXlHjOH",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A6, AP(2))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "A1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "dzUvtuvTe",
+            "cost": 495,
+            "name": "Ascended Harbinger of Lust",
+            "size": 1,
+            "sync": {
+                "unitId": "6stmIdk",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "105x70",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 2,
+                    "label": "Fear(2)"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 12,
+                    "additional": false,
+                    "label": "Tough(12)"
+                }
+            ],
+            "valid": true,
+            "defense": 2,
+            "quality": 2,
+            "weapons": [
+                {
+                    "id": "RJN9I9Rt",
+                    "name": "Great Ritual Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 2,
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "bZEeJIY3",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        }
+                    ],
+                    "label": "2x Great Ritual Hammer (A2, Blast(3))",
+                    "originalCount": 2
+                },
+                {
+                    "id": "XJgJbcld",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 4,
+                    "weaponId": "l9ncuAr5",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A4, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "B1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "HJpCZHhtB",
+            "cost": 160,
+            "name": "Harbinger of Lust",
+            "size": 1,
+            "sync": {
+                "unitId": "x5U5JgA",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "60",
+                "square": "50"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 1,
+                    "additional": false,
+                    "label": "Fear(1)"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "additional": false,
+                    "label": "Tough(6)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "dNx3HWV7",
+                    "name": "Ritual Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 2,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "Bd0ZnobX",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        }
+                    ],
+                    "label": "2x Ritual Hammer (A1, Blast(3))",
+                    "originalCount": 2
+                },
+                {
+                    "id": "5FCF8EZ9",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "hyB0WaAL",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A2, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "FkCgO"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "46SlFZLb0",
+            "cost": 55,
+            "name": "Champion of Lust",
+            "size": 1,
+            "sync": {
+                "unitId": "E0VMxeY",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "6zOgh",
+                    "name": "Blade",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "oNRSy-Dm",
+                    "specialRules": [],
+                    "label": "Blade (A1)",
+                    "originalCount": 1
+                },
+                {
+                    "id": "dNx3HWV7",
+                    "name": "Ritual Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "Bd0ZnobX",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        }
+                    ],
+                    "label": "Ritual Hammer (A1, Blast(3))",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "gwQ59"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "CVUJbbEcD",
+            "cost": 40,
+            "name": "Fury Champion of Lust",
+            "size": 1,
+            "sync": {
+                "unitId": "1Jztujo",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "whgSlbny",
+                    "name": "Blade",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "oNRSy-Dm",
+                    "specialRules": [],
+                    "label": "Blade (A1)",
+                    "originalCount": 1
+                },
+                {
+                    "id": "SN6g5",
+                    "name": "Ritual Hammer",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "Bd0ZnobX",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "w_vX0mi58KKt",
+                            "name": "Blast",
+                            "rating": 3,
+                            "label": "Blast(3)"
+                        }
+                    ],
+                    "label": "Ritual Hammer (A1, Blast(3))",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "L1A8-"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "8z-_WuDqM",
+            "cost": 80,
+            "name": "Infernal Harpist",
+            "size": 1,
+            "sync": {
+                "unitId": "Lq2_MvM",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "40",
+                "square": "40"
+            },
+            "items": [
+                {
+                    "id": "UtMvB",
+                    "name": "Infernal Harp",
+                    "type": "ArmyBookItem",
+                    "bases": null,
+                    "content": [
+                        {
+                            "id": "q9ejdIO2cO12",
+                            "name": "Song of Banishment",
+                            "type": "ArmyBookRule"
+                        }
+                    ],
+                    "count": 1
+                }
+            ],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "additional": false,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "_aCn0lNx",
+                    "name": "Blade",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "oNRSy-Dm",
+                    "specialRules": [],
+                    "label": "Blade (A1)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "D1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "5iOtr5lvQ",
+            "cost": 75,
+            "name": "Lust Warriors",
+            "size": 5,
+            "sync": {
+                "unitId": "a2FywBB",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "YrBrDBs3",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "attacksMultiplier": null,
+                    "label": "Hand Weapon (A1)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1",
+                "F1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "oJkDvTVkl",
+            "cost": 85,
+            "name": "Lust Furies",
+            "size": 5,
+            "sync": {
+                "unitId": "57apip-",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "whgSlbny",
+                    "name": "Armblades",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "attacks": 2,
+                    "weaponId": "whgSlbny",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Armblades (A2, AP(1))",
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "ZGnOB"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "IKvQJNvaI",
+            "cost": 85,
+            "name": "Shooter-Furies",
+            "size": 5,
+            "sync": {
+                "unitId": "1s7g5E-",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "whgSlbny",
+                    "name": "Crossbow",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 12,
+                    "attacks": 2,
+                    "weaponId": "rCVhCNTQ",
+                    "specialRules": [],
+                    "label": "Crossbow (12\", A2)",
+                    "originalCount": 5
+                },
+                {
+                    "id": "OZdjy",
+                    "name": "Claws",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "S652usl0",
+                    "specialRules": [],
+                    "attacksMultiplier": null,
+                    "label": "Claws (A1)",
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "gIJ9ndmjS",
+            "cost": 120,
+            "name": "Lust Shooters",
+            "size": 5,
+            "sync": {
+                "unitId": "x3csCb8",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "YrBrDBs3",
+                    "name": "Crossbow",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 12,
+                    "attacks": 2,
+                    "weaponId": "rCVhCNTQ",
+                    "specialRules": [],
+                    "label": "Crossbow (12\", A2)",
+                    "originalCount": 5
+                },
+                {
+                    "id": "fy_G2",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "count": 5,
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "attacksMultiplier": null,
+                    "label": "Hand Weapon (A1)",
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "iLm-1lf9E",
+            "cost": 115,
+            "name": "Lust Beast Riders",
+            "size": 5,
+            "sync": {
+                "unitId": "MMUtjgY",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "60x35",
+                "square": "50x25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "IwJytid5UfwX",
+                    "name": "Very Fast",
+                    "label": "Very Fast"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "YrBrDBs3",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "attacksMultiplier": null,
+                    "label": "Hand Weapon (A1)",
+                    "count": 5,
+                    "originalCount": 5
+                },
+                {
+                    "id": "jzvz99QX",
+                    "name": "Toxin Claws",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "Tb-hqdkn",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Toxin Claws (A1, Poison)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "GCslKvVrj",
+            "cost": 90,
+            "name": "Snake Swarms",
+            "size": 3,
+            "sync": {
+                "unitId": "YdpRhrw",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "type": 0,
+            "bases": {
+                "round": "40",
+                "square": "40"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "label": "Overload"
+                },
+                {
+                    "id": "JSKVyurtWIyW",
+                    "name": "Strider",
+                    "label": "Strider"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "XmBLF",
+                    "name": "Swarm Attacks",
+                    "type": "ArmyBookWeapon",
+                    "count": 3,
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "47t3-yyc",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Swarm Attacks (A3, Poison)",
+                    "originalCount": 3
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "NKX25Iojs",
+            "key": "new-unit",
+            "cost": 170,
+            "name": "Lust Daemon Spawn",
+            "size": 3,
+            "sync": {
+                "unitId": "VqaogKq",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "40",
+                "square": "40"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "label": "Overload"
+                },
+                {
+                    "id": "JSKVyurtWIyW",
+                    "name": "Strider",
+                    "label": "Strider"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "nF1EMrg9",
+                    "name": "Mutated Claws",
+                    "type": "ArmyBookWeapon",
+                    "count": 3,
+                    "attacks": 4,
+                    "weaponId": "nF1EMrg9",
+                    "specialRules": [],
+                    "label": "Mutated Claws (A4)",
+                    "originalCount": 3
+                }
+            ],
+            "upgrades": [
+                "vShmf"
+            ],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "FlopShMvG",
+            "cost": 145,
+            "name": "Lust Fiend",
+            "size": 1,
+            "sync": {
+                "unitId": "od4CPBS",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "90x52",
+                "square": "75x50"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 4,
+                    "additional": false,
+                    "label": "Impact(4)"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "additional": false,
+                    "label": "Tough(6)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "P9pVMszB",
+                    "name": "Toxin Claws",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 4,
+                    "weaponId": "_iH6FriF",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Toxin Claws (A4, Poison)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "RUdN0BIzN",
+            "cost": 155,
+            "name": "Razor-Flail Chariot",
+            "size": 1,
+            "sync": {
+                "unitId": "Vwaziw1",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "120x92",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 1,
+                    "label": "Fear(1)"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 4,
+                    "label": "Impact(4)"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "label": "Tough(6)"
+                },
+                {
+                    "id": "IwJytid5UfwX",
+                    "name": "Very Fast",
+                    "label": "Very Fast"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "zj3_u",
+                    "name": "Razor-Flail Crew",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "O9hF7znx",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "umbiz4tnEyF8",
+                            "name": "Lance",
+                            "label": "Lance"
+                        }
+                    ],
+                    "label": "Razor-Flail Crew (A2, Lance)",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "OwCH6tIy",
+                    "name": "Toxin Claws",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "-ih-zpr0",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Toxin Claws (A2, Poison)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "s4bFC-UKh",
+            "cost": 220,
+            "name": "Sacred Mirror",
+            "size": 1,
+            "sync": {
+                "unitId": "H_m9hcm",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "90x52",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "koPtek27FIHo",
+                    "name": "Magic Absorption",
+                    "label": "Magic Absorption"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "additional": false,
+                    "label": "Tough(6)"
+                },
+                {
+                    "id": "47CAqf7ySlfc",
+                    "name": "Caster",
+                    "rating": 3,
+                    "label": "Caster(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "GwtOgnqg",
+                    "name": "Horrific Reflection",
+                    "type": "ArmyBookWeapon",
+                    "range": 12,
+                    "attacks": 2,
+                    "weaponId": "GwtOgnqg",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 3,
+                            "label": "AP(3)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "_mrPya5SXSqW",
+                            "name": "Deadly",
+                            "rating": 3,
+                            "label": "Deadly(3)"
+                        }
+                    ],
+                    "label": "Horrific Reflection (12\", A2, AP(3), Deadly(3))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "e2sjPFAP",
+                    "name": "Crew Attack",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 3,
+                    "weaponId": "e2sjPFAP",
+                    "specialRules": [],
+                    "label": "Crew Attack (A3)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "_SOmd_s0L",
+            "cost": 740,
+            "name": "Soul Daemon of Lust",
+            "size": 1,
+            "sync": {
+                "unitId": "UNWCIUd",
+                "syncAutomatic": true,
+                "parentArmyBookId": "CuyCCyZTIHo5rc0Z"
+            },
+            "bases": {
+                "round": "120x92",
+                "square": "150x100"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "QMJRgueQoFoF",
+                    "name": "Daemon",
+                    "label": "Daemon"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 3,
+                    "label": "Fear(3)"
+                },
+                {
+                    "id": "aCqB1wHimxyc",
+                    "name": "Overload",
+                    "additional": false,
+                    "label": "Overload"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 18,
+                    "additional": false,
+                    "label": "Tough(18)"
+                }
+            ],
+            "valid": true,
+            "defense": 2,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "88iGEn8C",
+                    "name": "Lust Cannon",
+                    "type": "ArmyBookWeapon",
+                    "range": 24,
+                    "attacks": 9,
+                    "weaponId": "88iGEn8C",
+                    "specialRules": [],
+                    "label": "Lust Cannon (24\", A9)",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "ys26SZuV",
+                    "name": "Lust Sword",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 18,
+                    "weaponId": "ys26SZuV",
+                    "specialRules": [],
+                    "label": "Lust Sword (A18)",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "7lB69q36",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 6,
+                    "weaponId": "BvXlHjOH",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        }
+                    ],
+                    "attacksMultiplier": null,
+                    "label": "Stomp (A6, AP(2))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "G1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        }
+    ],
+    "upgradePackages": [
+        {
+            "uid": "A1",
+            "hint": "Avatar",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "Z2rcwVu",
+                    "uid": "y1b3IGa",
+                    "label": "Replace any Exalted Ritual Hammer",
+                    "options": [
+                        {
+                            "uid": "zaJz4PT",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "LReGGIdjk"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "Xh10S7Td",
+                                    "name": "Exalted Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 9,
+                                    "weaponId": "nnasmgbi",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Exalted Ritual Blade (A9, Rending)"
+                                }
+                            ],
+                            "label": "Exalted Ritual Blade (A9, Rending)",
+                            "parentSectionId": "y1b3IGa",
+                            "id": "zaJz4PT"
+                        },
+                        {
+                            "uid": "JlRhb",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "LReGGIdjk"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "Wl0gy_Lt",
+                                    "name": "Exalted Crossbow",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 12,
+                                    "attacks": 12,
+                                    "weaponId": "Wl0gy_Lt",
+                                    "specialRules": [],
+                                    "label": "Exalted Crossbow (12\", A12)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Exalted Crossbow (12\", A12)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "y1b3IGa",
+                            "parentSectionId": "y1b3IGa",
+                            "id": "JlRhb"
+                        },
+                        {
+                            "uid": "bw6hhmX",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 60,
+                                    "unitId": "LReGGIdjk"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "nT7y21X1",
+                                    "name": "Exalted Ritual Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "nT7y21X1",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Exalted Ritual Spear (A3, AP(2), Deadly(3))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Exalted Ritual Spear (A3, AP(2), Deadly(3))",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "y1b3IGa",
+                            "parentSectionId": "y1b3IGa",
+                            "id": "bw6hhmX"
+                        },
+                        {
+                            "uid": "lOe1IOa",
+                            "cost": 70,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 120,
+                                    "unitId": "LReGGIdjk"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "mAhGpmDN",
+                                    "name": "Exalted Ritual Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 9,
+                                    "weaponId": "mAhGpmDN",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Exalted Ritual Gauntlet (A9, AP(3))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Exalted Ritual Gauntlet (A9, AP(3))",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "y1b3IGa",
+                            "parentSectionId": "y1b3IGa",
+                            "id": "lOe1IOa"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Exalted Ritual Hammer"
+                    ]
+                },
+                {
+                    "id": "8xSWAV1",
+                    "uid": "vCNjaC3",
+                    "label": "Upgrade with",
+                    "options": [
+                        {
+                            "uid": "svJX6dK",
+                            "cost": 60,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 55,
+                                    "unitId": "LReGGIdjk"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "_TS6QgIwZ-YZ",
+                                    "name": "Symbol of Lust",
+                                    "type": "ArmyBookRule",
+                                    "rating": 4,
+                                    "label": "Symbol of Lust(4)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Lust(4)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "vCNjaC3",
+                            "parentSectionId": "vCNjaC3",
+                            "id": "svJX6dK"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade"
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "B1",
+            "hint": "Ascended",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "hT7Vifg",
+                    "uid": "ZD_tV32",
+                    "label": "Replace any Great Ritual Hammer",
+                    "options": [
+                        {
+                            "uid": "8GwxTfo",
+                            "cost": -5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 20,
+                                    "unitId": "dzUvtuvTe"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "7p3FyrEi",
+                                    "name": "Great Ritual Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 2,
+                                    "weaponId": "7p3FyrEi",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Great Ritual Spear (A2, AP(1), Deadly(3))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Ritual Spear (A2, AP(1), Deadly(3))",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "ZD_tV32",
+                            "parentSectionId": "ZD_tV32",
+                            "id": "8GwxTfo"
+                        },
+                        {
+                            "uid": "7wZlO34",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "dzUvtuvTe"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "bZEeJIY3",
+                                    "name": "Great Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 6,
+                                    "weaponId": "RJN9I9Rt",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Great Ritual Blade (A6, Rending)"
+                                }
+                            ],
+                            "label": "Great Ritual Blade (A6, Rending)",
+                            "parentSectionId": "ZD_tV32",
+                            "id": "7wZlO34"
+                        },
+                        {
+                            "uid": "rBZeg",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "dzUvtuvTe"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "DdWoeSsi",
+                                    "name": "Great Crossbow",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 12,
+                                    "attacks": 8,
+                                    "weaponId": "DdWoeSsi",
+                                    "specialRules": [],
+                                    "label": "Great Crossbow (12\", A8)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Crossbow (12\", A8)",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "ZD_tV32",
+                            "parentSectionId": "ZD_tV32",
+                            "id": "rBZeg"
+                        },
+                        {
+                            "uid": "8pDhn-w",
+                            "cost": 45,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 80,
+                                    "unitId": "dzUvtuvTe"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ZBYIRBBs",
+                                    "name": "Great Ritual Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 6,
+                                    "weaponId": "ZBYIRBBs",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Great Ritual Gauntlet (A6, AP(3))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Ritual Gauntlet (A6, AP(3))",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "ZD_tV32",
+                            "parentSectionId": "ZD_tV32",
+                            "id": "8pDhn-w"
+                        }
+                    ],
+                    "parentPackageUid": "B1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Great Ritual Hammer"
+                    ]
+                },
+                {
+                    "id": "0OUSRHp",
+                    "uid": "2x7LvXF",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "qs4SBMX",
+                            "cost": 45,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "dzUvtuvTe"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "_TS6QgIwZ-YZ",
+                                    "name": "Symbol of Lust",
+                                    "type": "ArmyBookRule",
+                                    "rating": 3,
+                                    "label": "Symbol of Lust(3)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Lust(3)",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "2x7LvXF",
+                            "parentSectionId": "2x7LvXF",
+                            "id": "qs4SBMX"
+                        },
+                        {
+                            "uid": "y2yC5Z7",
+                            "cost": 60,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 70,
+                                    "unitId": "dzUvtuvTe"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "47CAqf7ySlfc",
+                                    "name": "Caster",
+                                    "type": "ArmyBookRule",
+                                    "rating": 3,
+                                    "label": "Caster(3)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Caster(3)",
+                            "parentPackageUid": "B1",
+                            "parentSectionUid": "2x7LvXF",
+                            "parentSectionId": "2x7LvXF",
+                            "id": "y2yC5Z7"
+                        }
+                    ],
+                    "parentPackageUid": "B1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "FkCgO",
+            "hint": "Harbinger",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "dBxMWTu",
+                    "uid": "Qh1x7",
+                    "label": "Replace any Ritual Hammer",
+                    "options": [
+                        {
+                            "uid": "zTUca",
+                            "cost": -5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "HJpCZHhtB"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Ritual Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "I7oI8kQy",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Ritual Spear (A1, AP(1), Deadly(3))"
+                                }
+                            ],
+                            "label": "Ritual Spear (A1, AP(1), Deadly(3))",
+                            "parentPackageUid": "FkCgO",
+                            "parentSectionUid": "Qh1x7",
+                            "parentSectionId": "Qh1x7",
+                            "id": "zTUca"
+                        },
+                        {
+                            "uid": "NiGs0",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "HJpCZHhtB"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Heavy Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "D4Ym0ARP",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Ritual Blade (A3, Rending)"
+                                }
+                            ],
+                            "label": "Heavy Ritual Blade (A3, Rending)",
+                            "parentSectionId": "Qh1x7",
+                            "id": "NiGs0"
+                        },
+                        {
+                            "uid": "SRcmF",
+                            "cost": 0,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "HJpCZHhtB"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Crossbow",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 12,
+                                    "attacks": 4,
+                                    "weaponId": "UKiLVM5c",
+                                    "specialRules": [],
+                                    "label": "Crossbow (12\", A4)"
+                                }
+                            ],
+                            "label": "Crossbow (12\", A4)",
+                            "parentPackageUid": "FkCgO",
+                            "parentSectionUid": "Qh1x7",
+                            "parentSectionId": "Qh1x7",
+                            "id": "SRcmF"
+                        },
+                        {
+                            "uid": "aKapG",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "HJpCZHhtB"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Heavy Ritual Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "N2rmHthP",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Heavy Ritual Gauntlet (A3, AP(3))"
+                                }
+                            ],
+                            "label": "Heavy Ritual Gauntlet (A3, AP(3))",
+                            "parentPackageUid": "FkCgO",
+                            "parentSectionUid": "Qh1x7",
+                            "parentSectionId": "Qh1x7",
+                            "id": "aKapG"
+                        }
+                    ],
+                    "parentPackageUid": "FkCgO",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Ritual Hammer"
+                    ]
+                },
+                {
+                    "id": "jUHPdHB",
+                    "uid": "nP_r4",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "JQVhi",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "HJpCZHhtB"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Wings",
+                                    "type": "ArmyBookItem",
+                                    "label": "Wings (Flying)",
+                                    "content": [
+                                        {
+                                            "id": "-QJdqJEKjIpE",
+                                            "name": "Flying",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Wings (Flying)",
+                            "parentPackageUid": "FkCgO",
+                            "parentSectionUid": "nP_r4",
+                            "parentSectionId": "nP_r4",
+                            "id": "JQVhi"
+                        },
+                        {
+                            "uid": "C4v-s",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "HJpCZHhtB"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "_TS6QgIwZ-YZ",
+                                    "name": "Symbol of Lust",
+                                    "type": "ArmyBookRule",
+                                    "rating": 2,
+                                    "label": "Symbol of Lust(2)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Lust(2)",
+                            "parentPackageUid": "FkCgO",
+                            "parentSectionUid": "nP_r4",
+                            "parentSectionId": "nP_r4",
+                            "id": "C4v-s"
+                        },
+                        {
+                            "uid": "7Bwh0",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 45,
+                                    "unitId": "HJpCZHhtB"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "47CAqf7ySlfc",
+                                    "name": "Caster",
+                                    "type": "ArmyBookRule",
+                                    "rating": 2,
+                                    "label": "Caster(2)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Caster(2)",
+                            "parentPackageUid": "FkCgO",
+                            "parentSectionUid": "nP_r4",
+                            "parentSectionId": "nP_r4",
+                            "id": "7Bwh0"
+                        }
+                    ],
+                    "parentPackageUid": "FkCgO",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "gwQ59",
+            "hint": "Champion",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "u27nE3x",
+                    "uid": "zH0vW",
+                    "label": "Replace Ritual Hammer and Blade",
+                    "options": [
+                        {
+                            "uid": "r6gPU",
+                            "cost": -5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "oNRSy-Dm",
+                                    "specialRules": [],
+                                    "label": "Blade (A1)"
+                                },
+                                {
+                                    "name": "Ritual Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "I7oI8kQy",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Ritual Spear (A1, AP(1), Deadly(3))"
+                                }
+                            ],
+                            "label": "Blade (A1), Ritual Spear (A1, AP(1), Deadly(3))",
+                            "parentPackageUid": "gwQ59",
+                            "parentSectionUid": "zH0vW",
+                            "parentSectionId": "zH0vW",
+                            "id": "r6gPU"
+                        },
+                        {
+                            "uid": "nb8GF",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": "02",
+                                    "attacks": 2,
+                                    "weaponId": "dNx3HWV7",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "2x Ritual Blade (A2, Rending)"
+                                }
+                            ],
+                            "label": "2x Ritual Blade (A2, Rending)",
+                            "parentSectionId": "zH0vW",
+                            "id": "nb8GF"
+                        },
+                        {
+                            "uid": "fvhi2",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Crossbow",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 12,
+                                    "attacks": 4,
+                                    "weaponId": "UKiLVM5c",
+                                    "specialRules": [],
+                                    "label": "Crossbow (12\", A4)"
+                                },
+                                {
+                                    "id": null,
+                                    "name": "Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 2,
+                                    "weaponId": "dNx3HWV7",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Ritual Blade (A2, Rending)"
+                                }
+                            ],
+                            "label": "Crossbow (12\", A4), Ritual Blade (A2, Rending)",
+                            "parentPackageUid": "gwQ59",
+                            "parentSectionUid": "zH0vW",
+                            "parentSectionId": "zH0vW",
+                            "id": "fvhi2"
+                        }
+                    ],
+                    "parentPackageUid": "gwQ59",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Ritual Hammer",
+                        "Blade"
+                    ]
+                },
+                {
+                    "id": "QeuaccH",
+                    "uid": "kt_EW",
+                    "label": "Replace any Ritual Blade",
+                    "options": [
+                        {
+                            "uid": "U8NyX",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Ritual Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 2,
+                                    "weaponId": "UwmfEceV",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Ritual Gauntlet (A2, AP(3))"
+                                }
+                            ],
+                            "label": "Ritual Gauntlet (A2, AP(3))",
+                            "parentPackageUid": "gwQ59",
+                            "parentSectionUid": "kt_EW",
+                            "parentSectionId": "kt_EW",
+                            "id": "U8NyX"
+                        }
+                    ],
+                    "parentPackageUid": "gwQ59",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Ritual Blade"
+                    ]
+                },
+                {
+                    "id": "oHM7jEs",
+                    "uid": "b2J75",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "SWxXq",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "cnaB8TVxQsS8",
+                                    "name": "Blessing of Lust",
+                                    "type": "ArmyBookRule",
+                                    "label": "Blessing of Lust",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Blessing of Lust",
+                            "parentPackageUid": "gwQ59",
+                            "parentSectionUid": "b2J75",
+                            "parentSectionId": "b2J75",
+                            "id": "SWxXq"
+                        },
+                        {
+                            "uid": "R5Mq_",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "_TS6QgIwZ-YZ",
+                                    "name": "Symbol of Lust",
+                                    "type": "ArmyBookRule",
+                                    "rating": 1,
+                                    "label": "Symbol of Lust(1)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Lust(1)",
+                            "parentPackageUid": "gwQ59",
+                            "parentSectionUid": "b2J75",
+                            "parentSectionId": "b2J75",
+                            "id": "R5Mq_"
+                        },
+                        {
+                            "uid": "T_Lbv",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Army Standard Bearer",
+                                    "type": "ArmyBookItem",
+                                    "bases": null,
+                                    "label": "Army Standard Bearer (Fear(3))",
+                                    "content": [
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Army Standard Bearer (Fear(3))",
+                            "parentPackageUid": "gwQ59",
+                            "parentSectionUid": "b2J75",
+                            "parentSectionId": "b2J75",
+                            "id": "T_Lbv"
+                        },
+                        {
+                            "uid": "bRtOd",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 45,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "47CAqf7ySlfc",
+                                    "name": "Caster",
+                                    "type": "ArmyBookRule",
+                                    "modify": true,
+                                    "rating": 2,
+                                    "label": "Caster(2)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Caster(2)",
+                            "parentSectionId": "b2J75",
+                            "id": "bRtOd"
+                        }
+                    ],
+                    "parentPackageUid": "gwQ59",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                },
+                {
+                    "id": "-JzXEWi",
+                    "uid": "MYPav",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "4ESey",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Lust Beast",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "60x35",
+                                        "square": "50x25"
+                                    },
+                                    "label": "Lust Beast (Toxin Claws (A1, Poison), Speed Boost)",
+                                    "content": [
+                                        {
+                                            "name": "Toxin Claws",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 1,
+                                            "weaponId": "Tb-hqdkn",
+                                            "specialRules": [
+                                                {
+                                                    "id": "Naqc5mga9Uha",
+                                                    "name": "Poison",
+                                                    "type": "ArmyBookRule"
+                                                }
+                                            ],
+                                            "attacksMultiplier": null
+                                        },
+                                        {
+                                            "id": "W-qqQeySXVYc",
+                                            "name": "Speed Boost",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Lust Beast (Toxin Claws (A1, Poison), Speed Boost)",
+                            "parentSectionId": "MYPav",
+                            "id": "4ESey"
+                        },
+                        {
+                            "uid": "0TNUv",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 155,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Razor-Flail Chariot",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "120x92",
+                                        "square": "100x50"
+                                    },
+                                    "label": "Razor-Flail Chariot (Defense(1), Fear(1), Impact(6), Speed Boost, Tough(6))",
+                                    "content": [
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 6
+                                        },
+                                        {
+                                            "id": "W-qqQeySXVYc",
+                                            "name": "Speed Boost",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 6
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Razor-Flail Chariot (Defense(1), Fear(1), Impact(6), Speed Boost, Tough(6))",
+                            "parentSectionId": "MYPav",
+                            "id": "0TNUv"
+                        },
+                        {
+                            "uid": "Zr4RG",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 185,
+                                    "unitId": "46SlFZLb0"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Bonded Harbinger",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "90x52",
+                                        "square": "75x50"
+                                    },
+                                    "label": "Bonded Harbinger (Great Claws (A6, AP(1)), Defense(2), Fear(1), Tough(6))",
+                                    "content": [
+                                        {
+                                            "name": "Great Claws",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 6,
+                                            "weaponId": "ro16AsAY",
+                                            "specialRules": [
+                                                {
+                                                    "id": "17crjK7P6_w6",
+                                                    "name": "AP",
+                                                    "type": "ArmyBookRule",
+                                                    "rating": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 6
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Bonded Harbinger (Great Claws (A6, AP(1)), Defense(2), Fear(1), Tough(6))",
+                            "parentSectionId": "MYPav",
+                            "id": "Zr4RG"
+                        }
+                    ],
+                    "parentPackageUid": "gwQ59",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "ZGnOB",
+            "hint": "Furies",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "S6gnqOs",
+                    "uid": "Kyyvl",
+                    "label": "Replace all Armblades",
+                    "options": [
+                        {
+                            "uid": "RaLIdYj",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "oJkDvTVkl"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "Ub2Vm5jj",
+                                    "name": "Rending Claws",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 2,
+                                    "weaponId": "Lsw6qhTR",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "attacksMultiplier": null,
+                                    "label": "Rending Claws (A2, Rending)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Rending Claws (A2, Rending)",
+                            "parentPackageUid": "ZGnOB",
+                            "parentSectionUid": "Kyyvl",
+                            "parentSectionId": "Kyyvl",
+                            "id": "RaLIdYj"
+                        }
+                    ],
+                    "parentPackageUid": "ZGnOB",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Armblades"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "E1",
+            "hint": "Command Group",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "mm0ehkd",
+                    "uid": "KSZLB29",
+                    "label": "Upgrade up to three models with one",
+                    "options": [
+                        {
+                            "uid": "UlQsegx",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "5iOtr5lvQ"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "gIJ9ndmjS"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "iLm-1lf9E"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "8HWdOwMYcI0p",
+                                    "name": "Sergeant",
+                                    "type": "ArmyBookRule",
+                                    "label": "Sergeant",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Sergeant",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "KSZLB29",
+                            "parentSectionId": "KSZLB29",
+                            "id": "UlQsegx"
+                        },
+                        {
+                            "uid": "Jy4bG64",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "5iOtr5lvQ"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "gIJ9ndmjS"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "iLm-1lf9E"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "qrG_DXJez5Dg",
+                                    "name": "Musician",
+                                    "type": "ArmyBookRule",
+                                    "label": "Musician",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Musician",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "KSZLB29",
+                            "parentSectionId": "KSZLB29",
+                            "id": "Jy4bG64"
+                        },
+                        {
+                            "uid": "Vw0GFp-",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "5iOtr5lvQ"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "gIJ9ndmjS"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "iLm-1lf9E"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ywXKQKPOLjTF",
+                                    "name": "Banner",
+                                    "type": "ArmyBookRule",
+                                    "label": "Banner",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Banner",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "KSZLB29",
+                            "parentSectionId": "KSZLB29",
+                            "id": "Vw0GFp-"
+                        }
+                    ],
+                    "parentPackageUid": "E1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "up to",
+                        "value": 3
+                    },
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "F1",
+            "hint": "Lust Warriors",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "S8GvTck",
+                    "uid": "LjNRRMd",
+                    "label": "Replace all Hand Weapons",
+                    "options": [
+                        {
+                            "uid": "Q7Zy4wQ",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "5iOtr5lvQ"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "GF1pHcFT",
+                                    "name": "Halberd",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "FAJTKq11",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "attacksMultiplier": null,
+                                    "label": "Halberd (A1, Rending)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Halberd (A1, Rending)",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "LjNRRMd",
+                            "parentSectionId": "LjNRRMd",
+                            "id": "Q7Zy4wQ"
+                        },
+                        {
+                            "uid": "Xild_ol",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "5iOtr5lvQ"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "gSseNNtj",
+                                    "name": "Great Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "uDtOR3Iw",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "attacksMultiplier": null,
+                                    "label": "Great Weapon (A1, AP(2))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Weapon (A1, AP(2))",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "LjNRRMd",
+                            "parentSectionId": "LjNRRMd",
+                            "id": "Xild_ol"
+                        },
+                        {
+                            "uid": "89ygFs5",
+                            "cost": 25,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "5iOtr5lvQ"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "WyjyXsZg",
+                                    "name": "Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "nXIDrB4U",
+                                    "specialRules": [
+                                        {
+                                            "id": "c45Fw0D2oGOk",
+                                            "name": "Counter",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "attacksMultiplier": null,
+                                    "label": "Spear (A1, Counter)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spear (A1, Counter)",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "LjNRRMd",
+                            "parentSectionId": "LjNRRMd",
+                            "id": "89ygFs5"
+                        },
+                        {
+                            "uid": "Z3FjAit",
+                            "cost": 25,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "5iOtr5lvQ"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "2ayEDk9T",
+                                    "name": "Dual Hand Weapons",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 2,
+                                    "weaponId": "5v1RRIKQ",
+                                    "specialRules": [],
+                                    "attacksMultiplier": null,
+                                    "label": "Dual Hand Weapons (A2)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Dual Hand Weapons (A2)",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "LjNRRMd",
+                            "parentSectionId": "LjNRRMd",
+                            "id": "Z3FjAit"
+                        }
+                    ],
+                    "parentPackageUid": "F1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Hand Weapons"
+                    ]
+                },
+                {
+                    "id": "zJYhIqR",
+                    "uid": "OYY-LpL",
+                    "label": "Upgrade one model with",
+                    "options": [
+                        {
+                            "uid": "VVNwWNk",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "5iOtr5lvQ"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "-vn9ejYXGTVU",
+                                    "name": "Banner of Lust",
+                                    "type": "ArmyBookRule",
+                                    "label": "Banner of Lust",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Banner of Lust",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "OYY-LpL",
+                            "parentSectionId": "OYY-LpL",
+                            "id": "VVNwWNk"
+                        }
+                    ],
+                    "parentPackageUid": "F1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "D1",
+            "hint": "Infernal Harpist",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "Fzlehei",
+                    "uid": "ze7zWH1",
+                    "label": "Replace Infernal Harp and Blade",
+                    "options": [
+                        {
+                            "uid": "xEL__nR",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 70,
+                                    "unitId": "8z-_WuDqM"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Heavy Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "D4Ym0ARP",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Ritual Blade (A3, Rending)"
+                                },
+                                {
+                                    "name": "Song of War",
+                                    "type": "ArmyBookItem",
+                                    "bases": null,
+                                    "label": "Song of War (Spawn(Lust Warriors [5]))",
+                                    "content": [
+                                        {
+                                            "id": "ZHykLbU6nUWl",
+                                            "name": "Spawn",
+                                            "type": "ArmyBookRule",
+                                            "rating": "Lust Warriors [5]"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Ritual Blade (A3, Rending), Song of War (Spawn(Lust Warriors [5]))",
+                            "parentSectionId": "ze7zWH1",
+                            "id": "xEL__nR"
+                        }
+                    ],
+                    "parentPackageUid": "D1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Infernal Harp",
+                        "Blade"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "G1",
+            "hint": "Soul Daemon",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "LbHp75v",
+                    "uid": "oCbkAgq",
+                    "label": "Replace Lust Sword",
+                    "options": [
+                        {
+                            "uid": "3tmbFSw",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "_SOmd_s0L"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "RKwIsh5a",
+                                    "name": "Heavy Lust Sword",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 12,
+                                    "weaponId": "RKwIsh5a",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "label": "Heavy Lust Sword (A12, AP(2))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Lust Sword (A12, AP(2))",
+                            "parentPackageUid": "G1",
+                            "parentSectionUid": "oCbkAgq",
+                            "parentSectionId": "oCbkAgq",
+                            "id": "3tmbFSw"
+                        }
+                    ],
+                    "parentPackageUid": "G1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Lust Sword"
+                    ]
+                },
+                {
+                    "id": "a1Np6xA",
+                    "uid": "eiewcoA",
+                    "label": "Replace Lust Cannon",
+                    "options": [
+                        {
+                            "uid": "BIgs9KA",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "_SOmd_s0L"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "uSSyQY1R",
+                                    "name": "Heavy Lust Cannon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 24,
+                                    "attacks": 6,
+                                    "weaponId": "uSSyQY1R",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "label": "Heavy Lust Cannon (24\", A6, AP(2))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Lust Cannon (24\", A6, AP(2))",
+                            "parentPackageUid": "G1",
+                            "parentSectionUid": "eiewcoA",
+                            "parentSectionId": "eiewcoA",
+                            "id": "BIgs9KA"
+                        }
+                    ],
+                    "parentPackageUid": "G1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Lust Cannon"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "L1A8-",
+            "hint": "Fury Champion",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "zZxFY6n",
+                    "uid": "V6bq3",
+                    "label": "Replace Ritual Hammer and Blade",
+                    "options": [
+                        {
+                            "uid": "n3jlA",
+                            "cost": -5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "CVUJbbEcD"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "oNRSy-Dm",
+                                    "specialRules": [],
+                                    "label": "Blade (A1)"
+                                },
+                                {
+                                    "name": "Ritual Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "I7oI8kQy",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Ritual Spear (A1, AP(1), Deadly(3))"
+                                }
+                            ],
+                            "label": "Blade (A1), Ritual Spear (A1, AP(1), Deadly(3))",
+                            "parentPackageUid": "L1A8-",
+                            "parentSectionUid": "V6bq3",
+                            "parentSectionId": "V6bq3",
+                            "id": "n3jlA"
+                        },
+                        {
+                            "uid": "ci5XO",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "CVUJbbEcD"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": "02",
+                                    "attacks": 2,
+                                    "weaponId": "dNx3HWV7",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "2x Ritual Blade (A2, Rending)"
+                                }
+                            ],
+                            "label": "2x Ritual Blade (A2, Rending)",
+                            "parentPackageUid": "L1A8-",
+                            "parentSectionUid": "V6bq3",
+                            "parentSectionId": "V6bq3",
+                            "id": "ci5XO"
+                        },
+                        {
+                            "uid": "S3xkd",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "CVUJbbEcD"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Crossbow",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 12,
+                                    "attacks": 4,
+                                    "weaponId": "UKiLVM5c",
+                                    "specialRules": [],
+                                    "label": "Crossbow (12\", A4)"
+                                },
+                                {
+                                    "id": null,
+                                    "name": "Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "attacks": 2,
+                                    "weaponId": "dNx3HWV7",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Ritual Blade (A2, Rending)"
+                                }
+                            ],
+                            "label": "Crossbow (12\", A4), Ritual Blade (A2, Rending)",
+                            "parentPackageUid": "L1A8-",
+                            "parentSectionUid": "V6bq3",
+                            "parentSectionId": "V6bq3",
+                            "id": "S3xkd"
+                        }
+                    ],
+                    "parentPackageUid": "L1A8-",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Ritual Hammer",
+                        "Blade"
+                    ]
+                },
+                {
+                    "id": "KI6Epjx",
+                    "uid": "pjHVc",
+                    "label": "Replace any Ritual Blade",
+                    "options": [
+                        {
+                            "uid": "8bf5Y",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "CVUJbbEcD"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Ritual Gauntlet",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 2,
+                                    "weaponId": "UwmfEceV",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Ritual Gauntlet (A2, AP(3))"
+                                }
+                            ],
+                            "label": "Ritual Gauntlet (A2, AP(3))",
+                            "parentPackageUid": "L1A8-",
+                            "parentSectionUid": "pjHVc",
+                            "parentSectionId": "pjHVc",
+                            "id": "8bf5Y"
+                        }
+                    ],
+                    "parentPackageUid": "L1A8-",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "any"
+                    },
+                    "targets": [
+                        "Ritual Blade"
+                    ]
+                },
+                {
+                    "id": "PivzCzK",
+                    "uid": "63DzD",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "i7dVs",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "CVUJbbEcD"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "cnaB8TVxQsS8",
+                                    "name": "Blessing of Lust",
+                                    "type": "ArmyBookRule",
+                                    "label": "Blessing of Lust",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Blessing of Lust",
+                            "parentPackageUid": "L1A8-",
+                            "parentSectionUid": "63DzD",
+                            "parentSectionId": "63DzD",
+                            "id": "i7dVs"
+                        },
+                        {
+                            "uid": "mlYeq",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "CVUJbbEcD"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "_TS6QgIwZ-YZ",
+                                    "name": "Symbol of Lust",
+                                    "type": "ArmyBookRule",
+                                    "rating": 1,
+                                    "label": "Symbol of Lust(1)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Symbol of Lust(1)",
+                            "parentPackageUid": "L1A8-",
+                            "parentSectionUid": "63DzD",
+                            "parentSectionId": "63DzD",
+                            "id": "mlYeq"
+                        }
+                    ],
+                    "parentPackageUid": "L1A8-",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "vShmf",
+            "hint": "Lust Soul Spawns",
+            "sync": "CuyCCyZTIHo5rc0Z",
+            "sections": [
+                {
+                    "id": "mUQ0wmQ",
+                    "uid": "eBEe1",
+                    "label": "Replace all Mutated Claws",
+                    "options": [
+                        {
+                            "uid": "nLisn",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "NKX25Iojs"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": null,
+                                    "name": "Heavy Ritual Blade",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "D4Ym0ARP",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Ritual Blade (A3, Rending)"
+                                }
+                            ],
+                            "label": "Heavy Ritual Blade (A3, Rending)",
+                            "parentPackageUid": "vShmf",
+                            "parentSectionUid": "eBEe1",
+                            "parentSectionId": "eBEe1",
+                            "id": "nLisn"
+                        }
+                    ],
+                    "parentPackageUid": "vShmf",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Mutated Claws"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        }
+    ],
+    "customRules": [],
+    "customWeapons": [],
+    "spells": [
+        {
+            "id": "hEwY0",
+            "name": "Acquiescence",
+            "type": 2,
+            "effect": "Target enemy unit within 18\" gets -1 to hit rolls next time it shoots.",
+            "threshold": 1,
+            "spellbookId": "EGmug",
+            "effectSkirmish": "Target 2 enemy units within 18\" get -1 to hit rolls next time they shoot."
+        },
+        {
+            "id": "ygs3s",
+            "name": "Seizure",
+            "type": 0,
+            "effect": "Target enemy unit within 12\" takes 1 hit with AP(2) and Deadly(3).",
+            "threshold": 1,
+            "spellbookId": "tNVWP",
+            "effectSkirmish": "Target enemy unit within 12\" takes 1 hit with Deadly(3)."
+        },
+        {
+            "id": "iLecu",
+            "name": "Pleasure",
+            "type": 1,
+            "effect": "Target 2 friendly units within 12\" get +1 to defense rolls next time they take hits.",
+            "threshold": 2,
+            "spellbookId": "sbSJb",
+            "effectSkirmish": "Target 4 friendly units within 12\" get +1 to defense rolls next time they take hits."
+        },
+        {
+            "id": "JQL2J",
+            "name": "Pain",
+            "type": 0,
+            "effect": "Target enemy model within 12\" takes 2 hits with AP(4).",
+            "threshold": 2,
+            "spellbookId": "QO6Oj",
+            "effectSkirmish": "Target enemy model within 12\" takes 1 hit with AP(4)."
+        },
+        {
+            "id": "g5Pm-",
+            "name": "Ecstasy",
+            "type": 1,
+            "effect": "Target 2 friendly units within 12\" get +3 to hit rolls next time they charge.",
+            "threshold": 3,
+            "spellbookId": "YKUHf",
+            "effectSkirmish": "Target 4 friendly units within 12\" get +3 to hit rolls next time they charge."
+        },
+        {
+            "id": "OyF32",
+            "name": "Overpower",
+            "type": 0,
+            "effect": "Target enemy unit within 18\u201d takes 1 hit with Blast(12).",
+            "threshold": 3,
+            "spellbookId": "_fl49",
+            "effectSkirmish": "Target enemy unit within 18\u201d takes 2 hits with Blast(3)."
+        }
+    ],
+    "modifiedAt": "2025-06-06T16:24:21.601Z",
+    "editedAt": "2025-06-06T16:24:21.573Z",
+    "official": true,
+    "versionString": "3.4.4",
+    "coverImagePath": "https://i.imgur.com/BqZIxUM.png",
+    "coverImageCredit": null,
+    "bannerImagePath": "https://i.imgur.com/W28zBIh.jpeg",
+    "visibility": 1,
+    "factionId": "CuyCCyZTIHo5rc0Z",
+    "factionName": "Wormhole Daemons",
+    "factionRelation": "Aspect",
+    "popularity": 0,
+    "downvotes": 0,
+    "partnerSettings": {
+        "images": [
+            "https://cdn2.myminifactory.com/assets/object-assets/6362cfdb9a2ef/images/720X720-dml-army-1b.jpg",
+            "https://cdn2.myminifactory.com/assets/object-assets/6426f13628fc32.30221244/images/720X720-dml-avatar-render-ads-13.jpg",
+            "https://cdn2.myminifactory.com/assets/object-assets/63b56b1a838d4/images/720X720-dml-epic-avatar-render-ads-11.jpg"
+        ],
+        "storeLinks": [
+            "https://www.myminifactory.com/users/onepagerules",
+            "https://www.etsy.com/shop/onepagerules"
+        ]
+    },
+    "balanceValid": true,
+    "balanceValidReason": 0,
+    "loreUrl": null,
+    "username": "onepagerules",
+    "voted": null,
+    "armyForgeUrl": "https://army-forge.onepagerules.com/listConfiguration?armyId=9qvy1oufoangt2gl&faction=Wormhole Daemons",
+    "specialRules": [
+        {
+            "id": "q9ejdIO2cO12",
+            "name": "Song of Banishment",
+            "aliasedRuleId": null,
+            "description": "Once per this model's activation, before attacking, roll 2 dice. For each 4+ one enemy unit within 18\" takes one hit with Blast(3).",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "QMJRgueQoFoF",
+            "name": "Daemon",
+            "aliasedRuleId": null,
+            "description": "This model may be deployed as if it had Ambush or Scout, but only up to half of the units with this rule in the army may deploy using one or the other (rounding up).",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "aCqB1wHimxyc",
+            "name": "Overload",
+            "aliasedRuleId": null,
+            "description": "For each unmodified roll of 6 to hit when attacking, this model may roll +2 attacks with that weapon. This rule doesn\u2019t apply to newly generated attacks.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "cnaB8TVxQsS8",
+            "name": "Blessing of Lust",
+            "aliasedRuleId": null,
+            "description": "This model and its unit move +1\" on Advance, and +2\u201d on Rush/Charge.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "IwJytid5UfwX",
+            "name": "Very Fast",
+            "aliasedRuleId": null,
+            "description": "Moves +4\" when using Advance, and +8\u201d when using Rush/Charge.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "koPtek27FIHo",
+            "name": "Magic Absorption",
+            "aliasedRuleId": "h-Cj1XrX00JE",
+            "description": "When taking a wound, roll one die, and on a 6+ it is ignored. If the wound was from a spell, then it is ignored on a 2+ instead.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "-vn9ejYXGTVU",
+            "name": "Banner of Lust",
+            "aliasedRuleId": "VfLmwEDxxLao",
+            "description": "This model and its unit get Strider.",
+            "hasRating": false,
+            "coreType": 2,
+            "targetType": 1
+        },
+        {
+            "id": "W-qqQeySXVYc",
+            "name": "Speed Boost",
+            "aliasedRuleId": "KdgwlPb8LuD2",
+            "description": "Moves +2\" when using Advance, and +4\u201d when using Rush/Charge.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "_TS6QgIwZ-YZ",
+            "name": "Symbol of Lust",
+            "aliasedRuleId": null,
+            "description": "Once per game, when this model activates, before attacking, roll X dice. For each 2+ two enemy units within 12\" take 3 hits each.",
+            "hasRating": true,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "ZHykLbU6nUWl",
+            "name": "Spawn",
+            "aliasedRuleId": null,
+            "description": "Once per game, when this model is activated, you may place a new unit of X fully within 6\" of it.",
+            "hasRating": true,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "w_vX0mi58KKt",
+            "name": "Blast",
+            "aliasedRuleId": null,
+            "description": "Ignores cover, and after resolving other special rules, each hit is multiplied by X, where X is up to as many hits as models in the target unit.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "FAMbscK5vhSu",
+            "name": "Scout",
+            "aliasedRuleId": null,
+            "description": "May be set aside before deployment. After all other units are deployed, must be deployed and may then be placed anywhere within 12\u201d of their position. Players alternate in placing Scout units, starting with the player that activates next.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "6mJw5IdqSqNC",
+            "name": "Ambush",
+            "aliasedRuleId": null,
+            "description": "May be set aside before deployment. At the start of any round after the first, may be deployed anywhere over 9\u201d away from enemy units. Players alternate in placing Ambush units, starting with the player that activates next. Units that deploy via Ambush can\u2019t seize or contest objectives on the round they deploy.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "_mrPya5SXSqW",
+            "name": "Deadly",
+            "aliasedRuleId": null,
+            "description": "Assign each wound to one model, and multiply it by X. Hits from Deadly must be resolved first, and these wounds don\u2019t carry over to other models if the original target is killed.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "17crjK7P6_w6",
+            "name": "AP",
+            "aliasedRuleId": null,
+            "description": "Targets get -X to Defense rolls when blocking hits.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        }
+    ],
+    "creator": false,
+    "isCreator": false,
+    "gameSystemId": 2,
+    "gameSystemSlug": "grimdark-future",
+    "aberration": "GF",
+    "gameSystemKey": "GF",
+    "flavouredUid": "9qvy1oufoangt2gl~2"
+}

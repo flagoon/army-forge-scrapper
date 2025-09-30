@@ -2,16 +2,24 @@ import json
 import requests
 
 from pathlib import Path
-from variables import API_URL, SEARCH_QUERY
+from variables import API_URL, get_search_query
 
-def get_urls():
-    url = API_URL + SEARCH_QUERY
+game_systems = [
+    {"name": "age-of-fantasy", "id": 4}, 
+    {"name": "grimdark-future", "id": 2}
+]
+
+def format_name(name):
+    return name.replace(" ", "_").lower()
+
+def get_urls(game_system):
+    url = API_URL + get_search_query(game_system) 
     response = requests.get(url)
     data = response.json()
-    return [API_URL + "/" + item['uid'] + "?gameSystem=2" for item in data]
+    return [API_URL + "/" + item['uid'] + "?gameSystem=" + str(game_system['id']) for item in data]
 
-def write_army_book_to_file(data):
-    output_file = Path("./army-books/" + data['uid'] + ".json")
+def write_army_book_to_file(data, game_system_name):
+    output_file = Path("./" + game_system_name + "/" + format_name(data['name']) + ".json")
     output_file.parent.mkdir(exist_ok=True, parents=True)
     output_file.write_text(json.dumps(data, indent=4))
 
@@ -21,10 +29,12 @@ def get_army_book(url):
     return data
 
 def main():
-    urls = get_urls()
-    for url in urls:
-        data = get_army_book(url)
-        write_army_book_to_file(data)
+    for game_system in game_systems:
+        urls = get_urls(game_system)
+    
+        for url in urls:
+            data = get_army_book(url)
+            write_army_book_to_file(data, game_system['name'])
 
 if __name__ == "__main__":
     main()

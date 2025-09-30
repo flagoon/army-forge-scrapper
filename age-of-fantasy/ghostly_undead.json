@@ -1,0 +1,3376 @@
+{
+    "uid": "mdT4HVzHUmxGevc_",
+    "enabledGameSystems": [
+        4,
+        6,
+        5,
+        7,
+        8
+    ],
+    "name": "Ghostly Undead",
+    "hint": "",
+    "background": "The Ghostly Undead are incorporeal beings who venture into Tyria from the Empyrean Plane. Their armies are made up of lines of ghostly warriors wielding rusted weapons, supported by banshees and wraiths, driven forward by their ghostly jailers. \n\nThese spectral creatures have been thrust from their blissful state of delusion by their Gods to harvest fresh souls. Tormented by the reality of what they have become, the Ghostly Undead lash out furiously at mortals, desperately trying to seize captives so that their Gods will allow them to return to their eternal delusion. ",
+    "backgroundFull": "The Ghostly Undead enter Tyria from the Empyrean Plane, which some in Tyria believe to be the afterlife, ruled over by a pantheon of Death Gods. In truth, the gods of this plane draw their energy from the souls of those who live there, gradually draining their memories, thoughts, and personalities, until nothing remains but the shadowy husk of a soul. \n\nThe gods of the Ghostly Undead each rule over their own part of the Empyrean Plane, where those trapped inside see the world around them as their god wills it: whether it\u2019s a magnificent and heavenly kingdom, a warrior\u2019s paradise, or a place of pain and torture. Those few mortals who have gone to these lands and escaped to tell the tale see something else entirely. They return with tales of shambling spirits lurking over desolate ruins, playing out mortal lives which have long been lost. Many of these spirits have completely forgotten their mortal lives, while others remember only scattered fragments. \n\nThe Ghostly Undead are sometimes sent out to other planes by their gods, tasked with seeking out souls to bring back to the plane. These spirits only faintly understand their purpose; some believe they seek worthy souls to reward with paradise, others believe that they have come to bring down divine retribution on the foes of their gods. The Ghostly Undead only know for certain that they may solely return once they have taken enough souls to satisfy their masters. \n\nAs the Ghostly Undead wander the outside of the Empyrean Plane, their gods\u2019 glamors come undone, gradually causing them to become aware of their true appearance and surroundings. Many Ghostly Undead are horrified when confronted with their true nature, which drives them to a spiteful madness where they lose any sense of self and lash out furiously at any living creatures. Others become convinced that they have been trapped in an illusion, as a punishment for displeasing their god in some way, seeking desperately to redeem themselves so they may return to the Empyrean Plane.\n\n The Ghostly Undead have begun to pour into Tyria ever since the Rift opened many once-hidden Voidgates in Tyria. Once thought of as mere legend, it is now not uncommon to see large processions of Ghostly Undead prowling through the forgotten fringes of Tyria, seeking to claim those who have strayed too far from their homes. Sometimes they have also been known to bargain with mortals of Tyria who can offer them magic, souls, or a means of return to their home. \n\nHow will you find your way through the mortal planes?",
+    "units": [
+        {
+            "id": "sZOk97D",
+            "cost": 50,
+            "name": "Grim Leader",
+            "size": 1,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "JoOCVPx1xT1G",
+                    "name": "Furious",
+                    "label": "Furious"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "s2ePc84o",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 3,
+                    "weaponId": "s2ePc84o",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "6aB8g5cWCJka",
+                            "name": "Reap",
+                            "label": "Reap"
+                        }
+                    ],
+                    "label": "Hand Weapon (A3, Reap)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "A1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "JBL3Vy8",
+            "cost": 35,
+            "name": "Champion",
+            "size": 1,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "KLtZiniP",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "LrcnOP7B",
+                    "specialRules": [],
+                    "label": "Hand Weapon (A3)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "C1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "_khyoFE",
+            "cost": 80,
+            "name": "Ancient Wraith",
+            "size": 1,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "6mJw5IdqSqNC",
+                    "name": "Ambush",
+                    "label": "Ambush"
+                },
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "hgwsrdiX",
+                    "name": "Great Weapon",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 3,
+                    "weaponId": "hgwsrdiX",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "6aB8g5cWCJka",
+                            "name": "Reap",
+                            "label": "Reap"
+                        }
+                    ],
+                    "label": "Great Weapon (A3, AP(2), Reap)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "LJ4do"
+            ],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "KIRv9jr",
+            "cost": 90,
+            "name": "Ancient Banshee",
+            "size": 1,
+            "bases": {
+                "round": "60",
+                "square": "50"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "EgdF_3MSddXR",
+                    "name": "Chilling",
+                    "label": "Chilling"
+                },
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "scPHPas0",
+                    "name": "Howl",
+                    "type": "ArmyBookWeapon",
+                    "range": 12,
+                    "attacks": 4,
+                    "weaponId": "scPHPas0",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Howl (12\", A4, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "eiEL_PIF",
+                    "name": "Claws",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "Uyy6ptKX",
+                    "specialRules": [],
+                    "label": "Claws (A3)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "LJ4do"
+            ],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "DhvthEJ",
+            "cost": 100,
+            "name": "Ghost Horde",
+            "size": 10,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "rl0e4fXN",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "label": "Hand Weapon (A1)",
+                    "count": 10,
+                    "originalCount": 10
+                }
+            ],
+            "upgrades": [
+                "D1",
+                "E1",
+                "DXhJS"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "k3W697Z",
+            "cost": 90,
+            "name": "Mourner Banshees",
+            "size": 5,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "EgdF_3MSddXR",
+                    "name": "Chilling",
+                    "label": "Chilling"
+                },
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "3Galh888nG2t",
+                    "name": "Spell Eater",
+                    "label": "Spell Eater"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "IxGPljs8",
+                    "name": "Mourning Blade",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "IxGPljs8",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Mourning Blade (A1, Poison)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "G1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "i_OLmkC",
+            "cost": 85,
+            "name": "Ghost Reapers",
+            "size": 5,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "NuIroxML",
+                    "name": "Scythe",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "NuIroxML",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "6aB8g5cWCJka",
+                            "name": "Reap",
+                            "label": "Reap"
+                        }
+                    ],
+                    "label": "Scythe (A1, AP(1), Reap)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "F1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "53Pt8nw",
+            "cost": 95,
+            "name": "Scythed Ghosts",
+            "size": 5,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "EgdF_3MSddXR",
+                    "name": "Chilling",
+                    "label": "Chilling"
+                },
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "nPMoZ8Vw",
+                    "name": "Dual Scythe-Claws",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 2,
+                    "weaponId": "nPMoZ8Vw",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Dual Scythe-Claws (A2, Rending)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "u-mX8"
+            ],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "Z6rb_vU",
+            "cost": 110,
+            "name": "Ghost Revenants",
+            "size": 5,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "JoOCVPx1xT1G",
+                    "name": "Furious",
+                    "label": "Furious"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "M_EUdKjk",
+                    "name": "Heavy Great Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "d31FGkW6",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 3,
+                            "label": "AP(3)"
+                        }
+                    ],
+                    "label": "Heavy Great Weapon (A1, AP(3))",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "EiYK0wE",
+            "cost": 120,
+            "name": "Wraiths",
+            "size": 5,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "6mJw5IdqSqNC",
+                    "name": "Ambush",
+                    "label": "Ambush"
+                },
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "HC_nZyvH",
+                    "name": "Great Weapon",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "HC_nZyvH",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "6aB8g5cWCJka",
+                            "name": "Reap",
+                            "label": "Reap"
+                        }
+                    ],
+                    "label": "Great Weapon (A1, AP(2), Reap)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "u-mX8"
+            ],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "m0GGwdf",
+            "cost": 100,
+            "name": "Craven Shooters",
+            "size": 5,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "sB1J090A",
+                    "name": "Soul Crossbow",
+                    "type": "ArmyBookWeapon",
+                    "range": 18,
+                    "attacks": 1,
+                    "weaponId": "sB1J090A",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "8Ck9GAwUK824",
+                            "name": "Indirect",
+                            "label": "Indirect"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Soul Crossbow (18\", A1, Indirect, Rending)",
+                    "count": 5,
+                    "originalCount": 5
+                },
+                {
+                    "id": "rl0e4fXN",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "label": "Hand Weapon (A1)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "D1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "8TnMJg4",
+            "cost": 160,
+            "name": "Banshees",
+            "size": 5,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "EgdF_3MSddXR",
+                    "name": "Chilling",
+                    "label": "Chilling"
+                },
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "mEiWkxr-",
+                    "name": "Howl",
+                    "type": "ArmyBookWeapon",
+                    "range": 12,
+                    "attacks": 2,
+                    "weaponId": "mEiWkxr-",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Howl (12\", A2, AP(1))",
+                    "count": 5,
+                    "originalCount": 5
+                },
+                {
+                    "id": "bVP1zE3O",
+                    "name": "Claws",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "S652usl0",
+                    "specialRules": [],
+                    "label": "Claws (A1)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "u-mX8"
+            ],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "6RvcG75",
+            "cost": 135,
+            "name": "Ghost Swarms",
+            "size": 3,
+            "bases": {
+                "round": "50",
+                "square": "40"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "AWF-C5sx",
+                    "name": "Swarm Attacks",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "MsQSqnZE",
+                    "specialRules": [],
+                    "label": "Swarm Attacks (A3)",
+                    "count": 3,
+                    "originalCount": 3
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "gm_qxr_",
+            "cost": 100,
+            "name": "Glaive Stalkers",
+            "size": 5,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 1,
+                    "label": "Impact(1)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "oemoysKx",
+                    "name": "Glaive",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "oemoysKx",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Glaive (A1, AP(1), Rending)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "D1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "tjl-HZk",
+            "cost": 105,
+            "name": "Dread Knights",
+            "size": 5,
+            "bases": {
+                "round": "60x35",
+                "square": "50x25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 1,
+                    "label": "Impact(1)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "L3Bxs07X",
+                    "name": "Heavy Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "NNpI7jdV",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Heavy Hand Weapon (A1, AP(1))",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "L1",
+                "DXhJS"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "9iQDdT3",
+            "cost": 115,
+            "name": "Hexed Knights",
+            "size": 5,
+            "bases": {
+                "round": "60x35",
+                "square": "50x25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                },
+                {
+                    "id": "sV2I4hZ4cpBR",
+                    "name": "Spectral Touch",
+                    "label": "Spectral Touch"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 6,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "HC_nZyvH",
+                    "name": "Great Weapon",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "HC_nZyvH",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "6aB8g5cWCJka",
+                            "name": "Reap",
+                            "label": "Reap"
+                        }
+                    ],
+                    "label": "Great Weapon (A1, AP(2), Reap)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "DXhJS"
+            ],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "OYqLXZn",
+            "cost": 190,
+            "name": "Funeral Coach",
+            "size": 1,
+            "bases": {
+                "round": "120x92",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 1,
+                    "label": "Fear(1)"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 4,
+                    "label": "Impact(4)"
+                },
+                {
+                    "id": "8KujvrTG8k9p",
+                    "name": "Regeneration",
+                    "label": "Regeneration"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "label": "Tough(6)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "b-8CToql",
+                    "name": "Crew Attacks",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 2,
+                    "weaponId": "b-8CToql",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "6aB8g5cWCJka",
+                            "name": "Reap",
+                            "label": "Reap"
+                        }
+                    ],
+                    "label": "Crew Attacks (A2, AP(2), Reap)",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "dpfDPBsJ",
+                    "name": "Hooves",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "syIXEXrR",
+                    "specialRules": [],
+                    "label": "Hooves (A2)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "rDVz1we",
+            "cost": 260,
+            "name": "Ghost Chariot",
+            "size": 1,
+            "bases": {
+                "round": "120x92",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "47CAqf7ySlfc",
+                    "name": "Caster",
+                    "rating": 2,
+                    "label": "Caster(2)"
+                },
+                {
+                    "id": "EgdF_3MSddXR",
+                    "name": "Chilling",
+                    "label": "Chilling"
+                },
+                {
+                    "id": "bcByy3kGe34w",
+                    "name": "Ethereal",
+                    "label": "Ethereal"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 4,
+                    "label": "Impact(4)"
+                },
+                {
+                    "id": "3Galh888nG2t",
+                    "name": "Spell Eater",
+                    "label": "Spell Eater"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "label": "Tough(6)"
+                },
+                {
+                    "id": "O2Cd7OibBBA5",
+                    "name": "Undead",
+                    "label": "Undead"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "7TqqGeM9",
+                    "name": "Howl",
+                    "type": "ArmyBookWeapon",
+                    "range": 12,
+                    "attacks": 6,
+                    "weaponId": "7TqqGeM9",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Howl (12\", A6, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "0HJp0Aao",
+                    "name": "Crew Attacks",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 2,
+                    "weaponId": "0HJp0Aao",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "umbiz4tnEyF8",
+                            "name": "Lance",
+                            "label": "Lance"
+                        }
+                    ],
+                    "label": "Crew Attacks (A2, Lance)",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "dpfDPBsJ",
+                    "name": "Hooves",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "syIXEXrR",
+                    "specialRules": [],
+                    "label": "Hooves (A2)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        }
+    ],
+    "upgradePackages": [
+        {
+            "uid": "A1",
+            "hint": "Grim Leader",
+            "sections": [
+                {
+                    "id": "sagcBoT",
+                    "uid": "689J-gB",
+                    "label": "Replace Hand Weapon",
+                    "options": [
+                        {
+                            "uid": "8xHNQz6",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "PufPjxpC",
+                                    "name": "Dual Hand Weapons",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 4,
+                                    "weaponId": "PufPjxpC",
+                                    "specialRules": [
+                                        {
+                                            "id": "6aB8g5cWCJka",
+                                            "name": "Reap",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Dual Hand Weapons (A4, Reap)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Dual Hand Weapons (A4, Reap)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "689J-gB",
+                            "parentSectionId": "689J-gB",
+                            "id": "8xHNQz6"
+                        },
+                        {
+                            "uid": "QU-no_C",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "l4HHdL4X",
+                                    "name": "Halberd",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 3,
+                                    "weaponId": "l4HHdL4X",
+                                    "specialRules": [
+                                        {
+                                            "id": "6aB8g5cWCJka",
+                                            "name": "Reap",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Halberd (A3, Rending, Reap)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Halberd (A3, Rending, Reap)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "689J-gB",
+                            "parentSectionId": "689J-gB",
+                            "id": "QU-no_C"
+                        },
+                        {
+                            "uid": "p467NAP",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "mFzV9rzT",
+                                    "name": "Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 3,
+                                    "weaponId": "mFzV9rzT",
+                                    "specialRules": [
+                                        {
+                                            "id": "c45Fw0D2oGOk",
+                                            "name": "Counter",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "6aB8g5cWCJka",
+                                            "name": "Reap",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Spear (A3, Counter, Reap)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spear (A3, Counter, Reap)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "689J-gB",
+                            "parentSectionId": "689J-gB",
+                            "id": "p467NAP"
+                        },
+                        {
+                            "uid": "xDQlp49",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "hgwsrdiX",
+                                    "name": "Great Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 3,
+                                    "weaponId": "hgwsrdiX",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "6aB8g5cWCJka",
+                                            "name": "Reap"
+                                        }
+                                    ],
+                                    "label": "Great Weapon (A3, AP(2), Reap)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Weapon (A3, AP(2), Reap)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "689J-gB",
+                            "parentSectionId": "689J-gB",
+                            "id": "xDQlp49"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Hand Weapon"
+                    ]
+                },
+                {
+                    "id": "DBxOFIm",
+                    "uid": "Gs3cL",
+                    "label": "Upgrade with any",
+                    "options": [
+                        {
+                            "uid": "lm5eg",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Heavy Armor",
+                                    "type": "ArmyBookItem",
+                                    "label": "Heavy Armor (Defense(1))",
+                                    "content": [
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "modify": true,
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Armor (Defense(1))",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "Gs3cL",
+                            "parentSectionId": "Gs3cL",
+                            "id": "lm5eg"
+                        },
+                        {
+                            "uid": "F69W3",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Chained-Spirit Companion",
+                                    "type": "ArmyBookItem",
+                                    "label": "Chained-Spirit Companion (Warning Cry)",
+                                    "content": [
+                                        {
+                                            "id": "C6MzEy1CnxTs",
+                                            "name": "Warning Cry",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Chained-Spirit Companion (Warning Cry)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "Gs3cL",
+                            "parentSectionId": "Gs3cL",
+                            "id": "F69W3"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "any"
+                    }
+                },
+                {
+                    "id": "ZQcNYDR",
+                    "uid": "YkR4G",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "3a86J",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Executioner",
+                                    "type": "ArmyBookItem",
+                                    "label": "Executioner (Grim Reaper)",
+                                    "content": [
+                                        {
+                                            "id": "aFWfnfmqENzm",
+                                            "name": "Grim Reaper",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Executioner (Grim Reaper)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "YkR4G",
+                            "parentSectionId": "YkR4G",
+                            "id": "3a86J"
+                        },
+                        {
+                            "uid": "GsRC2",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Jailor",
+                                    "type": "ArmyBookItem",
+                                    "label": "Jailor (Capture Souls)",
+                                    "content": [
+                                        {
+                                            "id": "_LhzVUgbsh0a",
+                                            "name": "Capture Souls",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Jailor (Capture Souls)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "YkR4G",
+                            "parentSectionId": "YkR4G",
+                            "id": "GsRC2"
+                        },
+                        {
+                            "uid": "6_ERH",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Warden",
+                                    "type": "ArmyBookItem",
+                                    "label": "Warden (Eternal Haunt)",
+                                    "content": [
+                                        {
+                                            "id": "1-v3ovjGPJam",
+                                            "name": "Eternal Haunt",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Warden (Eternal Haunt)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "YkR4G",
+                            "parentSectionId": "YkR4G",
+                            "id": "6_ERH"
+                        },
+                        {
+                            "uid": "KQGHA",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Soul Guardian",
+                                    "type": "ArmyBookItem",
+                                    "bases": null,
+                                    "label": "Soul Guardian (Caster(2))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Soul Guardian (Caster(2))",
+                            "parentSectionId": "YkR4G",
+                            "id": "KQGHA"
+                        },
+                        {
+                            "uid": "zgGun",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Knight",
+                                    "type": "ArmyBookItem",
+                                    "label": "Knight (Stolen Time)",
+                                    "content": [
+                                        {
+                                            "id": "8ofxfPgn6gmH",
+                                            "name": "Stolen Time",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Knight (Stolen Time)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "YkR4G",
+                            "parentSectionId": "YkR4G",
+                            "id": "zgGun"
+                        },
+                        {
+                            "uid": "Cwjcr0t",
+                            "cost": 60,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 55,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Master Soul Guardian",
+                                    "type": "ArmyBookItem",
+                                    "label": "Master Soul Guardian (Caster(3))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Master Soul Guardian (Caster(3))",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "YkR4G",
+                            "parentSectionId": "YkR4G",
+                            "id": "Cwjcr0t"
+                        }
+                    ],
+                    "isHeroUpgrade": true,
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                },
+                {
+                    "id": "wbmWvzD",
+                    "uid": "gTjCPbr",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "XRmdlMe",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Ghost Steed",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "60x35",
+                                        "square": "50x25"
+                                    },
+                                    "label": "Ghost Steed (Fast, Impact(1))",
+                                    "content": [
+                                        {
+                                            "id": "KdgwlPb8LuD2",
+                                            "name": "Fast",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Ghost Steed (Fast, Impact(1))",
+                            "parentSectionId": "gTjCPbr",
+                            "id": "XRmdlMe"
+                        },
+                        {
+                            "uid": "cNkfyy6",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 70,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Monarch Throne",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "60",
+                                        "square": "50"
+                                    },
+                                    "label": "Monarch Throne (Herald (A2), Defense(1), Fear(1), Tough(3))",
+                                    "content": [
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "name": "Herald",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 2,
+                                            "weaponId": "JRx8VxIQ",
+                                            "specialRules": []
+                                        },
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Monarch Throne (Herald (A2), Defense(1), Fear(1), Tough(3))",
+                            "parentSectionId": "gTjCPbr",
+                            "id": "cNkfyy6"
+                        },
+                        {
+                            "uid": "AOciZgQ",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 90,
+                                    "unitId": "sZOk97D"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Great Steed",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "75x46",
+                                        "square": "75x50"
+                                    },
+                                    "label": "Great Steed (Horns (A1, Lance), Defense(1), Fast, Flying, Impact(2), Tough(3))",
+                                    "content": [
+                                        {
+                                            "id": "KdgwlPb8LuD2",
+                                            "name": "Fast",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "-QJdqJEKjIpE",
+                                            "name": "Flying",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "name": "Horns",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 1,
+                                            "weaponId": "oHZbdQg4",
+                                            "specialRules": [
+                                                {
+                                                    "id": "umbiz4tnEyF8",
+                                                    "name": "Lance",
+                                                    "type": "ArmyBookRule"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Steed (Horns (A1, Lance), Defense(1), Fast, Flying, Impact(2), Tough(3))",
+                            "parentSectionId": "gTjCPbr",
+                            "id": "AOciZgQ"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "C1",
+            "hint": "Champion",
+            "sections": [
+                {
+                    "id": "FNvfAIU",
+                    "uid": "aQ-CoMQ",
+                    "label": "Replace Hand Weapon",
+                    "options": [
+                        {
+                            "uid": "lW-AAdz",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dual Hand Weapons",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 4,
+                                    "weaponId": "aSajfXrE",
+                                    "specialRules": [],
+                                    "label": "Dual Hand Weapons (A4)"
+                                }
+                            ],
+                            "label": "Dual Hand Weapons (A4)",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "aQ-CoMQ",
+                            "parentSectionId": "aQ-CoMQ",
+                            "id": "lW-AAdz"
+                        },
+                        {
+                            "uid": "7F2QUqj",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ZVXCa4xY",
+                                    "name": "Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "qKaeLN8E",
+                                    "specialRules": [
+                                        {
+                                            "id": "c45Fw0D2oGOk",
+                                            "name": "Counter",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Spear (A3, Counter)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spear (A3, Counter)",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "aQ-CoMQ",
+                            "parentSectionId": "aQ-CoMQ",
+                            "id": "7F2QUqj"
+                        },
+                        {
+                            "uid": "fQTG4XO",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "Dqw1nBZi",
+                                    "name": "Halberd",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "d9Kewo86",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Halberd (A3, Rending)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Halberd (A3, Rending)",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "aQ-CoMQ",
+                            "parentSectionId": "aQ-CoMQ",
+                            "id": "fQTG4XO"
+                        },
+                        {
+                            "uid": "b6g7Cl2",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "f6ilZr70",
+                                    "name": "Great Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "u1hn0c_y",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "label": "Great Weapon (A3, AP(2))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Weapon (A3, AP(2))",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "aQ-CoMQ",
+                            "parentSectionId": "aQ-CoMQ",
+                            "id": "b6g7Cl2"
+                        }
+                    ],
+                    "parentPackageUid": "C1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Hand Weapon"
+                    ]
+                },
+                {
+                    "id": "f3o-X0f",
+                    "uid": "0VpS0",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "fVIig",
+                            "cost": 25,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Overseer",
+                                    "type": "ArmyBookItem",
+                                    "label": "Overseer (Bleak Return)",
+                                    "content": [
+                                        {
+                                            "id": "nyUi4hzyjfw4",
+                                            "name": "Bleak Return",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Overseer (Bleak Return)",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "0VpS0",
+                            "parentSectionId": "0VpS0",
+                            "id": "fVIig"
+                        },
+                        {
+                            "uid": "iKUVc",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Warden",
+                                    "type": "ArmyBookItem",
+                                    "label": "Warden (Eternal Haunt)",
+                                    "content": [
+                                        {
+                                            "id": "1-v3ovjGPJam",
+                                            "name": "Eternal Haunt",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Warden (Eternal Haunt)",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "0VpS0",
+                            "parentSectionId": "0VpS0",
+                            "id": "iKUVc"
+                        },
+                        {
+                            "uid": "4gBZG",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Soul Guardian",
+                                    "type": "ArmyBookItem",
+                                    "bases": null,
+                                    "label": "Soul Guardian (Caster(2))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Soul Guardian (Caster(2))",
+                            "parentSectionId": "0VpS0",
+                            "id": "4gBZG"
+                        },
+                        {
+                            "uid": "sFU5o",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Knight",
+                                    "type": "ArmyBookItem",
+                                    "label": "Knight (Stolen Time)",
+                                    "content": [
+                                        {
+                                            "id": "8ofxfPgn6gmH",
+                                            "name": "Stolen Time",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Knight (Stolen Time)",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "0VpS0",
+                            "parentSectionId": "0VpS0",
+                            "id": "sFU5o"
+                        },
+                        {
+                            "uid": "kg-Uoqp",
+                            "cost": 60,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 55,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Master Soul Guardian",
+                                    "type": "ArmyBookItem",
+                                    "label": "Master Soul Guardian (Caster(3))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Master Soul Guardian (Caster(3))",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "0VpS0",
+                            "parentSectionId": "0VpS0",
+                            "id": "kg-Uoqp"
+                        }
+                    ],
+                    "isHeroUpgrade": true,
+                    "parentPackageUid": "C1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                },
+                {
+                    "id": "ckq1r0f",
+                    "uid": "IBrnG",
+                    "label": "Upgrade with",
+                    "options": [
+                        {
+                            "uid": "L4qcu",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "JBL3Vy8"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Heavy Armor",
+                                    "type": "ArmyBookItem",
+                                    "label": "Heavy Armor (Defense(1))",
+                                    "content": [
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "modify": true,
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Armor (Defense(1))",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "IBrnG",
+                            "parentSectionId": "IBrnG",
+                            "id": "L4qcu"
+                        }
+                    ],
+                    "parentPackageUid": "C1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade"
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "D1",
+            "hint": "Command Group",
+            "sections": [
+                {
+                    "id": "uAVX7fz",
+                    "uid": "Uyd0KkV",
+                    "label": "Upgrade up to three models with one",
+                    "options": [
+                        {
+                            "uid": "2yN0nsI",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "DhvthEJ"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "m0GGwdf"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "gm_qxr_"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "8HWdOwMYcI0p",
+                                    "name": "Sergeant",
+                                    "type": "ArmyBookRule",
+                                    "label": "Sergeant",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Sergeant",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "Uyd0KkV",
+                            "parentSectionId": "Uyd0KkV",
+                            "id": "2yN0nsI"
+                        },
+                        {
+                            "uid": "YfvYFjf",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "DhvthEJ"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "m0GGwdf"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "gm_qxr_"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "qrG_DXJez5Dg",
+                                    "name": "Musician",
+                                    "type": "ArmyBookRule",
+                                    "label": "Musician",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Musician",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "Uyd0KkV",
+                            "parentSectionId": "Uyd0KkV",
+                            "id": "YfvYFjf"
+                        },
+                        {
+                            "uid": "67GQ1zq",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "DhvthEJ"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "m0GGwdf"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "gm_qxr_"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ywXKQKPOLjTF",
+                                    "name": "Banner",
+                                    "type": "ArmyBookRule",
+                                    "label": "Banner",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Banner",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "Uyd0KkV",
+                            "parentSectionId": "Uyd0KkV",
+                            "id": "67GQ1zq"
+                        }
+                    ],
+                    "parentPackageUid": "D1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "up to",
+                        "value": 3
+                    },
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "E1",
+            "hint": "Ghost Horde",
+            "sections": [
+                {
+                    "id": "rcnd0Va",
+                    "uid": "Cm76kgz",
+                    "label": "Replace all Hand Weapons",
+                    "options": [
+                        {
+                            "uid": "fNNZ-ml",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "DhvthEJ"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "yStBpAfG",
+                                    "name": "Halberd",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "FAJTKq11",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Halberd (A1, Rending)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Halberd (A1, Rending)",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "Cm76kgz",
+                            "parentSectionId": "Cm76kgz",
+                            "id": "fNNZ-ml"
+                        },
+                        {
+                            "uid": "CUotWbT",
+                            "cost": 35,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "DhvthEJ"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "1K-abqwA",
+                                    "name": "Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "nXIDrB4U",
+                                    "specialRules": [
+                                        {
+                                            "id": "c45Fw0D2oGOk",
+                                            "name": "Counter",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Spear (A1, Counter)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spear (A1, Counter)",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "Cm76kgz",
+                            "parentSectionId": "Cm76kgz",
+                            "id": "CUotWbT"
+                        }
+                    ],
+                    "parentPackageUid": "E1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Hand Weapons"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "F1",
+            "hint": "Ghost Reapers",
+            "sections": [
+                {
+                    "id": "FM4aPDO",
+                    "uid": "fL5gOd_",
+                    "label": "Replace one Scythe",
+                    "options": [
+                        {
+                            "uid": "9Nh1vLG",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "i_OLmkC"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "LSxtQ5Fk",
+                                    "name": "Death Bell",
+                                    "type": "ArmyBookWeapon",
+                                    "attacks": 1,
+                                    "weaponId": "LSxtQ5Fk",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Death Bell (A1, AP(2), Deadly(3))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Death Bell (A1, AP(2), Deadly(3))",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "fL5gOd_",
+                            "parentSectionId": "fL5gOd_",
+                            "id": "9Nh1vLG"
+                        }
+                    ],
+                    "parentPackageUid": "F1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "exactly",
+                        "value": 1
+                    },
+                    "targets": [
+                        "Scythe"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "G1",
+            "hint": "Mourner Banshees",
+            "sections": [
+                {
+                    "id": "DYY4AS5",
+                    "uid": "tWOAV1j",
+                    "label": "Upgrade all models with",
+                    "options": [
+                        {
+                            "uid": "VLZa62w",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "k3W697Z"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "Hje3fn5L",
+                                    "name": "Shriek",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 12,
+                                    "attacks": 1,
+                                    "weaponId": "Hje3fn5L",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "label": "Shriek (12\", A1, AP(1))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Shriek (12\", A1, AP(1))",
+                            "parentPackageUid": "G1",
+                            "parentSectionUid": "tWOAV1j",
+                            "parentSectionId": "tWOAV1j",
+                            "id": "VLZa62w"
+                        }
+                    ],
+                    "parentPackageUid": "G1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "all"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "L1",
+            "hint": "Dread Knights",
+            "sections": [
+                {
+                    "id": "keMrqtN",
+                    "uid": "91k_j7Q",
+                    "label": "Upgrade all models with",
+                    "options": [
+                        {
+                            "uid": "u32jAdY",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "tjl-HZk"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Tormentors",
+                                    "type": "ArmyBookItem",
+                                    "label": "Tormentors (Ambush)",
+                                    "content": [
+                                        {
+                                            "id": "6mJw5IdqSqNC",
+                                            "name": "Ambush",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Tormentors (Ambush)",
+                            "parentPackageUid": "L1",
+                            "parentSectionUid": "91k_j7Q",
+                            "parentSectionId": "91k_j7Q",
+                            "id": "u32jAdY"
+                        }
+                    ],
+                    "parentPackageUid": "L1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "all"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "DXhJS",
+            "hint": "Heavy Armor",
+            "sections": [
+                {
+                    "id": "o11Jgog",
+                    "uid": "RgBFW",
+                    "label": "Upgrade all models with",
+                    "options": [
+                        {
+                            "uid": "gX9pq",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "DhvthEJ"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "tjl-HZk"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "9iQDdT3"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Heavy Armor",
+                                    "type": "ArmyBookItem",
+                                    "label": "Heavy Armor (Defense(1))",
+                                    "content": [
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "modify": true,
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Armor (Defense(1))",
+                            "parentPackageUid": "DXhJS",
+                            "parentSectionUid": "RgBFW",
+                            "parentSectionId": "RgBFW",
+                            "id": "gX9pq"
+                        }
+                    ],
+                    "parentPackageUid": "DXhJS",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "all"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "u-mX8",
+            "hint": "Spell Eater",
+            "sections": [
+                {
+                    "id": "wpEe-sz",
+                    "uid": "wAZbk",
+                    "label": "Upgrade all models with",
+                    "options": [
+                        {
+                            "uid": "c9iqk",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "53Pt8nw"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "EiYK0wE"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "8TnMJg4"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "3Galh888nG2t",
+                                    "name": "Spell Eater",
+                                    "type": "ArmyBookRule",
+                                    "label": "Spell Eater",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spell Eater",
+                            "parentPackageUid": "u-mX8",
+                            "parentSectionUid": "wAZbk",
+                            "parentSectionId": "wAZbk",
+                            "id": "c9iqk"
+                        }
+                    ],
+                    "parentPackageUid": "u-mX8",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "all"
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "LJ4do",
+            "hint": "Hero Spell Eater",
+            "sections": [
+                {
+                    "id": "U0VCqZV",
+                    "uid": "_eWvX",
+                    "label": "Upgrade with",
+                    "options": [
+                        {
+                            "uid": "YQBZM",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "_khyoFE"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "KIRv9jr"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "3Galh888nG2t",
+                                    "name": "Spell Eater",
+                                    "type": "ArmyBookRule",
+                                    "label": "Spell Eater",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spell Eater",
+                            "parentPackageUid": "LJ4do",
+                            "parentSectionUid": "_eWvX",
+                            "parentSectionId": "_eWvX",
+                            "id": "YQBZM"
+                        }
+                    ],
+                    "parentPackageUid": "LJ4do",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade"
+                }
+            ],
+            "calcErrors": false
+        }
+    ],
+    "customRules": [],
+    "customWeapons": [
+        {
+            "id": "s2ePc84o",
+            "name": "Hand Weapon",
+            "attacks": 3,
+            "specialRules": [
+                {
+                    "id": "6aB8g5cWCJka"
+                }
+            ]
+        },
+        {
+            "id": "hgwsrdiX",
+            "name": "Great Weapon",
+            "attacks": 3,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 2
+                },
+                {
+                    "id": "6aB8g5cWCJka"
+                }
+            ]
+        },
+        {
+            "id": "scPHPas0",
+            "name": "Howl",
+            "range": 12,
+            "attacks": 4,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                }
+            ]
+        },
+        {
+            "id": "NuIroxML",
+            "name": "Scythe",
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                },
+                {
+                    "id": "6aB8g5cWCJka"
+                }
+            ]
+        },
+        {
+            "id": "nPMoZ8Vw",
+            "name": "Dual Scythe-Claws",
+            "attacks": 2,
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs"
+                }
+            ]
+        },
+        {
+            "id": "IxGPljs8",
+            "name": "Mourning Blade",
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "Naqc5mga9Uha"
+                }
+            ]
+        },
+        {
+            "id": "HC_nZyvH",
+            "name": "Great Weapon",
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 2
+                },
+                {
+                    "id": "6aB8g5cWCJka"
+                }
+            ]
+        },
+        {
+            "id": "mEiWkxr-",
+            "name": "Howl",
+            "range": 12,
+            "attacks": 2,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                }
+            ]
+        },
+        {
+            "id": "sB1J090A",
+            "name": "Soul Crossbow",
+            "range": 18,
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs"
+                },
+                {
+                    "id": "8Ck9GAwUK824"
+                }
+            ]
+        },
+        {
+            "id": "oemoysKx",
+            "name": "Glaive",
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                },
+                {
+                    "id": "cavWDboL4ubs"
+                }
+            ]
+        },
+        {
+            "id": "b-8CToql",
+            "name": "Crew Attacks",
+            "attacks": 2,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 2
+                },
+                {
+                    "id": "6aB8g5cWCJka"
+                }
+            ]
+        },
+        {
+            "id": "0HJp0Aao",
+            "name": "Crew Attacks",
+            "attacks": 2,
+            "specialRules": [
+                {
+                    "id": "umbiz4tnEyF8",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "7TqqGeM9",
+            "name": "Howl",
+            "range": 12,
+            "attacks": 6,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                }
+            ]
+        },
+        {
+            "id": "l4HHdL4X",
+            "name": "Halberd",
+            "type": "ArmyBookWeapon",
+            "attacks": 3,
+            "specialRules": [
+                {
+                    "id": "6aB8g5cWCJka",
+                    "type": "ArmyBookRule"
+                },
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "mFzV9rzT",
+            "name": "Spear",
+            "type": "ArmyBookWeapon",
+            "attacks": 3,
+            "specialRules": [
+                {
+                    "id": "c45Fw0D2oGOk",
+                    "type": "ArmyBookRule"
+                },
+                {
+                    "id": "6aB8g5cWCJka",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "PufPjxpC",
+            "name": "Dual Hand Weapons",
+            "attacks": 4,
+            "specialRules": [
+                {
+                    "id": "6aB8g5cWCJka",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "3QVqozXE",
+            "name": "Chain-Spirit Companion",
+            "type": "ArmyBookWeapon",
+            "range": 0,
+            "attacks": 2,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "type": "ArmyBookRule",
+                    "rating": 1
+                }
+            ]
+        },
+        {
+            "id": "JRx8VxIQ",
+            "name": "Herald",
+            "type": "ArmyBookWeapon",
+            "range": 0,
+            "attacks": 2,
+            "specialRules": []
+        },
+        {
+            "id": "oHZbdQg4",
+            "name": "Horns",
+            "range": 0,
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "umbiz4tnEyF8",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "LSxtQ5Fk",
+            "name": "Death Bell",
+            "type": "ArmyBookWeapon",
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "type": "ArmyBookRule",
+                    "rating": 2
+                },
+                {
+                    "id": "_mrPya5SXSqW",
+                    "type": "ArmyBookRule",
+                    "rating": 3
+                }
+            ]
+        },
+        {
+            "id": "Hje3fn5L",
+            "name": "Shriek",
+            "type": "ArmyBookWeapon",
+            "range": 12,
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "type": "ArmyBookRule",
+                    "rating": 1
+                }
+            ]
+        },
+        {
+            "id": "2-2SKhyC",
+            "name": "Reaper Blade",
+            "range": 0,
+            "attacks": "3",
+            "specialRules": [
+                {
+                    "id": "6aB8g5cWCJka",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "UJoznHAG",
+            "name": "Soul Crossbow",
+            "range": 18,
+            "attacks": "2",
+            "specialRules": [
+                {
+                    "id": "8Ck9GAwUK824",
+                    "type": "ArmyBookRule"
+                },
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        }
+    ],
+    "spells": [
+        {
+            "id": "lgCtT",
+            "cost": 15,
+            "name": "Dread",
+            "type": 2,
+            "effect": "Target 2 enemy units within 18\" move -1\" next time they Advance, or -2\" next time they Charge/Rush.",
+            "threshold": 1,
+            "spellbookId": "tnhFl",
+            "effectSkirmish": "Target 4 enemy units within 18\" move -1\" next time they Advance, or -2\" next time they Charge/Rush."
+        },
+        {
+            "id": "YwG7T",
+            "name": "Terror",
+            "type": 0,
+            "effect": "Target enemy unit within 18\u201d takes 1 hit with Blast(3).",
+            "threshold": 1,
+            "spellbookId": "_fl49",
+            "effectSkirmish": "Target enemy unit within 9\u201d takes 1 hit with Blast(3)."
+        },
+        {
+            "id": "aWTLY",
+            "name": "Grief",
+            "type": 1,
+            "effect": "Target 2 friendly units within 12\" get +2 to hit rolls next time they charge.",
+            "threshold": 2,
+            "spellbookId": "YKUHf",
+            "effectSkirmish": "Target 4 friendly units within 12\" get +2 to hit rolls next time they charge."
+        },
+        {
+            "id": "GzzPz",
+            "name": "Eat Soul",
+            "type": 0,
+            "effect": "Target enemy unit within 12\" takes 1 hit with AP(4) and Deadly(3).",
+            "threshold": 2,
+            "spellbookId": "tNVWP",
+            "effectSkirmish": "Target enemy unit within 12\" takes 1 hit with AP(2) and Deadly(3)."
+        },
+        {
+            "id": "6Y6jF",
+            "name": "Rise Again",
+            "type": 1,
+            "effect": "Target 3 friendly units within 12\" get Regeneration next time they take wounds.",
+            "threshold": 3,
+            "spellbookId": "JYSJ7",
+            "effectSkirmish": "Target 6 friendly units within 12\" get Regeneration next time they take wounds."
+        },
+        {
+            "id": "ud2hT",
+            "name": "Vicious Spirits",
+            "type": 0,
+            "effect": "Target enemy unit within 12\" takes 6 hits with AP(2).",
+            "threshold": 3,
+            "spellbookId": "cJZ_-",
+            "effectSkirmish": "Target enemy unit within 12\" takes 3 hits with AP(2)."
+        }
+    ],
+    "modifiedAt": "2025-06-06T11:10:52.745Z",
+    "editedAt": "2024-12-12T10:40:23.776Z",
+    "official": true,
+    "versionString": "3.4.4",
+    "coverImagePath": "https://i.imgur.com/BML7zIG.png",
+    "coverImageCredit": null,
+    "bannerImagePath": null,
+    "visibility": 1,
+    "factionId": null,
+    "factionName": null,
+    "factionRelation": null,
+    "popularity": 0,
+    "downvotes": 0,
+    "partnerSettings": {
+        "storeLinks": [
+            "https://www.myminifactory.com/users/onepagerules",
+            "https://www.etsy.com/shop/onepagerules"
+        ]
+    },
+    "balanceValid": true,
+    "balanceValidReason": 0,
+    "loreUrl": "https://www.onepagerules.com/factions/ghostly-undead",
+    "username": "onepagerules",
+    "voted": null,
+    "armyForgeUrl": "https://army-forge.onepagerules.com/listConfiguration?armyId=mdT4HVzHUmxGevc_",
+    "specialRules": [
+        {
+            "id": "aFWfnfmqENzm",
+            "name": "Grim Reaper",
+            "aliasedRuleId": null,
+            "description": "This model and its unit get Reap in melee.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "sV2I4hZ4cpBR",
+            "name": "Spectral Touch",
+            "aliasedRuleId": "paOPFddMOffa",
+            "description": "Once per activation, when this model moves over enemy units, pick one of them and roll one die. On a roll of 6+ it takes 1 hit.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "nyUi4hzyjfw4",
+            "name": "Bleak Return",
+            "aliasedRuleId": "gOFh4u_LGrwP",
+            "description": "This model and its unit get Ambush.",
+            "hasRating": false,
+            "coreType": 2,
+            "targetType": 1
+        },
+        {
+            "id": "3Galh888nG2t",
+            "name": "Spell Eater",
+            "aliasedRuleId": "h-Cj1XrX00JE",
+            "description": "When taking a wound, roll one die, and on a 6+ it is ignored. If the wound was from a spell, then it is ignored on a 2+ instead.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "8ofxfPgn6gmH",
+            "name": "Stolen Time",
+            "aliasedRuleId": "tsaPksInw-dk",
+            "description": "This model and its unit get +1 to defense rolls.",
+            "hasRating": false,
+            "coreType": 2,
+            "targetType": 1
+        },
+        {
+            "id": "1-v3ovjGPJam",
+            "name": "Eternal Haunt",
+            "aliasedRuleId": "V3YzPPkZm8at",
+            "description": "This model and its unit get Regeneration.",
+            "hasRating": false,
+            "coreType": 2,
+            "targetType": 1
+        },
+        {
+            "id": "_LhzVUgbsh0a",
+            "name": "Capture Souls",
+            "aliasedRuleId": "TE5Yx2XcY4k8",
+            "description": "Once per this unit's activation, before attacking, pick one enemy unit within 12\", which gets -2 to its next morale test roll.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "EgdF_3MSddXR",
+            "name": "Chilling",
+            "aliasedRuleId": null,
+            "description": "Enemies get -1 to hit in melee when attacking units where all models have this rule.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "bcByy3kGe34w",
+            "name": "Ethereal",
+            "aliasedRuleId": null,
+            "description": "Counts as having Stealth and Strider. When taking a wound, roll one die, on a 6+ it is ignored.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "C6MzEy1CnxTs",
+            "name": "Warning Cry",
+            "aliasedRuleId": null,
+            "description": "Enemy units  using Ambush must be set up over 12\" away from this model.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "O2Cd7OibBBA5",
+            "name": "Undead",
+            "aliasedRuleId": null,
+            "description": "Whenever a unit where most models have this rule fails a morale test that causes it to be Shaken or Routed, the test counts as passed instead. Then, roll as many dice as the number of wounds it would take to fully destroy it, and for each result of 1-3 the unit takes one wound, which can't be ignored.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "6aB8g5cWCJka",
+            "name": "Reap",
+            "aliasedRuleId": "IEJp3a4vE0CB",
+            "description": "Enemies that roll to block hits from this weapon take one extra wound for each unmodified result of 1 that they roll.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 2
+        },
+        {
+            "id": "JSKVyurtWIyW",
+            "name": "Strider",
+            "aliasedRuleId": null,
+            "description": "May ignore the effects of difficult terrain when moving. ",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "9jyvRoBODD-O",
+            "name": "Stealth",
+            "aliasedRuleId": null,
+            "description": "Enemies get -1 to hit rolls when shooting at units where all models have this rule from over 9\" away.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "6mJw5IdqSqNC",
+            "name": "Ambush",
+            "aliasedRuleId": null,
+            "description": "May be set aside before deployment. At the start of any round after the first, may be deployed anywhere over 9\u201d away from enemy units. Players alternate in placing Ambush units, starting with the player that activates next. Units that deploy via Ambush can\u2019t seize or contest objectives on the round they deploy.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        },
+        {
+            "id": "w_vX0mi58KKt",
+            "name": "Blast",
+            "aliasedRuleId": null,
+            "description": "Ignores cover, and after resolving other special rules, each hit is multiplied by X, where X is up to as many hits as models in the target unit.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "_mrPya5SXSqW",
+            "name": "Deadly",
+            "aliasedRuleId": null,
+            "description": "Assign each wound to one model, and multiply it by X. Hits from Deadly must be resolved first, and these wounds don\u2019t carry over to other models if the original target is killed.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "17crjK7P6_w6",
+            "name": "AP",
+            "aliasedRuleId": null,
+            "description": "Targets get -X to Defense rolls when blocking hits.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "8KujvrTG8k9p",
+            "name": "Regeneration",
+            "aliasedRuleId": null,
+            "description": "When taking a wound, roll one die. On a 5+ it is ignored.",
+            "hasRating": false,
+            "coreType": 1,
+            "targetType": 1
+        }
+    ],
+    "creator": false,
+    "isCreator": false,
+    "gameSystemId": 4,
+    "gameSystemSlug": "age-of-fantasy",
+    "aberration": "AOF",
+    "gameSystemKey": "AOF",
+    "flavouredUid": "mdT4HVzHUmxGevc_~4"
+}

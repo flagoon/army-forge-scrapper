@@ -1,0 +1,4593 @@
+{
+    "uid": "IKT625BeGZtF67EA",
+    "enabledGameSystems": [
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "name": "Dark Elves",
+    "hint": "",
+    "background": "Dark Elves are a faction of pirates and freebooters, who have cut themselves off from their homeland, and have learnt to tame the wild and monstrous beasts of their native isles through an alliance with the Snake-Elves. They are swift and skilled attackers, but their lack of armour leaves them vulnerable to counter attack. \n\nThe Dark Elves won their struggle for independence, but now, without a common enemy, there is nothing to keep them united. They must tread carefully with their new found freedom, as they risk either falling into lawlessness or tyranny if their delicate truces collapse.",
+    "backgroundFull": "Before the High Elves arrived, the Dark Isles were only known through sailors\u2019 legends and tales, which spoke of the waters as dangerous and infested with sea beasts. High Elf sailors discovered the islands during their voyages, and soon found the islands were rich in spices and gold. The High Elven Kings sought out colonists to claim these once-mythical islands, but only the most daring and desperate Elves would venture out to the isles, since most ships sent to the isles were lost to the creatures beneath the waves. The colonists who arrived on the islands had to learn to survive independently, as shipments were often lost to the sea and many colonies were lost completely.\n\nThose who did survive did so with the help of the Snake-Elves. The Snake-Elves had lived on the isles for centuries, and learnt how to tame many of the islands\u2019 creatures. The settlers developed close relations with these Snake-Elves, trading wealth and weapons from the mainland in exchange for the Snake-Elve\u2019s knowledge and skills. The High Elves took a more cautious approach, viewing the Snake-Elves with scorn and attempting to subdue the sea-beasts by force.\n\nDespite the dangers of the Dark Isles, the Elven Kings and their merchants expected their share of profit from the colonies. Colonists resented paying taxes to the supply ships that often were lost at sea before they arrived, because as ships left port, heavy with the wealth of the islands, they became tempting targets. Many settlers took on a life of piracy, returning with wealth that otherwise would have been sent to the homelands. These pirates soon filled the moneyed class of the islands, overtaking the old nobility in wealth and power.\n\nThe colonists rejected the taxes imposed on them to fight the distant Havoc Wars, and many began to speak of independence, calling themselves Dark Elves. The High Elves then sent a diplomatic mission to negotiate with the colonists, only to have their diplomats slaughtered, and the High Elven navy was thoroughly defeated by a coalition of pirates and Snake-Elves using the monsters beneath the waves.\n\nThe Pirate Lords\u2019 ambitions have only grown since they won their independence, and they have begun to pillage along Tyria\u2019s coasts and through its Voidgates. Now it is unclear whether the Pirates\u2019 alliance will last, or if the fiercely independent Dark Elves will collapse into civil war.\n\nHow will you bring fortune to the Isles?",
+    "units": [
+        {
+            "id": "hqL6cA1",
+            "cost": 60,
+            "name": "Dark Noble",
+            "size": 1,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "2atvlmICQSCV",
+                    "name": "Fearless",
+                    "label": "Fearless"
+                },
+                {
+                    "id": "JoOCVPx1xT1G",
+                    "name": "Furious",
+                    "label": "Furious"
+                },
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "YJdyDHpZ",
+                    "name": "Heavy Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "6_Zqzqib",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Heavy Hand Weapon (A3, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "A1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "IoM820w",
+            "cost": 30,
+            "name": "Champion",
+            "size": 1,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "qC0NuR3z",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "LrcnOP7B",
+                    "specialRules": [],
+                    "label": "Hand Weapon (A3)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "D1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "arB63Yj",
+            "cost": 105,
+            "name": "Snake Lady",
+            "size": 1,
+            "bases": {
+                "round": "40",
+                "square": "40"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "T08VkBuVmNZ_",
+                    "name": "Hero",
+                    "label": "Hero"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "label": "Tough(6)"
+                },
+                {
+                    "id": "JSKVyurtWIyW",
+                    "name": "Strider",
+                    "label": "Strider"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "pOGeCnV2",
+                    "name": "Great Glaive",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 4,
+                    "weaponId": "pOGeCnV2",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Great Glaive (A4, AP(1), Rending)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "C1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "yrBgoA2",
+            "cost": 85,
+            "name": "Dark Warriors",
+            "size": 10,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "4AW1mO-9",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "label": "Hand Weapon (A1)",
+                    "count": 10,
+                    "originalCount": 10
+                }
+            ],
+            "upgrades": [
+                "E1",
+                "F1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "KmdhdcR",
+            "cost": 70,
+            "name": "Witches",
+            "size": 5,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "JoOCVPx1xT1G",
+                    "name": "Furious",
+                    "label": "Furious"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "VTjXvEcs",
+                    "name": "Dual Hand Weapons",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "5v1RRIKQ",
+                    "specialRules": [],
+                    "label": "Dual Hand Weapons (A2)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "ldmXtEN",
+            "cost": 75,
+            "name": "Corsairs",
+            "size": 5,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "2atvlmICQSCV",
+                    "name": "Fearless",
+                    "label": "Fearless"
+                },
+                {
+                    "id": "9jyvRoBODD-O",
+                    "name": "Stealth",
+                    "label": "Stealth"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "VTjXvEcs",
+                    "name": "Dual Hand Weapons",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "5v1RRIKQ",
+                    "specialRules": [],
+                    "label": "Dual Hand Weapons (A2)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1",
+                "G1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "IZPHFER",
+            "cost": 95,
+            "name": "Executioners",
+            "size": 5,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "WqEojKIA0oe5",
+                    "name": "Headtaker",
+                    "additional": false,
+                    "label": "Headtaker"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "qh0RNQMm",
+                    "name": "Great Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "uDtOR3Iw",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        }
+                    ],
+                    "label": "Great Weapon (A1, AP(2))",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "R0l-qSM",
+            "cost": 95,
+            "name": "Slaughter Sisters",
+            "size": 5,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "WUhif0OvMUpe",
+                    "name": "Blade Dance",
+                    "additional": false,
+                    "label": "Blade Dance"
+                },
+                {
+                    "id": "JSKVyurtWIyW",
+                    "name": "Strider",
+                    "label": "Strider"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "4WdCC21m",
+                    "name": "Barbed Whip",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "4WdCC21m",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Barbed Whip (A1, AP(1), Rending)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "EpqxFAd",
+            "cost": 80,
+            "name": "Winged Sisters",
+            "size": 5,
+            "bases": {
+                "round": "40",
+                "square": "40"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "6mJw5IdqSqNC",
+                    "name": "Ambush",
+                    "label": "Ambush"
+                },
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "VTjXvEcs",
+                    "name": "Dual Hand Weapons",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "5v1RRIKQ",
+                    "specialRules": [],
+                    "label": "Dual Hand Weapons (A2)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "H1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "xq_S8Pc",
+            "cost": 100,
+            "name": "Black Guardians",
+            "size": 5,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "2atvlmICQSCV",
+                    "name": "Fearless",
+                    "label": "Fearless"
+                },
+                {
+                    "id": "JoOCVPx1xT1G",
+                    "name": "Furious",
+                    "label": "Furious"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "rCSkaMaT",
+                    "name": "Heavy Halberd",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "JUOfxylB",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Heavy Halberd (A1, AP(1), Rending)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "6mkvZRW",
+            "cost": 145,
+            "name": "Dark Shooters",
+            "size": 5,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "8ifA0X4m",
+                    "name": "Repeater Crossbow",
+                    "type": "ArmyBookWeapon",
+                    "range": 18,
+                    "attacks": 2,
+                    "weaponId": "8ifA0X4m",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Repeater Crossbow (18\", A2, Rending)",
+                    "count": 5,
+                    "originalCount": 5
+                },
+                {
+                    "id": "4AW1mO-9",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "label": "Hand Weapon (A1)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "kj4MEA-",
+            "cost": 135,
+            "name": "Shade Scouts",
+            "size": 5,
+            "bases": {
+                "round": "25",
+                "square": "25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "FAMbscK5vhSu",
+                    "name": "Scout",
+                    "label": "Scout"
+                },
+                {
+                    "id": "9jyvRoBODD-O",
+                    "name": "Stealth",
+                    "label": "Stealth"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "n9y4ksar",
+                    "name": "Repeater Handbow",
+                    "type": "ArmyBookWeapon",
+                    "range": 9,
+                    "attacks": 2,
+                    "weaponId": "n9y4ksar",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Repeater Handbow (9\", A2, Rending)",
+                    "count": 5,
+                    "originalCount": 5
+                },
+                {
+                    "id": "4AW1mO-9",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "SWnfRBdJ",
+                    "specialRules": [],
+                    "label": "Hand Weapon (A1)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "sJCUs4l",
+            "cost": 165,
+            "name": "Snake Sisters",
+            "size": 3,
+            "bases": {
+                "round": "40",
+                "square": "40"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "JSKVyurtWIyW",
+                    "name": "Strider",
+                    "label": "Strider"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "AhKeYMIV",
+                    "name": "Blood Glaive",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 3,
+                    "weaponId": "AhKeYMIV",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Blood Glaive (A3, Rending)",
+                    "count": 3,
+                    "originalCount": 3
+                }
+            ],
+            "upgrades": [
+                "I1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "Ohd9a74",
+            "cost": 85,
+            "name": "Warlock Riders",
+            "size": 5,
+            "bases": {
+                "round": "60x35",
+                "square": "50x25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 1,
+                    "label": "Impact(1)"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "jxYRE8yK",
+                    "name": "Hand Weapon",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 1,
+                    "weaponId": "jxYRE8yK",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Hand Weapon (A1, Poison)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "K1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "Qattnen",
+            "cost": 85,
+            "name": "Dark Horsemen",
+            "size": 5,
+            "bases": {
+                "round": "60x35",
+                "square": "50x25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 1,
+                    "label": "Impact(1)"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "c3eXCHXU",
+                    "name": "Lance",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "CyRc1Z1h",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "umbiz4tnEyF8",
+                            "name": "Lance",
+                            "label": "Lance"
+                        }
+                    ],
+                    "label": "Lance (A1, Lance)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1",
+                "J1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "3MdFeer",
+            "cost": 130,
+            "name": "Raptor Knights",
+            "size": 5,
+            "bases": {
+                "round": "60x35",
+                "square": "50x25"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "hnsVQyx3ylMf",
+                    "name": "Devour",
+                    "label": "Devour"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 1,
+                    "label": "Impact(1)"
+                }
+            ],
+            "valid": true,
+            "defense": 4,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "c3eXCHXU",
+                    "name": "Lance",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 1,
+                    "weaponId": "CyRc1Z1h",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "umbiz4tnEyF8",
+                            "name": "Lance",
+                            "label": "Lance"
+                        }
+                    ],
+                    "label": "Lance (A1, Lance)",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [
+                "E1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "_XqHhJx",
+            "cost": 70,
+            "name": "Harpies",
+            "size": 5,
+            "bases": {
+                "round": "32",
+                "square": "30"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "-QJdqJEKjIpE",
+                    "name": "Flying",
+                    "label": "Flying"
+                },
+                {
+                    "id": "FAMbscK5vhSu",
+                    "name": "Scout",
+                    "label": "Scout"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 5,
+            "weapons": [
+                {
+                    "id": "JKGU0rMv",
+                    "name": "Heavy Claws",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "-psCHjQv",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Heavy Claws (A2, AP(1))",
+                    "count": 5,
+                    "originalCount": 5
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "trlpgL0",
+            "cost": 170,
+            "name": "Great Medusa",
+            "size": 1,
+            "bases": {
+                "round": "105x70",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 1,
+                    "label": "Fear(1)"
+                },
+                {
+                    "id": "JoOCVPx1xT1G",
+                    "name": "Furious",
+                    "label": "Furious"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "label": "Tough(6)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "AjgJKC0w",
+                    "name": "Death Stare",
+                    "type": "ArmyBookWeapon",
+                    "range": 12,
+                    "attacks": 1,
+                    "weaponId": "AjgJKC0w",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "_mrPya5SXSqW",
+                            "name": "Deadly",
+                            "rating": 3,
+                            "label": "Deadly(3)"
+                        }
+                    ],
+                    "label": "Death Stare (12\", A1, AP(2), Deadly(3))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "SLzp3Lt9",
+                    "name": "Blood Spear",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 6,
+                    "weaponId": "SLzp3Lt9",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Blood Spear (A6, AP(1), Rending)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "D9C20sj",
+            "cost": 225,
+            "name": "Abyssal Beast",
+            "size": 1,
+            "bases": {
+                "round": "120x92",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 2,
+                    "label": "Fear(2)"
+                },
+                {
+                    "id": "aiYEmCuDPUcM",
+                    "name": "Predator",
+                    "label": "Predator"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 12,
+                    "label": "Tough(12)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "6C1E_eWM",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 4,
+                    "weaponId": "l9ncuAr5",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Stomp (A4, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "wVdFLUTh",
+                    "name": "Toxic Fangs",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 8,
+                    "weaponId": "wVdFLUTh",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "Naqc5mga9Uha",
+                            "name": "Poison",
+                            "label": "Poison"
+                        }
+                    ],
+                    "label": "Toxic Fangs (A8, Poison)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "L1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "fUD-3Ks",
+            "cost": 280,
+            "name": "Hydra",
+            "size": 1,
+            "bases": {
+                "round": "120x92",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 2,
+                    "label": "Fear(2)"
+                },
+                {
+                    "id": "vFppagDdH3Vl",
+                    "name": "Hydra Heads",
+                    "label": "Hydra Heads"
+                },
+                {
+                    "id": "8KujvrTG8k9p",
+                    "name": "Regeneration",
+                    "label": "Regeneration"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 12,
+                    "label": "Tough(12)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "6C1E_eWM",
+                    "name": "Stomp",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 4,
+                    "weaponId": "l9ncuAr5",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Stomp (A4, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "SfQn7Y6x",
+                    "name": "Vicious Jaws",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 6,
+                    "weaponId": "SfQn7Y6x",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Vicious Jaws (A6, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "L1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "heZ9k63",
+            "cost": 110,
+            "name": "Scourge Chariot",
+            "size": 1,
+            "bases": {
+                "round": "105x70",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 4,
+                    "label": "Impact(4)"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "label": "Tough(6)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "5DYJcoK4",
+                    "name": "Hooves",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "syIXEXrR",
+                    "specialRules": [],
+                    "label": "Hooves (A2)",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "VNUae5tU",
+                    "name": "Spear Crew",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "Dk6AiYbV",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "umbiz4tnEyF8",
+                            "name": "Lance",
+                            "label": "Lance"
+                        }
+                    ],
+                    "label": "Spear Crew (A2, Lance)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "M1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "oi1hSD7",
+            "cost": 135,
+            "name": "Raptor Chariot",
+            "size": 1,
+            "bases": {
+                "round": "105x70",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "hnsVQyx3ylMf",
+                    "name": "Devour",
+                    "label": "Devour"
+                },
+                {
+                    "id": "KdgwlPb8LuD2",
+                    "name": "Fast",
+                    "label": "Fast"
+                },
+                {
+                    "id": "62-mYKVM9MLd",
+                    "name": "Impact",
+                    "rating": 4,
+                    "label": "Impact(4)"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 6,
+                    "label": "Tough(6)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "JKGU0rMv",
+                    "name": "Heavy Claws",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "-psCHjQv",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Heavy Claws (A2, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "VNUae5tU",
+                    "name": "Spear Crew",
+                    "type": "ArmyBookWeapon",
+                    "count": 1,
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "Dk6AiYbV",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "umbiz4tnEyF8",
+                            "name": "Lance",
+                            "label": "Lance"
+                        }
+                    ],
+                    "label": "Spear Crew (A2, Lance)",
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "N1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "hY3SNrI",
+            "cost": 260,
+            "name": "Medusa Shrine",
+            "size": 1,
+            "bases": {
+                "round": "120x92",
+                "square": "100x60"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "MvZIMxq8bqBZ",
+                    "name": "Aura of Pain",
+                    "label": "Aura of Pain"
+                },
+                {
+                    "id": "dIQ3SGl2J2Ew",
+                    "name": "Fear",
+                    "rating": 2,
+                    "label": "Fear(2)"
+                },
+                {
+                    "id": "JoOCVPx1xT1G",
+                    "name": "Furious",
+                    "label": "Furious"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 9,
+                    "label": "Tough(9)"
+                }
+            ],
+            "valid": true,
+            "defense": 3,
+            "quality": 3,
+            "weapons": [
+                {
+                    "id": "AjgJKC0w",
+                    "name": "Death Stare",
+                    "type": "ArmyBookWeapon",
+                    "range": 12,
+                    "attacks": 1,
+                    "weaponId": "AjgJKC0w",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 2,
+                            "label": "AP(2)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "_mrPya5SXSqW",
+                            "name": "Deadly",
+                            "rating": 3,
+                            "label": "Deadly(3)"
+                        }
+                    ],
+                    "label": "Death Stare (12\", A1, AP(2), Deadly(3))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "SLzp3Lt9",
+                    "name": "Blood Spear",
+                    "type": "ArmyBookWeapon",
+                    "attacks": 6,
+                    "weaponId": "SLzp3Lt9",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        },
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "cavWDboL4ubs",
+                            "name": "Rending",
+                            "label": "Rending"
+                        }
+                    ],
+                    "label": "Blood Spear (A6, AP(1), Rending)",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "D5H6hhq3",
+                    "name": "Crew Attacks",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 2,
+                    "weaponId": "MsFml841",
+                    "specialRules": [],
+                    "label": "Crew Attacks (A2)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [],
+            "hasCustomRule": false,
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        },
+        {
+            "id": "D7-GJXh",
+            "cost": 105,
+            "name": "Dark Elf Artillery",
+            "size": 1,
+            "bases": {
+                "round": "60",
+                "square": "50"
+            },
+            "items": [],
+            "rules": [
+                {
+                    "id": "wHfLIdlnEQ1a",
+                    "name": "Entrenched",
+                    "label": "Entrenched"
+                },
+                {
+                    "id": "HWtnPV9LQF1D",
+                    "name": "Immobile",
+                    "label": "Immobile"
+                },
+                {
+                    "id": "a0YtInGiUDd6",
+                    "name": "Tough",
+                    "rating": 3,
+                    "label": "Tough(3)"
+                }
+            ],
+            "valid": true,
+            "defense": 5,
+            "quality": 4,
+            "weapons": [
+                {
+                    "id": "O_nMd6Ov",
+                    "name": "Repeater Bolt Thrower",
+                    "type": "ArmyBookWeapon",
+                    "range": 30,
+                    "attacks": 6,
+                    "weaponId": "aMaapqw0",
+                    "specialRules": [
+                        {
+                            "type": "ArmyBookRule",
+                            "id": "17crjK7P6_w6",
+                            "name": "AP",
+                            "rating": 1,
+                            "label": "AP(1)"
+                        }
+                    ],
+                    "label": "Repeater Bolt Thrower (30\", A6, AP(1))",
+                    "count": 1,
+                    "originalCount": 1
+                },
+                {
+                    "id": "VzrM2SgW",
+                    "name": "Crew",
+                    "type": "ArmyBookWeapon",
+                    "range": 0,
+                    "attacks": 3,
+                    "weaponId": "RVHL9W8F",
+                    "specialRules": [],
+                    "label": "Crew (A3)",
+                    "count": 1,
+                    "originalCount": 1
+                }
+            ],
+            "upgrades": [
+                "O1"
+            ],
+            "hasCustomRule": false,
+            "disabledSections": [
+                "WvJMglP"
+            ],
+            "hasBalanceInvalid": false,
+            "disabledUpgradeSections": []
+        }
+    ],
+    "upgradePackages": [
+        {
+            "uid": "A1",
+            "hint": "Dark Noble",
+            "sections": [
+                {
+                    "id": "DmKnIRy",
+                    "uid": "6O15LLi",
+                    "label": "Replace Heavy Hand Weapon",
+                    "options": [
+                        {
+                            "uid": "MvGKje-",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "oW3aklaf",
+                                    "name": "Heavy Halberd",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "Uy5FUW5G",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "label": "Heavy Halberd (A3, AP(1), Rending)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Halberd (A3, AP(1), Rending)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "6O15LLi",
+                            "parentSectionId": "6O15LLi",
+                            "id": "MvGKje-"
+                        },
+                        {
+                            "uid": "F5UXi",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dual Heavy Hand Weapons",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 4,
+                                    "weaponId": "Ai9AtHvU",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "label": "Dual Heavy Hand Weapons (A4, AP(1))"
+                                }
+                            ],
+                            "label": "Dual Heavy Hand Weapons (A4, AP(1))",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "6O15LLi",
+                            "parentSectionId": "6O15LLi",
+                            "id": "F5UXi"
+                        },
+                        {
+                            "uid": "NMGdWRI",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "uxa4nHpb",
+                                    "name": "Heavy Great Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "UdU5JI5X",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Heavy Great Weapon (A3, AP(3))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Great Weapon (A3, AP(3))",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "6O15LLi",
+                            "parentSectionId": "6O15LLi",
+                            "id": "NMGdWRI"
+                        },
+                        {
+                            "uid": "v0vsYlx",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "z4Zfgc6P",
+                                    "name": "Heavy Lance",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "ggb3h5wP",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "umbiz4tnEyF8",
+                                            "name": "Lance",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Lance (A3, AP(1), Lance)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Lance (A3, AP(1), Lance)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "6O15LLi",
+                            "parentSectionId": "6O15LLi",
+                            "id": "v0vsYlx"
+                        },
+                        {
+                            "uid": "Mph7Nh-",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "Eq0SZW1P",
+                                    "name": "Heavy Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "qWAATuZG",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "c45Fw0D2oGOk",
+                                            "name": "Counter",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Heavy Spear (A3, AP(1), Counter)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Heavy Spear (A3, AP(1), Counter)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "6O15LLi",
+                            "parentSectionId": "6O15LLi",
+                            "id": "Mph7Nh-"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Heavy Hand Weapon"
+                    ]
+                },
+                {
+                    "id": "DF3iU3I",
+                    "uid": "s0bvI-V",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "JAevtPO",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 20,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dark Repeater Handbow",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 9,
+                                    "attacks": "3",
+                                    "weaponId": "QRSeLZqY",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Dark Repeater Handbow (9\", A3, Rending)"
+                                }
+                            ],
+                            "label": "Dark Repeater Handbow (9\", A3, Rending)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "s0bvI-V",
+                            "parentSectionId": "s0bvI-V",
+                            "id": "JAevtPO"
+                        },
+                        {
+                            "uid": "35qfIyG",
+                            "cost": 35,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 35,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dark Repeater Crossbow",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 18,
+                                    "attacks": "3",
+                                    "weaponId": "1yVbpQkY",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Dark Repeater Crossbow (18\", A3, Rending)"
+                                }
+                            ],
+                            "label": "Dark Repeater Crossbow (18\", A3, Rending)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "s0bvI-V",
+                            "parentSectionId": "s0bvI-V",
+                            "id": "35qfIyG"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                },
+                {
+                    "id": "Gc2_1Pc",
+                    "uid": "pBnve",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "tnQMahD",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Assassin",
+                                    "type": "ArmyBookItem",
+                                    "label": "Assassin (Takedown)",
+                                    "content": [
+                                        {
+                                            "id": "eyMkgYDVrP7C",
+                                            "name": "Takedown",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Assassin (Takedown)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "pBnve",
+                            "parentSectionId": "pBnve",
+                            "id": "tnQMahD"
+                        },
+                        {
+                            "uid": "dkZxw",
+                            "cost": 25,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dread Prince",
+                                    "type": "ArmyBookItem",
+                                    "label": "Dread Prince (Dark Prowess)",
+                                    "content": [
+                                        {
+                                            "id": "Fc3XGF4-9VMr",
+                                            "name": "Dark Prowess",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Dread Prince (Dark Prowess)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "pBnve",
+                            "parentSectionId": "pBnve",
+                            "id": "dkZxw"
+                        },
+                        {
+                            "uid": "sXvFU",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Fleet Master",
+                                    "type": "ArmyBookItem",
+                                    "label": "Fleet Master (Absolute Power)",
+                                    "content": [
+                                        {
+                                            "id": "2exavuBcIagy",
+                                            "name": "Absolute Power",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Fleet Master (Absolute Power)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "pBnve",
+                            "parentSectionId": "pBnve",
+                            "id": "sXvFU"
+                        },
+                        {
+                            "uid": "doLmI",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Army Standard Bearer",
+                                    "type": "ArmyBookItem",
+                                    "label": "Army Standard Bearer (Fear(3))",
+                                    "content": [
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Army Standard Bearer (Fear(3))",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "pBnve",
+                            "parentSectionId": "pBnve",
+                            "id": "doLmI"
+                        },
+                        {
+                            "uid": "njL3l",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dark Tyrant",
+                                    "type": "ArmyBookItem",
+                                    "label": "Dark Tyrant (Blood Sacrifice)",
+                                    "content": [
+                                        {
+                                            "id": "zHQiyr0B2wOJ",
+                                            "name": "Blood Sacrifice",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Dark Tyrant (Blood Sacrifice)",
+                            "parentPackageUid": "A1",
+                            "parentSectionUid": "pBnve",
+                            "parentSectionId": "pBnve",
+                            "id": "njL3l"
+                        }
+                    ],
+                    "isHeroUpgrade": true,
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                },
+                {
+                    "id": "W6VMGsK",
+                    "uid": "88srmw_",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "Qe0pBJ9",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dark Horse",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "60x35",
+                                        "square": "50x25"
+                                    },
+                                    "label": "Dark Horse (Fast, Impact(1))",
+                                    "content": [
+                                        {
+                                            "id": "KdgwlPb8LuD2",
+                                            "name": "Fast",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Dark Horse (Fast, Impact(1))",
+                            "parentSectionId": "88srmw_",
+                            "id": "Qe0pBJ9"
+                        },
+                        {
+                            "uid": "Hu6sQ",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Raptor",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "60x35",
+                                        "square": "50x25"
+                                    },
+                                    "label": "Raptor (Devour, Fast, Impact(1))",
+                                    "content": [
+                                        {
+                                            "id": "KdgwlPb8LuD2",
+                                            "name": "Fast",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "hnsVQyx3ylMf",
+                                            "name": "Devour",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Raptor (Devour, Fast, Impact(1))",
+                            "parentSectionId": "88srmw_",
+                            "id": "Hu6sQ"
+                        },
+                        {
+                            "uid": "_i-MiAZ",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 85,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Black Pegasus",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "40",
+                                        "square": "40"
+                                    },
+                                    "label": "Black Pegasus (Heavy Hooves (A1, AP(1)), Fast, Flying, Impact(2), Tough(3))",
+                                    "content": [
+                                        {
+                                            "id": "KdgwlPb8LuD2",
+                                            "name": "Fast",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "-QJdqJEKjIpE",
+                                            "name": "Flying",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": null,
+                                            "name": "Heavy Hooves",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 1,
+                                            "weaponId": "eeVUE_cF",
+                                            "specialRules": [
+                                                {
+                                                    "id": "17crjK7P6_w6",
+                                                    "name": "AP",
+                                                    "type": "ArmyBookRule",
+                                                    "rating": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Black Pegasus (Heavy Hooves (A1, AP(1)), Fast, Flying, Impact(2), Tough(3))",
+                            "parentSectionId": "88srmw_",
+                            "id": "_i-MiAZ"
+                        },
+                        {
+                            "uid": "VID8oh2",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 180,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Manticore",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "120x92",
+                                        "square": "100x60"
+                                    },
+                                    "label": "Manticore (Rending Claws (A6, Rending), Defense(1), Fear(1), Flying, Tough(6))",
+                                    "content": [
+                                        {
+                                            "id": "D0IKy7J2",
+                                            "name": "Rending Claws",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 6,
+                                            "weaponId": "HXmtQukA",
+                                            "specialRules": [
+                                                {
+                                                    "id": "cavWDboL4ubs",
+                                                    "name": "Rending",
+                                                    "type": "ArmyBookRule"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "-QJdqJEKjIpE",
+                                            "name": "Flying",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 6
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Manticore (Rending Claws (A6, Rending), Defense(1), Fear(1), Flying, Tough(6))",
+                            "parentSectionId": "88srmw_",
+                            "id": "VID8oh2"
+                        },
+                        {
+                            "uid": "OzM9ROe",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 190,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Cauldron Wagon",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "120x92",
+                                        "square": "100x60"
+                                    },
+                                    "label": "Cauldron Wagon (Crew Attacks (A4), Blood Fury, Defense(1), Fear(1), Regeneration, Tough(6))",
+                                    "content": [
+                                        {
+                                            "id": "3I5xY19T8ul2",
+                                            "name": "Blood Fury",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "GkJdEaaj",
+                                            "name": "Crew Attacks",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 4,
+                                            "weaponId": "o5u89atI",
+                                            "specialRules": []
+                                        },
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "8KujvrTG8k9p",
+                                            "name": "Regeneration",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 6
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Cauldron Wagon (Crew Attacks (A4), Blood Fury, Defense(1), Fear(1), Regeneration, Tough(6))",
+                            "parentSectionId": "88srmw_",
+                            "id": "OzM9ROe"
+                        },
+                        {
+                            "uid": "o5O8k",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 360,
+                                    "unitId": "hqL6cA1"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Black Dragon",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "120x92",
+                                        "square": "100x60"
+                                    },
+                                    "label": "Black Dragon (Heavy Claws (A6, AP(1)), Stomp (A4, AP(1)), Breath Attack, Defense(1), Fear(2), Flying, Tough(12))",
+                                    "content": [
+                                        {
+                                            "id": "fHg1uKwkuiBP",
+                                            "name": "Breath Attack",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "EWeDZaqh",
+                                            "name": "Heavy Claws",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 6,
+                                            "weaponId": "LX7V18fJ",
+                                            "specialRules": [
+                                                {
+                                                    "id": "17crjK7P6_w6",
+                                                    "name": "AP",
+                                                    "type": "ArmyBookRule",
+                                                    "rating": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "-QJdqJEKjIpE",
+                                            "name": "Flying",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "6C1E_eWM",
+                                            "name": "Stomp",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 4,
+                                            "weaponId": "l9ncuAr5",
+                                            "specialRules": [
+                                                {
+                                                    "id": "17crjK7P6_w6",
+                                                    "name": "AP",
+                                                    "type": "ArmyBookRule",
+                                                    "rating": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 12
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Black Dragon (Heavy Claws (A6, AP(1)), Stomp (A4, AP(1)), Breath Attack, Defense(1), Fear(2), Flying, Tough(12))",
+                            "parentSectionId": "88srmw_",
+                            "id": "o5O8k"
+                        }
+                    ],
+                    "parentPackageUid": "A1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "C1",
+            "hint": "Snake Lady",
+            "sections": [
+                {
+                    "id": "HtuiGcC",
+                    "uid": "YeZLm",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "hsnc5",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "arB63Yj"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dark Tyrant",
+                                    "type": "ArmyBookItem",
+                                    "label": "Dark Tyrant (Blood Sacrifice)",
+                                    "content": [
+                                        {
+                                            "id": "zHQiyr0B2wOJ",
+                                            "name": "Blood Sacrifice",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Dark Tyrant (Blood Sacrifice)",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "YeZLm",
+                            "parentSectionId": "YeZLm",
+                            "id": "hsnc5"
+                        },
+                        {
+                            "uid": "h2Tst",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "arB63Yj"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Sorcerer",
+                                    "type": "ArmyBookItem",
+                                    "label": "Sorcerer (Caster(2))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Sorcerer (Caster(2))",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "YeZLm",
+                            "parentSectionId": "YeZLm",
+                            "id": "h2Tst"
+                        },
+                        {
+                            "uid": "rQtdhC1",
+                            "cost": 60,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 60,
+                                    "unitId": "arB63Yj"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Master Sorcerer",
+                                    "type": "ArmyBookItem",
+                                    "label": "Master Sorcerer (Caster(3))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Master Sorcerer (Caster(3))",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "YeZLm",
+                            "parentSectionId": "YeZLm",
+                            "id": "rQtdhC1"
+                        }
+                    ],
+                    "isHeroUpgrade": true,
+                    "parentPackageUid": "C1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                },
+                {
+                    "id": "KYemrkb",
+                    "uid": "Lgi5jw0",
+                    "label": "Replace Great Glaive",
+                    "options": [
+                        {
+                            "uid": "bdeMI6o",
+                            "cost": 45,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 55,
+                                    "unitId": "arB63Yj"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "qC0NuR3z",
+                                    "name": "Hand Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "LrcnOP7B",
+                                    "specialRules": [],
+                                    "label": "Hand Weapon (A3)",
+                                    "count": 1
+                                },
+                                {
+                                    "id": "JxoV5QDM",
+                                    "name": "Great Seeker Bow",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 24,
+                                    "attacks": 4,
+                                    "weaponId": "JxoV5QDM",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Great Seeker Bow (24\", A4, AP(1), Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Seeker Bow (24\", A4, AP(1), Poison), Hand Weapon (A3)",
+                            "parentPackageUid": "C1",
+                            "parentSectionUid": "Lgi5jw0",
+                            "parentSectionId": "Lgi5jw0",
+                            "id": "bdeMI6o"
+                        }
+                    ],
+                    "parentPackageUid": "C1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Great Glaive"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "D1",
+            "hint": "Champion",
+            "sections": [
+                {
+                    "id": "PYQHk7m",
+                    "uid": "A5tmu",
+                    "label": "Replace Hand Weapon",
+                    "options": [
+                        {
+                            "uid": "k-Yq8",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dual Hand Weapons",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 0,
+                                    "attacks": 4,
+                                    "weaponId": "aSajfXrE",
+                                    "specialRules": [],
+                                    "label": "Dual Hand Weapons (A4)"
+                                }
+                            ],
+                            "label": "Dual Hand Weapons (A4)",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "A5tmu",
+                            "parentSectionId": "A5tmu",
+                            "id": "k-Yq8"
+                        },
+                        {
+                            "uid": "AfGos",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "z6FMykcE",
+                                    "name": "Lance",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "YY15wDBA",
+                                    "specialRules": [
+                                        {
+                                            "id": "umbiz4tnEyF8",
+                                            "name": "Lance",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Lance (A3, Lance)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Lance (A3, Lance)",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "A5tmu",
+                            "parentSectionId": "A5tmu",
+                            "id": "AfGos"
+                        },
+                        {
+                            "uid": "Ra4Pj",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "chKCC8oC",
+                                    "name": "Halberd",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "d9Kewo86",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Halberd (A3, Rending)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Halberd (A3, Rending)",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "A5tmu",
+                            "parentSectionId": "A5tmu",
+                            "id": "Ra4Pj"
+                        },
+                        {
+                            "uid": "R1BCi",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ypXxKO79",
+                                    "name": "Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "qKaeLN8E",
+                                    "specialRules": [
+                                        {
+                                            "id": "c45Fw0D2oGOk",
+                                            "name": "Counter",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Spear (A3, Counter)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spear (A3, Counter)",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "A5tmu",
+                            "parentSectionId": "A5tmu",
+                            "id": "R1BCi"
+                        },
+                        {
+                            "uid": "Km2Y7",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "um8MDP7-",
+                                    "name": "Great Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 3,
+                                    "weaponId": "u1hn0c_y",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "label": "Great Weapon (A3, AP(2))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Great Weapon (A3, AP(2))",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "A5tmu",
+                            "parentSectionId": "A5tmu",
+                            "id": "Km2Y7"
+                        }
+                    ],
+                    "parentPackageUid": "D1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Hand Weapon"
+                    ]
+                },
+                {
+                    "id": "13f_AH6",
+                    "uid": "cRr68",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "DE6G5",
+                            "cost": 25,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 25,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Dread Prince",
+                                    "type": "ArmyBookItem",
+                                    "label": "Dread Prince (Dark Prowess)",
+                                    "content": [
+                                        {
+                                            "id": "Fc3XGF4-9VMr",
+                                            "name": "Dark Prowess",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Dread Prince (Dark Prowess)",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "cRr68",
+                            "parentSectionId": "cRr68",
+                            "id": "DE6G5"
+                        },
+                        {
+                            "uid": "7lbv5",
+                            "cost": 30,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Fleet Master",
+                                    "type": "ArmyBookItem",
+                                    "label": "Fleet Master (Absolute Power)",
+                                    "content": [
+                                        {
+                                            "id": "2exavuBcIagy",
+                                            "name": "Absolute Power",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Fleet Master (Absolute Power)",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "cRr68",
+                            "parentSectionId": "cRr68",
+                            "id": "7lbv5"
+                        },
+                        {
+                            "uid": "Relz-",
+                            "cost": 40,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Sorcerer",
+                                    "type": "ArmyBookItem",
+                                    "label": "Sorcerer (Caster(2))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Sorcerer (Caster(2))",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "cRr68",
+                            "parentSectionId": "cRr68",
+                            "id": "Relz-"
+                        },
+                        {
+                            "uid": "NhPUqS-",
+                            "cost": 60,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 60,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Master Sorcerer",
+                                    "type": "ArmyBookItem",
+                                    "label": "Master Sorcerer (Caster(3))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Master Sorcerer (Caster(3))",
+                            "parentPackageUid": "D1",
+                            "parentSectionUid": "cRr68",
+                            "parentSectionId": "cRr68",
+                            "id": "NhPUqS-"
+                        }
+                    ],
+                    "isHeroUpgrade": true,
+                    "parentPackageUid": "D1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                },
+                {
+                    "id": "xPAW8M4",
+                    "uid": "jixsFPa",
+                    "label": "Upgrade with one",
+                    "options": [
+                        {
+                            "uid": "I_ej9zl",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Horse",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "60x35",
+                                        "square": "50x25"
+                                    },
+                                    "label": "Horse (Fast, Impact(1))",
+                                    "content": [
+                                        {
+                                            "id": "KdgwlPb8LuD2",
+                                            "name": "Fast",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Horse (Fast, Impact(1))",
+                            "parentSectionId": "jixsFPa",
+                            "id": "I_ej9zl"
+                        },
+                        {
+                            "uid": "Y7O_nVu",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Raptor",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "60x35",
+                                        "square": "50x25"
+                                    },
+                                    "label": "Raptor (Devour, Fast, Impact(1))",
+                                    "content": [
+                                        {
+                                            "id": "KdgwlPb8LuD2",
+                                            "name": "Fast",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "hnsVQyx3ylMf",
+                                            "name": "Devour",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Raptor (Devour, Fast, Impact(1))",
+                            "parentSectionId": "jixsFPa",
+                            "id": "Y7O_nVu"
+                        },
+                        {
+                            "uid": "8370njl",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 80,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Black Pegasus",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "40",
+                                        "square": "40"
+                                    },
+                                    "label": "Black Pegasus (Heavy Hooves (A2, AP(1)), Defense(1), Fast, Flying, Impact(3), Tough(3))",
+                                    "content": [
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        },
+                                        {
+                                            "id": "MYADcebd",
+                                            "name": "Heavy Hooves",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 2,
+                                            "weaponId": "RIFKLRuQ",
+                                            "specialRules": [
+                                                {
+                                                    "id": "17crjK7P6_w6",
+                                                    "name": "AP",
+                                                    "type": "ArmyBookRule",
+                                                    "rating": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "KdgwlPb8LuD2",
+                                            "name": "Fast",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "-QJdqJEKjIpE",
+                                            "name": "Flying",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "62-mYKVM9MLd",
+                                            "name": "Impact",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Black Pegasus (Heavy Hooves (A2, AP(1)), Defense(1), Fast, Flying, Impact(3), Tough(3))",
+                            "parentSectionId": "jixsFPa",
+                            "id": "8370njl"
+                        },
+                        {
+                            "uid": "ME_BF",
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 285,
+                                    "unitId": "IoM820w"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Black Dragon",
+                                    "type": "ArmyBookItem",
+                                    "bases": {
+                                        "round": "120x92",
+                                        "square": "100x60"
+                                    },
+                                    "label": "Black Dragon (Heavy Claws (A6, AP(1)), Stomp (A4, AP(1)), Breath Attack, Defense(2), Fear(2), Flying, Tough(12))",
+                                    "content": [
+                                        {
+                                            "id": "6C1E_eWM",
+                                            "name": "Stomp",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 4,
+                                            "weaponId": "l9ncuAr5",
+                                            "specialRules": [
+                                                {
+                                                    "id": "17crjK7P6_w6",
+                                                    "name": "AP",
+                                                    "type": "ArmyBookRule",
+                                                    "rating": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "EWeDZaqh",
+                                            "name": "Heavy Claws",
+                                            "type": "ArmyBookWeapon",
+                                            "count": 1,
+                                            "range": 0,
+                                            "attacks": 6,
+                                            "weaponId": "LX7V18fJ",
+                                            "specialRules": [
+                                                {
+                                                    "id": "17crjK7P6_w6",
+                                                    "name": "AP",
+                                                    "type": "ArmyBookRule",
+                                                    "rating": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "fHg1uKwkuiBP",
+                                            "name": "Breath Attack",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "74RjQ1k41DoO",
+                                            "name": "Defense",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "dIQ3SGl2J2Ew",
+                                            "name": "Fear",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "-QJdqJEKjIpE",
+                                            "name": "Flying",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "a0YtInGiUDd6",
+                                            "name": "Tough",
+                                            "type": "ArmyBookRule",
+                                            "rating": 12
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Black Dragon (Heavy Claws (A6, AP(1)), Stomp (A4, AP(1)), Breath Attack, Defense(2), Fear(2), Flying, Tough(12))",
+                            "parentSectionId": "jixsFPa",
+                            "id": "ME_BF"
+                        }
+                    ],
+                    "parentPackageUid": "D1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "E1",
+            "hint": "Command Group",
+            "sections": [
+                {
+                    "id": "EeZ6oPy",
+                    "uid": "T7P8u4a",
+                    "label": "Upgrade up to three models with one",
+                    "options": [
+                        {
+                            "uid": "q8FSjON",
+                            "cost": 5,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 5,
+                                    "unitId": "yrBgoA2"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "KmdhdcR"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "ldmXtEN"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "IZPHFER"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "R0l-qSM"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "xq_S8Pc"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "6mkvZRW"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "kj4MEA-"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "Qattnen"
+                                },
+                                {
+                                    "cost": 5,
+                                    "unitId": "3MdFeer"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "8HWdOwMYcI0p",
+                                    "name": "Sergeant",
+                                    "type": "ArmyBookRule",
+                                    "label": "Sergeant",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Sergeant",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "T7P8u4a",
+                            "parentSectionId": "T7P8u4a",
+                            "id": "q8FSjON"
+                        },
+                        {
+                            "uid": "6xoBgi2",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "yrBgoA2"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "KmdhdcR"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "ldmXtEN"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "IZPHFER"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "R0l-qSM"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "xq_S8Pc"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "6mkvZRW"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "kj4MEA-"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "Qattnen"
+                                },
+                                {
+                                    "cost": 10,
+                                    "unitId": "3MdFeer"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "qrG_DXJez5Dg",
+                                    "name": "Musician",
+                                    "type": "ArmyBookRule",
+                                    "label": "Musician",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Musician",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "T7P8u4a",
+                            "parentSectionId": "T7P8u4a",
+                            "id": "6xoBgi2"
+                        },
+                        {
+                            "uid": "7CR2QIL",
+                            "cost": 15,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "yrBgoA2"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "KmdhdcR"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "ldmXtEN"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "IZPHFER"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "R0l-qSM"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "xq_S8Pc"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "6mkvZRW"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "kj4MEA-"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "Qattnen"
+                                },
+                                {
+                                    "cost": 15,
+                                    "unitId": "3MdFeer"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "ywXKQKPOLjTF",
+                                    "name": "Banner",
+                                    "type": "ArmyBookRule",
+                                    "label": "Banner",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Banner",
+                            "parentPackageUid": "E1",
+                            "parentSectionUid": "T7P8u4a",
+                            "parentSectionId": "T7P8u4a",
+                            "id": "7CR2QIL"
+                        }
+                    ],
+                    "parentPackageUid": "E1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "up to",
+                        "value": 3
+                    },
+                    "select": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "F1",
+            "hint": "Dark Warriors",
+            "sections": [
+                {
+                    "id": "85L8mMO",
+                    "uid": "3lGAe7j",
+                    "label": "Replace all Hand Weapons",
+                    "options": [
+                        {
+                            "uid": "7xUQ_zZ",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "yrBgoA2"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "WpVjBv20",
+                                    "name": "Halberd",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "FAJTKq11",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending"
+                                        }
+                                    ],
+                                    "label": "Halberd (A1, Rending)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Halberd (A1, Rending)",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "3lGAe7j",
+                            "parentSectionId": "3lGAe7j",
+                            "id": "7xUQ_zZ"
+                        },
+                        {
+                            "uid": "MYQPTbU",
+                            "cost": 45,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 45,
+                                    "unitId": "yrBgoA2"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "6mYAoQlo",
+                                    "name": "Spear",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "nXIDrB4U",
+                                    "specialRules": [
+                                        {
+                                            "id": "c45Fw0D2oGOk",
+                                            "name": "Counter",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Spear (A1, Counter)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Spear (A1, Counter)",
+                            "parentPackageUid": "F1",
+                            "parentSectionUid": "3lGAe7j",
+                            "parentSectionId": "3lGAe7j",
+                            "id": "MYQPTbU"
+                        }
+                    ],
+                    "parentPackageUid": "F1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Hand Weapons"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "G1",
+            "hint": "Corsairs",
+            "sections": [
+                {
+                    "id": "r29fpkE",
+                    "uid": "gEQMxjN",
+                    "label": "Replace all Dual Hand Weapons",
+                    "options": [
+                        {
+                            "uid": "AfAA_Ti",
+                            "cost": 25,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 30,
+                                    "unitId": "ldmXtEN"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "n9y4ksar",
+                                    "name": "Repeater Handbow",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 9,
+                                    "attacks": 2,
+                                    "weaponId": "n9y4ksar",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Repeater Handbow (9\", A2, Rending)",
+                                    "count": 1
+                                },
+                                {
+                                    "id": "4AW1mO-9",
+                                    "name": "Hand Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "SWnfRBdJ",
+                                    "specialRules": [],
+                                    "label": "Hand Weapon (A1)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Repeater Handbow (9\", A2, Rending), Hand Weapon (A1)",
+                            "parentPackageUid": "G1",
+                            "parentSectionUid": "gEQMxjN",
+                            "parentSectionId": "gEQMxjN",
+                            "id": "AfAA_Ti"
+                        }
+                    ],
+                    "parentPackageUid": "G1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Dual Hand Weapons"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "H1",
+            "hint": "Winged Sisters",
+            "sections": [
+                {
+                    "id": "ROjX2ht",
+                    "uid": "9hV3aiy",
+                    "label": "Replace all Dual Hand Weapons",
+                    "options": [
+                        {
+                            "uid": "a6NMB",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 10,
+                                    "unitId": "EpqxFAd"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "Cnqn3M6T",
+                                    "name": "Javelin",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 12,
+                                    "attacks": 1,
+                                    "weaponId": "Cnqn3M6T",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "label": "Javelin (12\", A1, AP(1))",
+                                    "count": 1
+                                },
+                                {
+                                    "id": "4AW1mO-9",
+                                    "name": "Hand Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "SWnfRBdJ",
+                                    "specialRules": [],
+                                    "label": "Hand Weapon (A1)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Javelin (12\", A1, AP(1)), Hand Weapon (A1)",
+                            "parentPackageUid": "H1",
+                            "parentSectionUid": "9hV3aiy",
+                            "parentSectionId": "9hV3aiy",
+                            "id": "a6NMB"
+                        }
+                    ],
+                    "parentPackageUid": "H1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Dual Hand Weapons"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "I1",
+            "hint": "Snake Sisters",
+            "sections": [
+                {
+                    "id": "GWU5c0X",
+                    "uid": "Iw16rwT",
+                    "label": "Replace all Blood Glaives",
+                    "options": [
+                        {
+                            "uid": "xnOZxLM",
+                            "cost": 70,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 85,
+                                    "unitId": "sJCUs4l"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "FgDRvJSO",
+                                    "name": "Hand Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 2,
+                                    "weaponId": "C-fKFuUr",
+                                    "specialRules": [],
+                                    "label": "Hand Weapon (A2)",
+                                    "count": 1
+                                },
+                                {
+                                    "id": "SV5WiOZk",
+                                    "name": "Seeker Bow",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 24,
+                                    "attacks": 3,
+                                    "weaponId": "SV5WiOZk",
+                                    "specialRules": [
+                                        {
+                                            "id": "Naqc5mga9Uha",
+                                            "name": "Poison",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Seeker Bow (24\", A3, Poison)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Seeker Bow (24\", A3, Poison), Hand Weapon (A2)",
+                            "parentPackageUid": "I1",
+                            "parentSectionUid": "Iw16rwT",
+                            "parentSectionId": "Iw16rwT",
+                            "id": "xnOZxLM"
+                        }
+                    ],
+                    "parentPackageUid": "I1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Blood Glaives"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "J1",
+            "hint": "Dark Horsemen",
+            "sections": [
+                {
+                    "id": "KA0n9La",
+                    "uid": "ZBZLQOY",
+                    "label": "Replace all Lances",
+                    "options": [
+                        {
+                            "uid": "0zQue",
+                            "cost": 85,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 90,
+                                    "unitId": "Qattnen"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "8ifA0X4m",
+                                    "name": "Repeater Crossbow",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 18,
+                                    "attacks": 2,
+                                    "weaponId": "8ifA0X4m",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Repeater Crossbow (18\", A2, Rending)",
+                                    "count": 1
+                                },
+                                {
+                                    "id": "4AW1mO-9",
+                                    "name": "Hand Weapon",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 0,
+                                    "attacks": 1,
+                                    "weaponId": "SWnfRBdJ",
+                                    "specialRules": [],
+                                    "label": "Hand Weapon (A1)",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Repeater Crossbow (18\", A2, Rending), Hand Weapon (A1)",
+                            "parentPackageUid": "J1",
+                            "parentSectionUid": "ZBZLQOY",
+                            "parentSectionId": "ZBZLQOY",
+                            "id": "0zQue"
+                        }
+                    ],
+                    "parentPackageUid": "J1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "affects": {
+                        "type": "all"
+                    },
+                    "targets": [
+                        "Lances"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "K1",
+            "hint": "Warlock Riders",
+            "sections": [
+                {
+                    "id": "YmINnuP",
+                    "uid": "g_JIY7r",
+                    "label": "Upgrade one model with",
+                    "options": [
+                        {
+                            "uid": "8kO0n",
+                            "cost": 20,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "Ohd9a74"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Sorcerer",
+                                    "type": "ArmyBookItem",
+                                    "label": "Sorcerer (Caster(1))",
+                                    "content": [
+                                        {
+                                            "id": "47CAqf7ySlfc",
+                                            "name": "Caster",
+                                            "type": "ArmyBookRule",
+                                            "modify": true,
+                                            "rating": 1
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Sorcerer (Caster(1))",
+                            "parentPackageUid": "K1",
+                            "parentSectionUid": "g_JIY7r",
+                            "parentSectionId": "g_JIY7r",
+                            "id": "8kO0n"
+                        }
+                    ],
+                    "parentPackageUid": "K1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade",
+                    "model": true,
+                    "affects": {
+                        "type": "exactly",
+                        "value": 1
+                    }
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "L1",
+            "hint": "Beast Master",
+            "sections": [
+                {
+                    "id": "3Lgq49u",
+                    "uid": "NQmXlqs",
+                    "label": "Upgrade with",
+                    "options": [
+                        {
+                            "uid": "yr_hLii",
+                            "cost": 35,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 40,
+                                    "unitId": "D9C20sj"
+                                },
+                                {
+                                    "cost": 35,
+                                    "unitId": "fUD-3Ks"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Beast Master",
+                                    "type": "ArmyBookItem",
+                                    "label": "Beast Master (Fearless, Furious)",
+                                    "content": [
+                                        {
+                                            "id": "2atvlmICQSCV",
+                                            "name": "Fearless",
+                                            "type": "ArmyBookRule"
+                                        },
+                                        {
+                                            "id": "JoOCVPx1xT1G",
+                                            "name": "Furious",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Beast Master (Fearless, Furious)",
+                            "parentPackageUid": "L1",
+                            "parentSectionUid": "NQmXlqs",
+                            "parentSectionId": "NQmXlqs",
+                            "id": "yr_hLii"
+                        }
+                    ],
+                    "parentPackageUid": "L1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "upgrade"
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "M1",
+            "hint": "Scourge Chariot",
+            "sections": [
+                {
+                    "id": "jY7ExtD",
+                    "uid": "AnuIW_K",
+                    "label": "Replace Spear Crew",
+                    "options": [
+                        {
+                            "uid": "txarA",
+                            "cost": 45,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 50,
+                                    "unitId": "heZ9k63"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Repeater Crossbow Crew",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 18,
+                                    "attacks": 6,
+                                    "weaponId": "H3Jgvi0y",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Repeater Crossbow Crew (18\", A6, Rending)"
+                                }
+                            ],
+                            "label": "Repeater Crossbow Crew (18\", A6, Rending)",
+                            "parentPackageUid": "M1",
+                            "parentSectionUid": "AnuIW_K",
+                            "parentSectionId": "AnuIW_K",
+                            "id": "txarA"
+                        },
+                        {
+                            "uid": "vRym5",
+                            "cost": 60,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 65,
+                                    "unitId": "heZ9k63"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Harpoon Thrower",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 24,
+                                    "attacks": 2,
+                                    "weaponId": "3BbwusXD",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 2
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        }
+                                    ],
+                                    "label": "Harpoon Thrower (24\", A2, AP(2), Deadly(3))"
+                                }
+                            ],
+                            "label": "Harpoon Thrower (24\", A2, AP(2), Deadly(3))",
+                            "parentPackageUid": "M1",
+                            "parentSectionUid": "AnuIW_K",
+                            "parentSectionId": "AnuIW_K",
+                            "id": "vRym5"
+                        }
+                    ],
+                    "parentPackageUid": "M1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Spear Crew"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "N1",
+            "hint": "Raptor Chariot",
+            "sections": [
+                {
+                    "id": "UXIpy89",
+                    "uid": "sgGCjWD",
+                    "label": "Replace Spear Crew",
+                    "options": [
+                        {
+                            "uid": "4uf3mB9",
+                            "cost": 55,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 55,
+                                    "unitId": "oi1hSD7"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "name": "Repeater Crossbow Crew",
+                                    "type": "ArmyBookWeapon",
+                                    "count": 1,
+                                    "range": 18,
+                                    "attacks": 6,
+                                    "weaponId": "H3Jgvi0y",
+                                    "specialRules": [
+                                        {
+                                            "id": "cavWDboL4ubs",
+                                            "name": "Rending",
+                                            "type": "ArmyBookRule"
+                                        }
+                                    ],
+                                    "label": "Repeater Crossbow Crew (18\", A6, Rending)"
+                                }
+                            ],
+                            "label": "Repeater Crossbow Crew (18\", A6, Rending)",
+                            "parentPackageUid": "N1",
+                            "parentSectionUid": "sgGCjWD",
+                            "parentSectionId": "sgGCjWD",
+                            "id": "4uf3mB9"
+                        }
+                    ],
+                    "parentPackageUid": "N1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Spear Crew"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        },
+        {
+            "uid": "O1",
+            "hint": "Dark Elf Artillery",
+            "sections": [
+                {
+                    "id": "5OO2szZ",
+                    "uid": "WvJMglP",
+                    "label": "Replace Repeater Bolt Thrower",
+                    "options": [
+                        {
+                            "uid": "uhNNY",
+                            "cost": 10,
+                            "type": "ArmyBookUpgradeOption",
+                            "costs": [
+                                {
+                                    "cost": 15,
+                                    "unitId": "D7-GJXh"
+                                }
+                            ],
+                            "gains": [
+                                {
+                                    "id": "kGl4ewr6",
+                                    "name": "Light Bolt Thrower",
+                                    "type": "ArmyBookWeapon",
+                                    "range": 30,
+                                    "attacks": 1,
+                                    "weaponId": "cXPqvQ1f",
+                                    "specialRules": [
+                                        {
+                                            "id": "17crjK7P6_w6",
+                                            "name": "AP",
+                                            "type": "ArmyBookRule",
+                                            "rating": 3
+                                        },
+                                        {
+                                            "id": "_mrPya5SXSqW",
+                                            "name": "Deadly",
+                                            "type": "ArmyBookRule",
+                                            "rating": 6
+                                        }
+                                    ],
+                                    "label": "Light Bolt Thrower (30\", A1, AP(3), Deadly(6))",
+                                    "count": 1
+                                }
+                            ],
+                            "label": "Light Bolt Thrower (30\", A1, AP(3), Deadly(6))",
+                            "parentPackageUid": "O1",
+                            "parentSectionUid": "WvJMglP",
+                            "parentSectionId": "WvJMglP",
+                            "id": "uhNNY"
+                        }
+                    ],
+                    "parentPackageUid": "O1",
+                    "type": "ArmyBookUpgradeSection",
+                    "variant": "replace",
+                    "targets": [
+                        "Repeater Bolt Thrower"
+                    ]
+                }
+            ],
+            "calcErrors": false
+        }
+    ],
+    "customRules": [],
+    "customWeapons": [
+        {
+            "id": "pOGeCnV2",
+            "name": "Great Glaive",
+            "attacks": 4,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                },
+                {
+                    "id": "cavWDboL4ubs"
+                }
+            ]
+        },
+        {
+            "id": "4WdCC21m",
+            "name": "Barbed Whip",
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                },
+                {
+                    "id": "cavWDboL4ubs"
+                }
+            ]
+        },
+        {
+            "id": "AhKeYMIV",
+            "name": "Blood Glaive",
+            "attacks": 3,
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs"
+                }
+            ]
+        },
+        {
+            "id": "jxYRE8yK",
+            "name": "Hand Weapon",
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "Naqc5mga9Uha"
+                }
+            ]
+        },
+        {
+            "id": "SLzp3Lt9",
+            "name": "Blood Spear",
+            "attacks": 6,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                },
+                {
+                    "id": "cavWDboL4ubs"
+                }
+            ]
+        },
+        {
+            "id": "AjgJKC0w",
+            "name": "Death Stare",
+            "range": 12,
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 2
+                },
+                {
+                    "id": "_mrPya5SXSqW",
+                    "rating": 3
+                }
+            ]
+        },
+        {
+            "id": "wVdFLUTh",
+            "name": "Toxic Fangs",
+            "attacks": 8,
+            "specialRules": [
+                {
+                    "id": "Naqc5mga9Uha"
+                }
+            ]
+        },
+        {
+            "id": "SfQn7Y6x",
+            "name": "Vicious Jaws",
+            "attacks": 6,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "rating": 1
+                }
+            ]
+        },
+        {
+            "id": "JxoV5QDM",
+            "name": "Great Seeker Bow",
+            "type": "ArmyBookWeapon",
+            "range": 24,
+            "attacks": 4,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "type": "ArmyBookRule",
+                    "rating": 1
+                },
+                {
+                    "id": "Naqc5mga9Uha",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "Cnqn3M6T",
+            "name": "Javelin",
+            "type": "ArmyBookWeapon",
+            "range": 12,
+            "attacks": 1,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "type": "ArmyBookRule",
+                    "rating": 1
+                }
+            ]
+        },
+        {
+            "id": "SV5WiOZk",
+            "name": "Seeker Bow",
+            "type": "ArmyBookWeapon",
+            "range": 24,
+            "attacks": 3,
+            "specialRules": [
+                {
+                    "id": "Naqc5mga9Uha",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "H3Jgvi0y",
+            "name": "Repeater Crossbow Crew",
+            "type": "ArmyBookWeapon",
+            "range": 18,
+            "attacks": 6,
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "3BbwusXD",
+            "name": "Harpoon Thrower",
+            "type": "ArmyBookWeapon",
+            "range": 24,
+            "attacks": 2,
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "type": "ArmyBookRule",
+                    "rating": 2
+                },
+                {
+                    "id": "_mrPya5SXSqW",
+                    "type": "ArmyBookRule",
+                    "rating": 3
+                }
+            ]
+        },
+        {
+            "id": "1yVbpQkY",
+            "name": "Dark Repeater Crossbow",
+            "range": 18,
+            "attacks": "3",
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "QRSeLZqY",
+            "name": "Dark Repeater Handbow",
+            "range": 9,
+            "attacks": "3",
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "9fZwlLJO",
+            "name": "Javelin",
+            "range": 12,
+            "attacks": "2",
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "type": "ArmyBookRule",
+                    "rating": 1
+                },
+                {
+                    "id": "Zx4mWN0SbmK8",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "5beLCIRU",
+            "name": "Javelin",
+            "range": 12,
+            "attacks": "4",
+            "specialRules": [
+                {
+                    "id": "17crjK7P6_w6",
+                    "type": "ArmyBookRule",
+                    "rating": 1
+                },
+                {
+                    "id": "Zx4mWN0SbmK8",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "QxEsqtG9",
+            "name": "Repeater Crossbow",
+            "range": 18,
+            "attacks": "3",
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "Tbrl6SRw",
+            "name": "Repeater Crossbow",
+            "range": 18,
+            "attacks": "6",
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "qTRrjakT",
+            "name": "Repeater Handbow",
+            "range": 9,
+            "attacks": "3",
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "rGOox7mG",
+            "name": "Repeater Handbow",
+            "range": 9,
+            "attacks": "6",
+            "specialRules": [
+                {
+                    "id": "cavWDboL4ubs",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "6Xuj-mql",
+            "name": "Toxin Dagger",
+            "range": 0,
+            "attacks": "3",
+            "specialRules": [
+                {
+                    "id": "Naqc5mga9Uha",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        },
+        {
+            "id": "3LX1YadF",
+            "name": "Toxin Dagger",
+            "range": 0,
+            "attacks": "6",
+            "specialRules": [
+                {
+                    "id": "Naqc5mga9Uha",
+                    "type": "ArmyBookRule"
+                }
+            ]
+        }
+    ],
+    "spells": [
+        {
+            "id": "n5MsK",
+            "name": "Despair",
+            "type": 2,
+            "effect": "Target 2 enemy units within 18\" get -1 to their next morale test roll.",
+            "threshold": 1,
+            "spellbookId": "lz4dh",
+            "effectSkirmish": "Target 4 enemy units within 18\" get -1 to their next morale test roll."
+        },
+        {
+            "id": "VlPDA",
+            "name": "Blade Storm",
+            "type": 0,
+            "effect": "Target 2 enemy units within 12\" take 2 hits each.",
+            "threshold": 1,
+            "spellbookId": "6LaIv",
+            "effectSkirmish": "Target 2 enemy units within 12\" take 1 hit each."
+        },
+        {
+            "id": "gM4yD",
+            "name": "Darkness",
+            "type": 1,
+            "effect": "Target 2 friendly units within 12\" get +1 to defense rolls next time they take hits.",
+            "threshold": 2,
+            "spellbookId": "sbSJb",
+            "effectSkirmish": "Target 4 friendly units within 12\" get +1 to defense rolls next time they take hits."
+        },
+        {
+            "id": "QU-wN",
+            "name": "Steal Soul",
+            "type": 0,
+            "effect": "Target enemy unit within 12\u201d takes 8 hits.",
+            "threshold": 2,
+            "spellbookId": "2R1eh",
+            "effectSkirmish": "Target enemy unit within 12\u201d takes 4 hits."
+        },
+        {
+            "id": "XmU21",
+            "name": "World of Pain",
+            "type": 1,
+            "effect": "Target 2 friendly units within 12\" move +3\" next time they Advance, or +6\" next time they Rush/Charge.",
+            "threshold": 3,
+            "spellbookId": "qel4I",
+            "effectSkirmish": "Target 4 friendly units within 12\" get +3\" next time they Advance, or +6\" next time they Rush/Charge."
+        },
+        {
+            "id": "RIj2k",
+            "name": "Black Bolt",
+            "type": 0,
+            "effect": "Target enemy model within 12\" takes 3 hits with AP(4).",
+            "threshold": 3,
+            "spellbookId": "QO6Oj",
+            "effectSkirmish": "Target enemy model within 12\" takes 2 hits with AP(4)."
+        }
+    ],
+    "modifiedAt": "2025-06-06T11:10:50.251Z",
+    "editedAt": "2025-03-04T13:19:59.668Z",
+    "official": true,
+    "versionString": "3.4.4",
+    "coverImagePath": null,
+    "coverImageCredit": null,
+    "bannerImagePath": null,
+    "visibility": 1,
+    "factionId": null,
+    "factionName": null,
+    "factionRelation": null,
+    "popularity": 0,
+    "downvotes": 0,
+    "partnerSettings": {
+        "images": [],
+        "storeLinks": [
+            "https://www.myminifactory.com/users/onepagerules",
+            "https://www.etsy.com/shop/onepagerules"
+        ]
+    },
+    "balanceValid": true,
+    "balanceValidReason": 0,
+    "loreUrl": "https://www.onepagerules.com/factions/dark-elves",
+    "username": "onepagerules",
+    "voted": null,
+    "armyForgeUrl": "https://army-forge.onepagerules.com/listConfiguration?armyId=IKT625BeGZtF67EA",
+    "specialRules": [
+        {
+            "id": "hnsVQyx3ylMf",
+            "name": "Devour",
+            "aliasedRuleId": null,
+            "description": "Whenever this model attacks in melee, roll one die. On a roll of 6+ the target takes 1 wound.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "2exavuBcIagy",
+            "name": "Absolute Power",
+            "aliasedRuleId": "TE5Yx2XcY4k8",
+            "description": "Once per this unit's activation, before attacking, pick one enemy unit within 12\", which gets -2 to its next morale test roll.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "aiYEmCuDPUcM",
+            "name": "Predator",
+            "aliasedRuleId": null,
+            "description": "For each unmodified roll of 6 to hit when attacking, this model may roll +1 attack with that weapon. This rule doesn\u2019t apply to newly generated attacks.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "zHQiyr0B2wOJ",
+            "name": "Blood Sacrifice",
+            "aliasedRuleId": "V3YzPPkZm8at",
+            "description": "This model and its unit get Regeneration.",
+            "hasRating": false,
+            "coreType": 2,
+            "targetType": 1
+        },
+        {
+            "id": "Fc3XGF4-9VMr",
+            "name": "Dark Prowess",
+            "aliasedRuleId": "GIUL_hv-YvHP",
+            "description": "This model and its unit get +1 to hit in melee.",
+            "hasRating": false,
+            "coreType": 2,
+            "targetType": 1
+        },
+        {
+            "id": "3I5xY19T8ul2",
+            "name": "Blood Fury",
+            "aliasedRuleId": "RSi9ftRd-hvr",
+            "description": "Once per this unit's activation, pick 2 friendly units within 12\", which get Furious next time they charge. If they already had Furious, they get extra hits from Furious on unmodified rolls of 5-6 to hit instead.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "WUhif0OvMUpe",
+            "name": "Blade Dance",
+            "aliasedRuleId": "EgdF_3MSddXR",
+            "description": "Enemies get -1 to hit in melee when attacking units where all models have this rule.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "MvZIMxq8bqBZ",
+            "name": "Aura of Pain",
+            "aliasedRuleId": null,
+            "description": "Once per this unit's activation, before attacking, pick 2 enemy units within 12\". Each unit must take a morale test, and if failed they take 3 hits.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "vFppagDdH3Vl",
+            "name": "Hydra Heads",
+            "aliasedRuleId": null,
+            "description": "Place a marker on this model whenever it regenerates a wound. For each marker it gets +1 attack in melee.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "WqEojKIA0oe5",
+            "name": "Headtaker",
+            "aliasedRuleId": "TTL5RNmwotoh",
+            "description": "This model's melee weapons get AP(+2) against units where most models have Tough(3) or higher.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "eyMkgYDVrP7C",
+            "name": "Takedown",
+            "aliasedRuleId": null,
+            "description": "Once per game, when this model attacks in melee, you may pick one model in the unit as its target, and make 1 attack at Quality 2+ with AP(1) and Deadly(3), which is resolved as if it's a unit of 1.",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "fHg1uKwkuiBP",
+            "name": "Breath Attack",
+            "aliasedRuleId": null,
+            "description": "Once per this model's activation, before attacking, roll one die. On a 2+ one enemy unit within 6\" in line of sight takes 1 hit with Blast(3) and AP(1).",
+            "hasRating": false,
+            "coreType": null,
+            "targetType": 1
+        },
+        {
+            "id": "_mrPya5SXSqW",
+            "name": "Deadly",
+            "aliasedRuleId": null,
+            "description": "Assign each wound to one model, and multiply it by X. Hits from Deadly must be resolved first, and these wounds don\u2019t carry over to other models if the original target is killed.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "17crjK7P6_w6",
+            "name": "AP",
+            "aliasedRuleId": null,
+            "description": "Targets get -X to Defense rolls when blocking hits.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        },
+        {
+            "id": "w_vX0mi58KKt",
+            "name": "Blast",
+            "aliasedRuleId": null,
+            "description": "Ignores cover, and after resolving other special rules, each hit is multiplied by X, where X is up to as many hits as models in the target unit.",
+            "hasRating": true,
+            "coreType": 1,
+            "targetType": 2
+        }
+    ],
+    "creator": false,
+    "isCreator": false,
+    "gameSystemId": 4,
+    "gameSystemSlug": "age-of-fantasy",
+    "aberration": "AOF",
+    "gameSystemKey": "AOF",
+    "flavouredUid": "IKT625BeGZtF67EA~4"
+}
